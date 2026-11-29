@@ -1,0 +1,100 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29 3:15 a.m. ET",
+  "note": "A short holiday-weekend edition. Massachusetts and New Hampshire had no new state policy news over the holiday weekend.",
+  "sections": {
+    "federal": {
+      "headline": "Regulators close an Indiana bank in the largest failure in two years; EPA finds no lead spike after Iowa blast",
+      "paragraphs": [
+        "Two federal actions over the holiday weekend dealt with financial and public-health safety. Bank regulators closed a $5.9 billion lender in Indiana and moved its deposits to another bank, and the EPA released first test results after the Army's detonation of toxic explosives in Iowa. [1] [2] [3]",
+        {
+          "subhead": "Banking"
+        },
+        "The Office of the Comptroller of the Currency closed United Fidelity Bank of Evansville, Indiana, on Friday and named the Federal Deposit Insurance Corporation (FDIC) as receiver. The FDIC arranged for First-Citizens Bank & Trust of Raleigh, North Carolina, to take over substantially all of its deposits and assets. Depositors keep all their money and insurance coverage and become First Citizens customers automatically; the bank's 22 branches in Indiana, Illinois, Florida, Colorado, and the U.S. Virgin Islands reopen under the new owner. [1]",
+        "United Fidelity had about $5.9 billion in assets and $5.4 billion in deposits. The FDIC estimates the failure will cost its Deposit Insurance Fund $1.83 billion. That fund is paid for by fees on banks, not taxpayers. The Washington Examiner reported it is the nation's biggest bank failure in two years. [1] [2]",
+        {
+          "subhead": "Environment & public health"
+        },
+        "The Environmental Protection Agency said first lab results show no increase in lead in water sources around the Iowa Army Ammunition Plant in Middletown, where military experts on Wednesday detonated 68 drums, about five tons, of unstable lead azide that was at risk of exploding on its own. Residents within five miles were evacuated beforehand. The EPA said results from more than 3,200 air, soil, dust, and water samples collected before and after the blast are still coming in. Lead is especially dangerous for children and pregnant people, and experts say no level of exposure is safe. [3]"
+      ],
+      "sources": [
+        {
+          "url": "https://www.fdic.gov/news/press-releases/2026/first-citizens-bank-trust-company-raleigh-north-carolina-assumes",
+          "title": "First-Citizens Bank & Trust Company Assumes Substantially All Deposits and Purchases Substantially All Assets of United Fidelity Bank"
+        },
+        {
+          "url": "https://www.washingtonexaminer.com/policy/finance-and-economy/4816935/fdic-seize-united-fidelity-bank-failure/",
+          "title": "FDIC takes control of United Fidelity Bank in biggest bank failure in years"
+        },
+        {
+          "url": "https://www.nhpr.org/national/2026-11-28/epa-says-initial-tests-show-no-toxic-lead-contamination-in-iowa-following-detonation",
+          "title": "EPA says initial tests show no toxic lead contamination in Iowa following detonation (national story, via NHPR)"
+        }
+      ]
+    },
+    "world": {
+      "headline": "A tribunal rejects Argentina's bid to stop Falklands oil drilling; Ukraine restricts reporting on strike damage",
+      "dek": "Plus Taiwan's local election results, and Spain votes today.",
+      "paragraphs": [
+        "An international maritime tribunal turned down Argentina's attempt to halt oil exploration near the Falkland Islands, and Ukraine's president ordered limits on what media can report about damage from Russian strikes. Taiwan also held local elections watched closely in Beijing. [1] [2] [3]",
+        {
+          "subhead": "International law"
+        },
+        "The UN-backed International Tribunal for the Law of the Sea voted 18–3 to reject Argentina's request to stop the Sea Lion oil exploration project near the Falklands, a British overseas territory that Argentina claims. The tribunal's president said it was the wrong court to rule on questions of sovereignty. President Javier Milei said 'this decision is not the final word.' The project is a joint venture of British and Israeli companies. [1]",
+        {
+          "subhead": "Europe"
+        },
+        "Ukrainian President Volodymyr Zelenskyy signed a decree requiring the government to take 'urgent measures' to bar media from publishing details about the consequences of Russian strikes on critical infrastructure and how long repairs will take, DW reported. Officials argue such reports help Russia aim its next attacks. The decree does not say how it will be enforced, and an adviser conceded that would be 'complicated' because much of the information comes from anonymous Telegram channels. Russia has repeatedly hit Ukraine's power, heating, and water systems ahead of winter. [2]",
+        {
+          "subhead": "Asia"
+        },
+        "In Taiwan's local elections, the opposition Kuomintang, which favors closer ties with China, held the Taipei mayoralty with nearly 54% of the vote, but the governing Democratic Progressive Party won in several areas seen as Kuomintang strongholds. The results do not change policy toward China, which claims Taiwan as its territory. Spain holds a snap general election today. [3]"
+      ],
+      "sources": [
+        {
+          "url": "https://www.bbc.com/news/articles/c84gnq3qq9rno",
+          "title": "Argentina's bid to stop Falklands oil drilling rejected"
+        },
+        {
+          "url": "https://www.dw.com/en/amid-russian-strikes-ukraine-restricts-reporting-on-their-impact/a-80088461",
+          "title": "Amid Russian strikes, Ukraine restricts reporting on their impact"
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/c58j4mw1ndwyo",
+          "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty"
+        }
+      ]
+    },
+    "massachusetts": {},
+    "new_hampshire": {},
+    "ai": {
+      "headline": "The nation's second-largest school district turns off Google's AI search summaries, and Google pauses a Belgian data center",
+      "paragraphs": [
+        "Pushback on AI's spread showed up in two places this week. In schools, Los Angeles Unified disabled Google's AI summaries for students. In Europe, Google stopped building an AI data center that Belgian officials say lacked the permits it needed. [1] [2] [3]",
+        {
+          "subhead": "AI in schools"
+        },
+        "Los Angeles Unified disabled Google's AI Overviews, the AI-written summaries that appear above search results, for students on district accounts, and said it is reviewing whether Google Search itself serves student learning, NBC Los Angeles reported. The district already barred student use of generative AI tools on district devices in September. The New York Times reported that Los Angeles, New York City, and Chicago are weighing other search engines; the Washington Examiner reported that LAUSD may drop Google products if the company does not offer a permanent way to turn the AI features off. [1] [2]",
+        "Google has said its AI products, including the Gemini app, will be off by default for school accounts starting next year, but it has declined to offer Google Search without AI summaries, saying the technology is too deeply built in. Educators worry the summaries can weaken research skills, ease cheating, and give students unreliable information. [1]",
+        {
+          "subhead": "Industry"
+        },
+        "Google paused construction of an AI data center in Farciennes, Belgium, after the Wallonia regional government called the work 'illegal construction' and a 'major offence,' the BBC reported. Regional officials had refused Google's request to change the site's cooling from air to water drawn from the nearby River Sambre, but work continued. Google said it remains committed to complying with local laws. Communities in several countries have pushed back on data centers' power and water use. [3]"
+      ],
+      "sources": [
+        {
+          "url": "https://nbclosangeles.com/news/local/lausd-disables-google-ai-overviews-reviews-google-search/3972510",
+          "title": "LAUSD disables Google AI Overviews, reviews Google search"
+        },
+        {
+          "url": "https://www.washingtonexaminer.com/policy/education/4816865/la-school-district-block-google-ai-search/",
+          "title": "LA school district blocks Google's AI search on school devices"
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/c9m2jz4vnmreo",
+          "title": "Google halts 'illegal construction' of Belgian AI data centre"
+        }
+      ]
+    }
+  }
+}

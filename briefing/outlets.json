@@ -786,6 +786,18 @@
       "checked": null
     },
     {
+      "id": "nbcla",
+      "name": "NBC Los Angeles (KNBC)",
+      "domains": [
+        "nbclosangeles.com"
+      ],
+      "lean": "Center-Left",
+      "tier": "high",
+      "mbfc": "Left-Center / High factual",
+      "adfontes": "Not rated",
+      "checked": "2026-11-29"
+    },
+    {
       "id": "nhbulletin",
       "name": "New Hampshire Bulletin",
       "domains": [
@@ -989,7 +1001,8 @@
         "gao.gov",
         "senate.gov",
         "house.gov",
-        "uscourts.gov"
+        "uscourts.gov",
+        "fdic.gov"
       ],
       "lean": "n/a (agency's own statement)",
       "tier": "primary",
