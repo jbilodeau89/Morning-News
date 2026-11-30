@@ -1,0 +1,102 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30 3:15 a.m. ET",
+  "note": "Monday edition covering the holiday weekend. Massachusetts had no new state policy news.",
+  "sections": {
+    "federal": {
+      "headline": "Congress returns facing a Dec. 11 shutdown deadline and a House vote on permitting reform",
+      "dek": "Plus a final rule on prediction-market data.",
+      "paragraphs": [
+        "Congress returns today for the final three weeks of the year, and of Republican control. Federal funding runs out at the end of Dec. 11, and the House plans to vote this week on a Senate-passed bill to speed up federal permits for energy, mining, and infrastructure projects. Anything not signed into law by Jan. 3 has to start over in the new Congress. [1]",
+        {
+          "subhead": "Budget"
+        },
+        "None of the 12 regular spending bills for the budget year that began Oct. 1 has become law, and no compromise has been filed, so Congress must pass full-year bills, another stopgap (a 'continuing resolution' that extends current funding), or a mix by Dec. 11 to avoid a partial shutdown. House Appropriations Chairman Tom Cole (R-Okla.) said he wants to move 'as many full-year FY27 bills as possible.' The annual defense policy bill is also unfinished. [1]",
+        {
+          "subhead": "Energy & environment"
+        },
+        "The permitting bill, which the Senate passed 62–33 on Nov. 19, would require most lawsuits challenging federal environmental reviews to be filed within 150 days instead of the current six years. Judges who find a review flawed could generally only send it back to the agency to fix while work continues, rather than cancel the approval, and agencies would find it harder to pull permits from projects that hold them all. It also rewrites the part of the National Historic Preservation Act that requires agencies to consult tribes about projects affecting historic and sacred places, which some Alaska Native organizations say weakens tribal consultation. If the House passes the Senate version unchanged, it goes to the president, whose White House has urged passage. [1]",
+        {
+          "subhead": "Financial regulation"
+        },
+        "The Commodity Futures Trading Commission published a final rule changing how certain fully collateralized 'event contracts', bets on yes-or-no outcomes like those traded on prediction markets, must be reported to regulators. Exchanges, brokers, and clearing firms will report them under a separate, simpler set of rules instead of the general swap-reporting requirements. The rule takes effect Jan. 29, 2027. [2]",
+        "Separately, the Federal Reserve and the Consumer Financial Protection Bureau raised the threshold below which consumer loans and leases are covered by federal Truth in Lending and Consumer Leasing protections from $73,400 to $76,300, effective Jan. 1, an annual inflation adjustment required by law. [3]"
+      ],
+      "sources": [
+        {
+          "url": "https://alaskanews.com/c/alaska-news/congress-returns-with-a-permitting-overhaul-an-alaska-judge-and-a-shutdown-deadline-2",
+          "title": "Congress returns with a permitting overhaul, an Alaska judge and a shutdown deadline"
+        },
+        {
+          "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24209/data-reporting-requirements-for-certain-event-contracts",
+          "title": "Data Reporting Requirements for Certain Event Contracts (final rule)"
+        },
+        {
+          "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24346/truth-in-lending-regulation-z",
+          "title": "Truth in Lending (Regulation Z) (final rule)"
+        }
+      ],
+      "source_note": "The Congress and permitting details come from Alaska News, rated mostly reliable; The Hill's week-ahead coverage blocked automated reading."
+    },
+    "world": {
+      "headline": "Spain's conservatives and far right win power; Swiss voters loosen arms-export rules",
+      "dek": "Plus Argentina's new limits on online gambling ads.",
+      "paragraphs": [
+        "Weekend votes in Europe will change policy in two countries. Spain's snap election put a conservative-led government within reach for the first time in eight years, with the anti-immigration Vox party likely to share power, and Swiss voters approved letting arms makers sell to allies at war. [1] [2]",
+        {
+          "subhead": "Europe"
+        },
+        "In Spain, the conservative People's Party led by Alberto Núñez Feijóo won Sunday's snap election, and together with the far-right Vox party took more than 48% of the vote, enough with a small regional ally to claim a parliamentary majority. That would give the far right a share of national power for the first time in more than half a century. Prime Minister Pedro Sánchez, in power for eight years, said his 'progressive bloc' had not been strong enough. [1]",
+        "Swiss voters approved, 54.3% to 45.7%, an amendment letting Swiss companies sell weapons to 36 Western countries, including all EU members, even when those countries are at war, and dropping the requirement that buyers consult Switzerland before passing Swiss arms on to others. Supporters said the change is needed to keep Switzerland's arms industry viable; opponents said it undermines the country's neutrality. The government says exports to Ukraine remain banned under neutrality law. [2]",
+        {
+          "subhead": "Americas"
+        },
+        "Argentina's Senate unanimously passed a law, already approved by the lower house in 2024, that bans advertising for online betting, including promotion by influencers and athletes, prohibits minors from using betting platforms, and requires biometric ID to verify users' ages, Al Jazeera reported. President Javier Milei's party, which had opposed the bill as unnecessary regulation, switched to support it on the last day it could be voted on; lawmakers credited pressure after Pope Leo XIV's visit to Argentina in early November. [3]"
+      ],
+      "sources": [
+        {
+          "url": "https://www.bbc.com/news/articles/cmly52nyq0ldo",
+          "title": "Spain's conservatives and far right head for power, after eight years of Sánchez"
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/cm93r0zgwnreo",
+          "title": "Switzerland votes to ease strict arms export rules"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/11/30/why-argentinas-congress-passed-gambling-restrictions-after-years-of-delay",
+          "title": "Why Argentina's Congress passed gambling restrictions after years of delay"
+        }
+      ]
+    },
+    "massachusetts": {},
+    "new_hampshire": {
+      "headline": "New Democratic majorities take over the Legislature on Wednesday",
+      "paragraphs": [
+        "The new Legislature convenes for Organization Day on Wednesday, Dec. 2, when Democrats take control of both chambers after the Nov. 3 election. House Democrats chose Rep. Alexis Simpson of Exeter as their nominee for speaker, 200–75, and Senate Democrats unanimously chose Rebecca Perkins Kwoka of Portsmouth for Senate president, in a chamber that will be 15–9 Democratic, the Union Leader reported. Republican Gov. Kelly Ayotte begins her second term in January. [1]",
+        "Both leaders have declined so far to name the bills they will push in 2027, saying they want to agree on priorities with their caucuses first. Ayotte has vetoed more than 30 bills from a Legislature controlled by her own party, which means the policy agenda will depend on whether Democrats can reach the two-thirds majorities needed to override vetoes or negotiate with her. Mayors have already filed bills to send more state aid to cities and towns for pensions, schools, and property-tax relief. [1] [2]"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yahoo.com/news/politics/articles/state-house-dome-women-lead-090100573.html",
+          "title": "State House Dome: Women to lead New Hampshire's House, Senate and governor's office (New Hampshire Union Leader, via Yahoo News)"
+        },
+        {
+          "url": "https://www.wmur.com/article/new-hampshire-mayors-local-aid-legislature-112526/74535356",
+          "title": "New Hampshire mayors hope for local aid changes under new Legislature"
+        }
+      ]
+    },
+    "ai": {
+      "headline": "Hackers likely used an AI tool to break into College Board systems, taking a financial-aid form offline",
+      "paragraphs": [
+        "The College Board, which runs the SAT and AP exams, said hackers got into the systems students use to create accounts and to file the CSS Profile, a financial-aid form many colleges and scholarship programs use, during the last weeks of application season. Names and email addresses of a 'subset' of users were exposed and some passwords were reset; the organization says it has seen no sign that test scores were accessed. It told NPR the attack appears to have used an open-source AI hacking tool the FBI warned about earlier this month. The CSS Profile, which often includes family income and tax details, was still offline Sunday. [1]"
+      ],
+      "sources": [
+        {
+          "url": "https://www.nhpr.org/2026-11-29/college-board-says-hackers-likely-used-ai-to-access-student-accounts",
+          "title": "College Board says hackers likely used AI to access student accounts (via NHPR)"
+        }
+      ]
+    }
+  }
+}

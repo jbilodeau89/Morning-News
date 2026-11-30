@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light dark">
+<title>Policy Briefing — Monday, November 30, 2026</title>
+<style>
+:root{--bg:#f7f5f0;--card:#fff;--ink:#1c1b19;--muted:#5f5b53;--line:#e4dfd4;--accent:#1f4e79;
+--labor:#8a4b0f;--labor-bg:#fbeedd;--health:#0d6b58;--health-bg:#dff3ec;--edu:#5a3d8a;--edu-bg:#ece5f7;
+--other:#4a4a4a;--other-bg:#ececec;--warn:#8a1c1c;--warn-bg:#fdecea;--caut:#7a5a00;--caut-bg:#fff6d9;
+--ok:#1d6b35;--ok-bg:#e2f3e7}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#151514;--card:#1f1f1d;--ink:#ecebe7;
+--muted:#a9a59c;--line:#34332f;--accent:#8fb8e3;--labor:#f0b070;--labor-bg:#3a2a18;--health:#6fd3b8;
+--health-bg:#17332b;--edu:#c3a9f0;--edu-bg:#2c2440;--other:#cfcfcf;--other-bg:#2e2e2e;--warn:#f2a3a3;
+--warn-bg:#3b1d1d;--caut:#f1d27a;--caut-bg:#3a3117;--ok:#8fdba5;--ok-bg:#1b3323}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:680px;margin:0 auto;padding:0 16px 48px}
+header.top{padding:28px 0 8px}
+.kicker{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0}
+h1{font-size:28px;line-height:1.2;margin:4px 0 2px}
+.date{color:var(--muted);margin:0}
+.stale{display:none;background:var(--caut-bg);color:var(--caut);border-radius:10px;padding:10px 12px;margin:14px 0 0;font-size:15px}
+.note{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:16px 0 0;font-size:16px}
+nav.jump{position:sticky;top:0;z-index:5;background:var(--bg);display:flex;flex-wrap:nowrap;gap:6px;padding:8px 0;scrollbar-width:none;margin-top:12px;border-bottom:1px solid var(--line);overflow-x:auto}
+nav.jump a{flex:0 0 auto;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 9px;font-size:13.5px;font-weight:600}
+nav.jump a span{color:var(--muted);font-weight:500;margin-left:3px}
+section.sec{scroll-margin-top:60px;padding-top:28px}
+.sec-kicker{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 2px}
+nav.jump::-webkit-scrollbar{display:none}
+h2{font-size:22px;margin:0 0 10px;padding-bottom:6px;border-bottom:2px solid var(--ink)}
+.empty{color:var(--muted);font-style:italic}
+.block{--c:var(--accent);--cbg:var(--other-bg);background:var(--card);border:1px solid var(--line);border-top:5px solid var(--c);border-radius:14px;margin:0 0 18px;overflow:hidden;scroll-margin-top:60px}
+.bk-labor{--c:var(--labor);--cbg:var(--labor-bg)}.bk-healthcare{--c:var(--health);--cbg:var(--health-bg)}.bk-education{--c:var(--edu);--cbg:var(--edu-bg)}
+.bk-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:14px 16px 0}
+.bk-head h3{font-size:21px;line-height:1.25;margin:0;color:var(--c)}
+.bk-count{font-size:13px;color:var(--muted);white-space:nowrap}
+.overview{background:var(--cbg);margin:12px 16px 0;border-radius:10px;padding:10px 12px}
+.overview p{margin:0}.ov-h{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--c);margin-bottom:2px!important}
+.toc{margin:12px 16px 0;padding-left:22px;font-size:15px}.toc li{margin:0 0 4px}.toc a{color:var(--ink);text-decoration-color:var(--line)}
+.item{padding:16px;border-top:1px solid var(--line);margin-top:14px;scroll-margin-top:60px}
+.item h4{font-size:18px;line-height:1.3;margin:0 0 4px}
+.status{font-size:13px;color:var(--muted);margin:0 0 10px}
+dl{margin:0}.row{margin:0 0 10px}
+dt{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+dd{margin:2px 0 0}
+.trust{border-radius:10px;padding:10px 12px;margin:0 0 12px;font-size:15px}
+.trust p{margin:0 0 4px}.trust ul{margin:4px 0 0;padding-left:18px}
+.trust-h{font-weight:700}
+.trust.warning{background:var(--warn-bg);color:var(--warn);border-left:4px solid var(--warn)}
+.trust.caution{background:var(--caut-bg);color:var(--caut);border-left:4px solid var(--caut)}
+.src-h{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin:12px 0 4px}
+.sources{list-style:none;margin:0;padding:0}
+.sources li{padding:8px 0;border-top:1px solid var(--line);font-size:15px;overflow-wrap:anywhere}
+.src-meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:3px;font-size:13px;color:var(--muted)}
+.outlet{font-weight:600;color:var(--ink)}
+.chip{border-radius:6px;padding:1px 7px;font-weight:600}
+.t-primary,.t-high{color:var(--ok);background:var(--ok-bg)}
+.t-mostly{color:var(--other);background:var(--other-bg)}
+.t-mixed{color:var(--caut);background:var(--caut-bg)}
+.t-low,.t-unrated{color:var(--warn);background:var(--warn-bg)}
+.spectrum{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:28px 0 0}
+.sp-h{margin:0 0 8px;font-weight:700;font-size:15px}
+.sp-row{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;text-align:center}
+.sp-cell{background:var(--bg);border-radius:8px;padding:6px 2px}
+.sp-n{display:block;font-size:20px;font-weight:700}.sp-l{display:block;font-size:11px;color:var(--muted)}
+.sp-f{margin:8px 0 0;font-size:13px;color:var(--muted)}
+footer{margin-top:28px;font-size:14px;color:var(--muted)}
+footer p{margin:0 0 8px}
+.archive li{margin:0 0 8px}
+.art{border-top-color:var(--accent)}
+.art-body{padding:16px 16px 4px}
+.art-body h3{font-size:22px;line-height:1.25;margin:0 0 6px}
+.dek{color:var(--muted);font-size:16px;margin:0 0 12px}
+.art-body p{margin:0 0 14px}
+.art-body h4.sub{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:18px 0 6px}
+.cite{display:inline-block;min-width:1.5em;padding:0 4px;margin:0 1px;border-radius:6px;font-size:12px;line-height:1.5;font-weight:700;text-align:center;text-decoration:none;vertical-align:2px;background:var(--ok-bg);color:var(--ok);border:1px solid transparent}
+.cite.weak{background:var(--caut-bg);color:var(--caut);border-color:var(--caut)}
+.art-src{padding:0 16px 12px;border-top:1px solid var(--line)}
+.sources.num li{display:flex;gap:8px;scroll-margin-top:60px}
+.sources.num .sn{flex:0 0 auto;font-weight:700;color:var(--muted);min-width:1.4em}
+.sources.num li:target{background:var(--caut-bg)}
+</style>
+
+</head>
+<body><div class="wrap">
+<header class="top">
+  <p class="kicker">Morning Policy Briefing</p>
+  <h1>What changed, and who it affects</h1>
+  <p class="date">Monday, November 30, 2026</p>
+  <p class="stale" id="stale"></p>
+  <p class="note">Monday edition covering the holiday weekend. Massachusetts had no new state policy news.</p>
+</header>
+<nav class="jump" aria-label="Sections"><a href="#federal">Federal</a><a href="#world">World</a><a href="#massachusetts">Mass.</a><a href="#new_hampshire">N.H.</a><a href="#ai">AI</a></nav>
+<section class="sec" id="federal"><h2>Federal</h2>
+<article class="block art" id="federal">
+  <div class="art-body">
+    <h3>Congress returns facing a Dec. 11 shutdown deadline and a House vote on permitting reform</h3>
+    <p class="dek">Plus a final rule on prediction-market data.</p>
+    
+    <p>Congress returns today for the final three weeks of the year, and of Republican control. Federal funding runs out at the end of Dec. 11, and the House plans to vote this week on a Senate-passed bill to speed up federal permits for energy, mining, and infrastructure projects. Anything not signed into law by Jan. 3 has to start over in the new Congress. <a class="cite" href="#federal-s1" title="Alaska News (alaskanews.com)" aria-label="Source 1">1</a></p><h4 class="sub">Budget</h4><p>None of the 12 regular spending bills for the budget year that began Oct. 1 has become law, and no compromise has been filed, so Congress must pass full-year bills, another stopgap (a &#x27;continuing resolution&#x27; that extends current funding), or a mix by Dec. 11 to avoid a partial shutdown. House Appropriations Chairman Tom Cole (R-Okla.) said he wants to move &#x27;as many full-year FY27 bills as possible.&#x27; The annual defense policy bill is also unfinished. <a class="cite" href="#federal-s1" title="Alaska News (alaskanews.com)" aria-label="Source 1">1</a></p><h4 class="sub">Energy &amp; environment</h4><p>The permitting bill, which the Senate passed 62–33 on Nov. 19, would require most lawsuits challenging federal environmental reviews to be filed within 150 days instead of the current six years. Judges who find a review flawed could generally only send it back to the agency to fix while work continues, rather than cancel the approval, and agencies would find it harder to pull permits from projects that hold them all. It also rewrites the part of the National Historic Preservation Act that requires agencies to consult tribes about projects affecting historic and sacred places, which some Alaska Native organizations say weakens tribal consultation. If the House passes the Senate version unchanged, it goes to the president, whose White House has urged passage. <a class="cite" href="#federal-s1" title="Alaska News (alaskanews.com)" aria-label="Source 1">1</a></p><h4 class="sub">Financial regulation</h4><p>The Commodity Futures Trading Commission published a final rule changing how certain fully collateralized &#x27;event contracts&#x27;, bets on yes-or-no outcomes like those traded on prediction markets, must be reported to regulators. Exchanges, brokers, and clearing firms will report them under a separate, simpler set of rules instead of the general swap-reporting requirements. The rule takes effect Jan. 29, 2027. <a class="cite" href="#federal-s2" title="Federal Register" aria-label="Source 2">2</a></p><p>Separately, the Federal Reserve and the Consumer Financial Protection Bureau raised the threshold below which consumer loans and leases are covered by federal Truth in Lending and Consumer Leasing protections from $73,400 to $76,300, effective Jan. 1, an annual inflation adjustment required by law. <a class="cite" href="#federal-s3" title="Federal Register" aria-label="Source 3">3</a></p>
+    <aside class="trust caution" role="note"><p class="trust-h">Source note</p><p>The Congress and permitting details come from Alaska News, rated mostly reliable; The Hill&#x27;s week-ahead coverage blocked automated reading.</p></aside>
+  </div>
+  <div class="art-src"><p class="src-h">Sources</p><ol class="sources num"><li id="federal-s1"><span class="sn">1</span><div><a href="https://alaskanews.com/c/alaska-news/congress-returns-with-a-permitting-overhaul-an-alaska-judge-and-a-shutdown-deadline-2" target="_blank" rel="noopener">Congress returns with a permitting overhaul, an Alaska judge and a shutdown deadline</a><span class="src-meta"><span class="outlet">Alaska News (alaskanews.com)</span><span class="chip t-mostly" title="Alaska News (alaskanews.com) — lean: Center. Media Bias/Fact Check: Least Biased / High factual (newer outlet; AI-assisted publishing). Ad Fontes Media: Not rated.">Rated mostly reliable</span><span class="lean">Center</span></span></div></li><li id="federal-s2"><span class="sn">2</span><div><a href="https://www.federalregister.gov/documents/2026/11/30/2026-24209/data-reporting-requirements-for-certain-event-contracts" target="_blank" rel="noopener">Data Reporting Requirements for Certain Event Contracts (final rule)</a><span class="src-meta"><span class="outlet">Federal Register</span><span class="chip t-primary" title="Federal Register — lean: n/a. Media Bias/Fact Check: n/a (official record). Ad Fontes Media: n/a.">Official government document or record</span><span class="lean">n/a</span></span></div></li><li id="federal-s3"><span class="sn">3</span><div><a href="https://www.federalregister.gov/documents/2026/11/30/2026-24346/truth-in-lending-regulation-z" target="_blank" rel="noopener">Truth in Lending (Regulation Z) (final rule)</a><span class="src-meta"><span class="outlet">Federal Register</span><span class="chip t-primary" title="Federal Register — lean: n/a. Media Bias/Fact Check: n/a (official record). Ad Fontes Media: n/a.">Official government document or record</span><span class="lean">n/a</span></span></div></li></ol></div>
+</article></section><section class="sec" id="world"><h2>World</h2>
+<article class="block art" id="world">
+  <div class="art-body">
+    <h3>Spain&#x27;s conservatives and far right win power; Swiss voters loosen arms-export rules</h3>
+    <p class="dek">Plus Argentina&#x27;s new limits on online gambling ads.</p>
+    <aside class="trust warning" role="note"><p class="trust-h">Check the sources</p><p>Nothing in this section is confirmed by a highly rated outlet or an official record.</p><ul><li><strong>Sources 1, 2: Rated mostly reliable.</strong> BBC News — lean: Center. Media Bias/Fact Check: Least Biased / Mostly Factual. Ad Fontes Media: Middle / Reliable, Analysis/Fact Reporting.</li><li><strong>Source 3: Rated mixed reliability.</strong> Al Jazeera English — lean: Center-Left. Media Bias/Fact Check: Left-Center / Mixed factual. Ad Fontes Media: Skews Left / Reliable, Analysis/Fact Reporting.</li></ul></aside>
+    <p>Weekend votes in Europe will change policy in two countries. Spain&#x27;s snap election put a conservative-led government within reach for the first time in eight years, with the anti-immigration Vox party likely to share power, and Swiss voters approved letting arms makers sell to allies at war. <a class="cite" href="#world-s1" title="BBC News" aria-label="Source 1">1</a> <a class="cite" href="#world-s2" title="BBC News" aria-label="Source 2">2</a></p><h4 class="sub">Europe</h4><p>In Spain, the conservative People&#x27;s Party led by Alberto Núñez Feijóo won Sunday&#x27;s snap election, and together with the far-right Vox party took more than 48% of the vote, enough with a small regional ally to claim a parliamentary majority. That would give the far right a share of national power for the first time in more than half a century. Prime Minister Pedro Sánchez, in power for eight years, said his &#x27;progressive bloc&#x27; had not been strong enough. <a class="cite" href="#world-s1" title="BBC News" aria-label="Source 1">1</a></p><p>Swiss voters approved, 54.3% to 45.7%, an amendment letting Swiss companies sell weapons to 36 Western countries, including all EU members, even when those countries are at war, and dropping the requirement that buyers consult Switzerland before passing Swiss arms on to others. Supporters said the change is needed to keep Switzerland&#x27;s arms industry viable; opponents said it undermines the country&#x27;s neutrality. The government says exports to Ukraine remain banned under neutrality law. <a class="cite" href="#world-s2" title="BBC News" aria-label="Source 2">2</a></p><h4 class="sub">Americas</h4><p>Argentina&#x27;s Senate unanimously passed a law, already approved by the lower house in 2024, that bans advertising for online betting, including promotion by influencers and athletes, prohibits minors from using betting platforms, and requires biometric ID to verify users&#x27; ages, Al Jazeera reported. President Javier Milei&#x27;s party, which had opposed the bill as unnecessary regulation, switched to support it on the last day it could be voted on; lawmakers credited pressure after Pope Leo XIV&#x27;s visit to Argentina in early November. <a class="cite weak" href="#world-s3" title="Al Jazeera English" aria-label="Source 3">3</a></p>
+    
+  </div>
+  <div class="art-src"><p class="src-h">Sources</p><ol class="sources num"><li id="world-s1"><span class="sn">1</span><div><a href="https://www.bbc.com/news/articles/cmly52nyq0ldo" target="_blank" rel="noopener">Spain&#x27;s conservatives and far right head for power, after eight years of Sánchez</a><span class="src-meta"><span class="outlet">BBC News</span><span class="chip t-mostly" title="BBC News — lean: Center. Media Bias/Fact Check: Least Biased / Mostly Factual. Ad Fontes Media: Middle / Reliable, Analysis/Fact Reporting.">Rated mostly reliable</span><span class="lean">Center</span></span></div></li><li id="world-s2"><span class="sn">2</span><div><a href="https://www.bbc.com/news/articles/cm93r0zgwnreo" target="_blank" rel="noopener">Switzerland votes to ease strict arms export rules</a><span class="src-meta"><span class="outlet">BBC News</span><span class="chip t-mostly" title="BBC News — lean: Center. Media Bias/Fact Check: Least Biased / Mostly Factual. Ad Fontes Media: Middle / Reliable, Analysis/Fact Reporting.">Rated mostly reliable</span><span class="lean">Center</span></span></div></li><li id="world-s3"><span class="sn">3</span><div><a href="https://www.aljazeera.com/news/2026/11/30/why-argentinas-congress-passed-gambling-restrictions-after-years-of-delay" target="_blank" rel="noopener">Why Argentina&#x27;s Congress passed gambling restrictions after years of delay</a><span class="src-meta"><span class="outlet">Al Jazeera English</span><span class="chip t-mixed" title="Al Jazeera English — lean: Center-Left. Media Bias/Fact Check: Left-Center / Mixed factual. Ad Fontes Media: Skews Left / Reliable, Analysis/Fact Reporting.">Rated mixed reliability</span><span class="lean">Center-Left</span></span></div></li></ol></div>
+</article></section><section class="sec" id="massachusetts"><h2>Massachusetts</h2><p class="empty">No Massachusetts policy news of real substance today.</p></section><section class="sec" id="new_hampshire"><h2>New Hampshire</h2>
+<article class="block art" id="new_hampshire">
+  <div class="art-body">
+    <h3>New Democratic majorities take over the Legislature on Wednesday</h3>
+    
+    
+    <p>The new Legislature convenes for Organization Day on Wednesday, Dec. 2, when Democrats take control of both chambers after the Nov. 3 election. House Democrats chose Rep. Alexis Simpson of Exeter as their nominee for speaker, 200–75, and Senate Democrats unanimously chose Rebecca Perkins Kwoka of Portsmouth for Senate president, in a chamber that will be 15–9 Democratic, the Union Leader reported. Republican Gov. Kelly Ayotte begins her second term in January. <a class="cite" href="#new_hampshire-s1" title="Yahoo News" aria-label="Source 1">1</a></p><p>Both leaders have declined so far to name the bills they will push in 2027, saying they want to agree on priorities with their caucuses first. Ayotte has vetoed more than 30 bills from a Legislature controlled by her own party, which means the policy agenda will depend on whether Democrats can reach the two-thirds majorities needed to override vetoes or negotiate with her. Mayors have already filed bills to send more state aid to cities and towns for pensions, schools, and property-tax relief. <a class="cite" href="#new_hampshire-s1" title="Yahoo News" aria-label="Source 1">1</a> <a class="cite" href="#new_hampshire-s2" title="WMUR" aria-label="Source 2">2</a></p>
+    
+  </div>
+  <div class="art-src"><p class="src-h">Sources</p><ol class="sources num"><li id="new_hampshire-s1"><span class="sn">1</span><div><a href="https://www.yahoo.com/news/politics/articles/state-house-dome-women-lead-090100573.html" target="_blank" rel="noopener">State House Dome: Women to lead New Hampshire&#x27;s House, Senate and governor&#x27;s office (New Hampshire Union Leader, via Yahoo News)</a><span class="src-meta"><span class="outlet">Yahoo News</span><span class="chip t-high" title="Yahoo News — lean: Center-Left. Media Bias/Fact Check: Left-Center / High factual. Ad Fontes Media: Rated (score not confirmed).">Rated highly reliable</span><span class="lean">Center-Left</span></span></div></li><li id="new_hampshire-s2"><span class="sn">2</span><div><a href="https://www.wmur.com/article/new-hampshire-mayors-local-aid-legislature-112526/74535356" target="_blank" rel="noopener">New Hampshire mayors hope for local aid changes under new Legislature</a><span class="src-meta"><span class="outlet">WMUR</span><span class="chip t-high" title="WMUR — lean: Center. Media Bias/Fact Check: Least Biased / High factual. Ad Fontes Media: Not rated.">Rated highly reliable</span><span class="lean">Center</span></span></div></li></ol></div>
+</article></section><section class="sec" id="ai"><h2>Artificial Intelligence</h2>
+<article class="block art" id="ai">
+  <div class="art-body">
+    <h3>Hackers likely used an AI tool to break into College Board systems, taking a financial-aid form offline</h3>
+    
+    
+    <p>The College Board, which runs the SAT and AP exams, said hackers got into the systems students use to create accounts and to file the CSS Profile, a financial-aid form many colleges and scholarship programs use, during the last weeks of application season. Names and email addresses of a &#x27;subset&#x27; of users were exposed and some passwords were reset; the organization says it has seen no sign that test scores were accessed. It told NPR the attack appears to have used an open-source AI hacking tool the FBI warned about earlier this month. The CSS Profile, which often includes family income and tax details, was still offline Sunday. <a class="cite" href="#ai-s1" title="NHPR (New Hampshire Public Radio)" aria-label="Source 1">1</a></p>
+    
+  </div>
+  <div class="art-src"><p class="src-h">Sources</p><ol class="sources num"><li id="ai-s1"><span class="sn">1</span><div><a href="https://www.nhpr.org/2026-11-29/college-board-says-hackers-likely-used-ai-to-access-student-accounts" target="_blank" rel="noopener">College Board says hackers likely used AI to access student accounts (via NHPR)</a><span class="src-meta"><span class="outlet">NHPR (New Hampshire Public Radio)</span><span class="chip t-high" title="NHPR (New Hampshire Public Radio) — lean: Center-Left. Media Bias/Fact Check: Left-Center / High factual. Ad Fontes Media: Not rated.">Rated highly reliable</span><span class="lean">Center-Left</span></span></div></li></ol></div>
+</article></section>
+<section class="spectrum" aria-label="Political lean of outlets cited"><p class="sp-h">Outlets cited today, by lean</p><div class="sp-row"><div class="sp-cell"><span class="sp-n">0</span><span class="sp-l">Left</span></div><div class="sp-cell"><span class="sp-n">3</span><span class="sp-l">Center-Left</span></div><div class="sp-cell"><span class="sp-n">3</span><span class="sp-l">Center</span></div><div class="sp-cell"><span class="sp-n">0</span><span class="sp-l">Center-Right</span></div><div class="sp-cell"><span class="sp-n">0</span><span class="sp-l">Right</span></div></div><p class="sp-f">Official records and agency documents are not counted.</p></section>
+<footer>
+  <p>Reliability and lean labels summarize ratings from Media Bias/Fact Check and Ad Fontes Media.
+  The weaker a source's rating, the more prominently this page flags it.</p>
+  <p>Compiled 2026-11-30 3:15 a.m. ET.</p>
+  <p><a href="../archive/index.html">Past briefings</a></p>
+</footer>
+<script>
+(function(){try{var d="2026-11-30";var now=new Date();
+var et=new Intl.DateTimeFormat('en-CA',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit'}).format(now);
+if(et>d){var el=document.getElementById('stale');el.textContent="Heads up: this is the "+d+" briefing. Today's hasn't been published yet.";el.style.display='block';}}catch(e){}})();
+</script></div></body>
+</html>

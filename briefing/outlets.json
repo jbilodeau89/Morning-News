@@ -629,6 +629,19 @@
       "checked": null
     },
     {
+      "id": "alaskanews",
+      "name": "Alaska News (alaskanews.com)",
+      "domains": [
+        "alaskanews.com"
+      ],
+      "lean": "Center",
+      "tier": "mostly",
+      "mbfc": "Least Biased / High factual (newer outlet; AI-assisted publishing)",
+      "adfontes": "Not rated",
+      "checked": "2026-11-30",
+      "note": "Rated 'mostly' because Ad Fontes has not rated it and MBFC flags its AI-assisted, high-volume model."
+    },
+    {
       "id": "scotusblog",
       "name": "SCOTUSblog",
       "domains": [
