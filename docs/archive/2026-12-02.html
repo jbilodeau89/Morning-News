@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light dark">
+<title>Policy Briefing — Wednesday, December 2, 2026</title>
+<style>
+:root{--bg:#f7f5f0;--card:#fff;--ink:#1c1b19;--muted:#5f5b53;--line:#e4dfd4;--accent:#1f4e79;
+--labor:#8a4b0f;--labor-bg:#fbeedd;--health:#0d6b58;--health-bg:#dff3ec;--edu:#5a3d8a;--edu-bg:#ece5f7;
+--other:#4a4a4a;--other-bg:#ececec;--warn:#8a1c1c;--warn-bg:#fdecea;--caut:#7a5a00;--caut-bg:#fff6d9;
+--ok:#1d6b35;--ok-bg:#e2f3e7}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#151514;--card:#1f1f1d;--ink:#ecebe7;
+--muted:#a9a59c;--line:#34332f;--accent:#8fb8e3;--labor:#f0b070;--labor-bg:#3a2a18;--health:#6fd3b8;
+--health-bg:#17332b;--edu:#c3a9f0;--edu-bg:#2c2440;--other:#cfcfcf;--other-bg:#2e2e2e;--warn:#f2a3a3;
+--warn-bg:#3b1d1d;--caut:#f1d27a;--caut-bg:#3a3117;--ok:#8fdba5;--ok-bg:#1b3323}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:680px;margin:0 auto;padding:0 16px 48px}
+header.top{padding:28px 0 8px}
+.kicker{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0}
+h1{font-size:28px;line-height:1.2;margin:4px 0 2px}
+.date{color:var(--muted);margin:0}
+.stale{display:none;background:var(--caut-bg);color:var(--caut);border-radius:10px;padding:10px 12px;margin:14px 0 0;font-size:15px}
+.note{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:16px 0 0;font-size:16px}
+nav.jump{position:sticky;top:0;z-index:5;background:var(--bg);display:flex;flex-wrap:nowrap;gap:6px;padding:8px 0;scrollbar-width:none;margin-top:12px;border-bottom:1px solid var(--line);overflow-x:auto}
+nav.jump a{flex:0 0 auto;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 9px;font-size:13.5px;font-weight:600}
+nav.jump a span{color:var(--muted);font-weight:500;margin-left:3px}
+section.sec{scroll-margin-top:60px;padding-top:28px}
+.sec-kicker{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 2px}
+nav.jump::-webkit-scrollbar{display:none}
+h2{font-size:22px;margin:0 0 10px;padding-bottom:6px;border-bottom:2px solid var(--ink)}
+.empty{color:var(--muted);font-style:italic}
+.block{--c:var(--accent);--cbg:var(--other-bg);background:var(--card);border:1px solid var(--line);border-top:5px solid var(--c);border-radius:14px;margin:0 0 18px;overflow:hidden;scroll-margin-top:60px}
+.bk-labor{--c:var(--labor);--cbg:var(--labor-bg)}.bk-healthcare{--c:var(--health);--cbg:var(--health-bg)}.bk-education{--c:var(--edu);--cbg:var(--edu-bg)}
+.bk-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:14px 16px 0}
+.bk-head h3{font-size:21px;line-height:1.25;margin:0;color:var(--c)}
+.bk-count{font-size:13px;color:var(--muted);white-space:nowrap}
+.overview{background:var(--cbg);margin:12px 16px 0;border-radius:10px;padding:10px 12px}
+.overview p{margin:0}.ov-h{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--c);margin-bottom:2px!important}
+.toc{margin:12px 16px 0;padding-left:22px;font-size:15px}.toc li{margin:0 0 4px}.toc a{color:var(--ink);text-decoration-color:var(--line)}
+.item{padding:16px;border-top:1px solid var(--line);margin-top:14px;scroll-margin-top:60px}
+.item h4{font-size:18px;line-height:1.3;margin:0 0 4px}
+.status{font-size:13px;color:var(--muted);margin:0 0 10px}
+dl{margin:0}.row{margin:0 0 10px}
+dt{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+dd{margin:2px 0 0}
+.trust{border-radius:10px;padding:10px 12px;margin:0 0 12px;font-size:15px}
+.trust p{margin:0 0 4px}.trust ul{margin:4px 0 0;padding-left:18px}
+.trust-h{font-weight:700}
+.trust.warning{background:var(--warn-bg);color:var(--warn);border-left:4px solid var(--warn)}
+.trust.caution{background:var(--caut-bg);color:var(--caut);border-left:4px solid var(--caut)}
+.src-h{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin:12px 0 4px}
+.sources{list-style:none;margin:0;padding:0}
+.sources li{padding:8px 0;border-top:1px solid var(--line);font-size:15px;overflow-wrap:anywhere}
+.src-meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:3px;font-size:13px;color:var(--muted)}
+.outlet{font-weight:600;color:var(--ink)}
+.chip{border-radius:6px;padding:1px 7px;font-weight:600}
+.t-primary,.t-high{color:var(--ok);background:var(--ok-bg)}
+.t-mostly{color:var(--other);background:var(--other-bg)}
+.t-mixed{color:var(--caut);background:var(--caut-bg)}
+.t-low,.t-unrated{color:var(--warn);background:var(--warn-bg)}
+.spectrum{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:28px 0 0}
+.sp-h{margin:0 0 8px;font-weight:700;font-size:15px}
+.sp-row{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;text-align:center}
+.sp-cell{background:var(--bg);border-radius:8px;padding:6px 2px}
+.sp-n{display:block;font-size:20px;font-weight:700}.sp-l{display:block;font-size:11px;color:var(--muted)}
+.sp-f{margin:8px 0 0;font-size:13px;color:var(--muted)}
+footer{margin-top:28px;font-size:14px;color:var(--muted)}
+footer p{margin:0 0 8px}
+.archive li{margin:0 0 8px}
+.art{border-top-color:var(--accent)}
+.art-body{padding:16px 16px 4px}
+.art-body h3{font-size:22px;line-height:1.25;margin:0 0 6px}
+.dek{color:var(--muted);font-size:16px;margin:0 0 12px}
+.art-body p{margin:0 0 14px}
+.art-body h4.sub{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:18px 0 6px}
+.cite{display:inline-block;min-width:1.5em;padding:0 4px;margin:0 1px;border-radius:6px;font-size:12px;line-height:1.5;font-weight:700;text-align:center;text-decoration:none;vertical-align:2px;background:var(--ok-bg);color:var(--ok);border:1px solid transparent}
+.cite.weak{background:var(--caut-bg);color:var(--caut);border-color:var(--caut)}
+.art-src{padding:0 16px 12px;border-top:1px solid var(--line)}
+.sources.num li{display:flex;gap:8px;scroll-margin-top:60px}
+.sources.num .sn{flex:0 0 auto;font-weight:700;color:var(--muted);min-width:1.4em}
+.sources.num li:target{background:var(--caut-bg)}
+</style>
+
+</head>
+<body><div class="wrap">
+<header class="top">
+  <p class="kicker">Morning Policy Briefing</p>
+  <h1>What changed, and who it affects</h1>
+  <p class="date">Wednesday, December 2, 2026</p>
+  <p class="stale" id="stale"></p>
+  
+</header>
+<nav class="jump" aria-label="Sections"><a href="#federal">Federal</a><a href="#world">World</a><a href="#massachusetts">Mass.</a><a href="#new_hampshire">N.H.</a><a href="#ai">AI</a></nav>
+<section class="sec" id="federal"><h2>Federal</h2>
+<article class="block art" id="federal">
+  <div class="art-body">
+    <h3>Congress sends a sweeping permitting overhaul to Trump; House votes to let Epstein survivors sue the Justice Department</h3>
+    <p class="dek">Plus a coming push to let employers fund workers&#x27; individual health plans, and a Supreme Court case on seizing property as punishment.</p>
+    
+    <p>The House gave final approval to a sweeping overhaul of federal permitting law, sending it to a president who has said he will sign it, and nearly unanimously passed a bill giving Jeffrey Epstein&#x27;s survivors new legal rights against the Justice Department. Cabinet officials also previewed a health-coverage rule for 2027. <a class="cite" href="#federal-s1" title="NPR" aria-label="Source 1">1</a> <a class="cite" href="#federal-s3" title="NPR" aria-label="Source 3">3</a> <a class="cite weak" href="#federal-s4" title="Washington Examiner" aria-label="Source 4">4</a></p><h4 class="sub">Health care</h4><p>Health and Human Services Secretary Robert F. Kennedy Jr., Labor Secretary Keith Sonderling, and Small Business Administration head Kelly Loeffler said the administration will propose a rule in 2027 to encourage employers to give workers money to buy their own individual-market health plans instead of offering a group plan, the Washington Examiner reported. These &#x27;CHOICE Arrangements,&#x27; created in 2019 under the name Individual Coverage Health Reimbursement Arrangements, have had low uptake: about 11,000 employers offered them after five years, against a projected 800,000. Officials did not say what the rule would contain. About 182 million Americans get coverage through work. <a class="cite weak" href="#federal-s4" title="Washington Examiner" aria-label="Source 4">4</a></p><h4 class="sub">Energy &amp; environment</h4><p>The House passed the Bipartisan American Affordability and Jobs Act 249–176, with 46 Democrats joining Republicans, after the Senate passed it 62–33 in November. The law would speed approvals for energy and infrastructure projects of all kinds, from data centers and gas plants to wind and solar farms, by changing the National Environmental Policy Act, the Clean Water Act, the Endangered Species Act, and the National Historic Preservation Act. Supporters, including clean-energy and fossil-fuel industries and some environmental groups, say it will strengthen the grid and lower energy costs. Tribal, environmental, and historic-preservation groups and some climate scientists say it weakens bedrock protections and moved without enough debate. President Trump has called it a &#x27;BIG WIN for U.S. ENERGY INDEPENDENCE.&#x27; <a class="cite" href="#federal-s1" title="NPR" aria-label="Source 1">1</a> <a class="cite weak" href="#federal-s2" title="Washington Examiner" aria-label="Source 2">2</a></p><h4 class="sub">Justice</h4><p>The House voted 419–4 for the Epstein Files Transparency Act II, sponsored by Rep. Thomas Massie (R-Ky.) and forced to the floor by a discharge petition, a procedure that bypasses leadership. It would let Epstein&#x27;s survivors and state attorneys sue the Justice Department for withholding or mishandling Epstein records, and give survivors access to unredacted files about themselves. Survivors say last year&#x27;s release exposed their personal information while blacking out the names of possible co-conspirators; the Justice Department admitted redaction errors in February. The bill goes to the Senate. <a class="cite" href="#federal-s3" title="NPR" aria-label="Source 3">3</a></p><h4 class="sub">Courts</h4><p>The Supreme Court appeared divided over whether Alaska violated the Constitution&#x27;s ban on excessive fines by permanently confiscating a $95,000 plane used to fly beer into a village that had banned alcohol. A 2004 Alaska law lets remote villages ban liquor and requires forfeiture of any aircraft, vehicle, or boat used to break those bans. Arguments in the case over assault-weapons bans in Connecticut and the Chicago area are today. <a class="cite" href="#federal-s5" title="NPR" aria-label="Source 5">5</a></p>
+    <aside class="trust caution" role="note"><p class="trust-h">Source note</p><p>Citations shown in yellow come from outlets with weaker reliability ratings; the text names the outlet wherever it relies on them.</p><ul><li><strong>Sources 2, 4: Rated mixed reliability.</strong> Washington Examiner — lean: Right. Media Bias/Fact Check: Right / Mixed factual. Ad Fontes Media: Skews Right / Generally Reliable, Analysis or Other Issues.</li></ul></aside>
+  </div>
+  <div class="art-src"><p class="src-h">Sources</p><ol class="sources num"><li id="federal-s1"><span class="sn">1</span><div><a href="https://www.npr.org/2026/12/01/nx-s1-6060144/house-permitting-reform-bill-baaja" target="_blank" rel="noopener">House sends sweeping permitting bill that&#x27;s split environmentalists to Trump&#x27;s desk</a><span class="src-meta"><span class="outlet">NPR</span><span class="chip t-high" title="NPR — lean: Center-Left. Media Bias/Fact Check: Left-Center / High factual. Ad Fontes Media: Skews Left / Reliable.">Rated highly reliable</span><span class="lean">Center-Left</span></span></div></li><li id="federal-s2"><span class="sn">2</span><div><a href="https://www.washingtonexaminer.com/policy/energy-and-environment/4819419/46-democrats-joined-republicans-pass-permitting-reform-in-the-house/" target="_blank" rel="noopener">The 46 House Democrats who joined Republicans to pass permitting reform</a><span class="src-meta"><span class="outlet">Washington Examiner</span><span class="chip t-mixed" title="Washington Examiner — lean: Right. Media Bias/Fact Check: Right / Mixed factual. Ad Fontes Media: Skews Right / Generally Reliable, Analysis or Other Issues.">Rated mixed reliability</span><span class="lean">Right</span></span></div></li><li id="federal-s3"><span class="sn">3</span><div><a href="https://www.npr.org/2026/12/01/nx-s1-6060151/jeffrey-epstein-files-transparency-survivors" target="_blank" rel="noopener">Bill allowing Epstein survivors to sue the Justice Department passes in the House</a><span class="src-meta"><span class="outlet">NPR</span><span class="chip t-high" title="NPR — lean: Center-Left. Media Bias/Fact Check: Left-Center / High factual. Ad Fontes Media: Skews Left / Reliable.">Rated highly reliable</span><span class="lean">Center-Left</span></span></div></li><li id="federal-s4"><span class="sn">4</span><div><a href="https://www.washingtonexaminer.com/policy/healthcare/4818812/trump-administration-business-employees-individual-health-insurance/" target="_blank" rel="noopener">Trump admin eyes helping employees buy their own insurance</a><span class="src-meta"><span class="outlet">Washington Examiner</span><span class="chip t-mixed" title="Washington Examiner — lean: Right. Media Bias/Fact Check: Right / Mixed factual. Ad Fontes Media: Skews Right / Generally Reliable, Analysis or Other Issues.">Rated mixed reliability</span><span class="lean">Right</span></span></div></li><li id="federal-s5"><span class="sn">5</span><div><a href="https://www.npr.org/2026/12/01/nx-s1-6060224/supreme-court-alaska-beer-plane-fine" target="_blank" rel="noopener">Supreme Court justices seem split over fine for a beer-carrying plane in Alaska</a><span class="src-meta"><span class="outlet">NPR</span><span class="chip t-high" title="NPR — lean: Center-Left. Media Bias/Fact Check: Left-Center / High factual. Ad Fontes Media: Skews Left / Reliable.">Rated highly reliable</span><span class="lean">Center-Left</span></span></div></li></ol></div>
+</article></section><section class="sec" id="world"><h2>World</h2>
+<article class="block art" id="world">
+  <div class="art-body">
+    <h3>UN investigators cite possible war crimes in Lebanon; Turkey to get F-35s after giving up Russian missiles</h3>
+    <p class="dek">Plus Kim Jong Un&#x27;s state visit to Beijing, India&#x27;s vote to enlarge its parliament, and a deadly migrant shipwreck off Mauritania.</p>
+    <aside class="trust warning" role="note"><p class="trust-h">Check the sources</p><p>Nothing in this section is confirmed by a highly rated outlet or an official record.</p><ul><li><strong>Sources 1, 3, 4, 5: Rated mostly reliable.</strong> BBC News — lean: Center. Media Bias/Fact Check: Least Biased / Mostly Factual. Ad Fontes Media: Middle / Reliable, Analysis/Fact Reporting.</li><li><strong>Source 2: Rated mixed reliability.</strong> Washington Examiner — lean: Right. Media Bias/Fact Check: Right / Mixed factual. Ad Fontes Media: Skews Right / Generally Reliable, Analysis or Other Issues.</li></ul></aside>
+    <p>A UN report accused Israel of possible war crimes in Lebanon, the U.S. reversed a 2019 decision barring Turkey from buying F-35 fighters, and China and North Korea pledged closer ties during Kim Jong Un&#x27;s first state visit to Beijing. <a class="cite" href="#world-s1" title="BBC News" aria-label="Source 1">1</a> <a class="cite weak" href="#world-s2" title="Washington Examiner" aria-label="Source 2">2</a> <a class="cite" href="#world-s3" title="BBC News" aria-label="Source 3">3</a></p><h4 class="sub">Middle East</h4><p>The UN human rights office said there are reasonable grounds to believe Israel committed war crimes in its conflict with Hezbollah in Lebanon since March, and that its conduct may amount to crimes against humanity, citing airstrikes that &#x27;deliberately targeted and killed&#x27; identifiable first responders and journalists and the &#x27;forcible transfer&#x27; of hundreds of thousands of civilians in southern Lebanon. The report also found Hezbollah may have committed war crimes. Israel rejected the report as biased. <a class="cite" href="#world-s1" title="BBC News" aria-label="Source 1">1</a></p><p>President Trump said the U.S. will sell F-35 fighter jets to Turkey after it agreed to give up its Russian-made S-400 air-defense system, reversing the 2019 decision, made over security concerns, that expelled Turkey from the F-35 program, the Washington Examiner reported. Trump did not say how many jets or what will happen to the S-400s; Congress barred the sale in 2019, and some lawmakers have objected to reviving it. <a class="cite weak" href="#world-s2" title="Washington Examiner" aria-label="Source 2">2</a></p><h4 class="sub">Asia</h4><p>Kim Jong Un and Chinese President Xi Jinping agreed to expand political and economic cooperation, according to North Korean state media, and Xi pledged &#x27;firm support&#x27; for Kim&#x27;s leadership, according to Chinese state media. It is the first state visit by a North Korean leader to China since 1982. <a class="cite" href="#world-s3" title="BBC News" aria-label="Source 3">3</a></p><p>India&#x27;s lower house approved Prime Minister Narendra Modi&#x27;s plan to enlarge the Lok Sabha and redraw constituencies, after the government guaranteed that no state would lose its share of seats. The upper house must also approve it. <a class="cite" href="#world-s4" title="BBC News" aria-label="Source 4">4</a></p><h4 class="sub">Africa</h4><p>At least 224 people died when a boat carrying 395 migrants from Senegal toward Spain capsized off Nouadhibou, Mauritania, a Senegalese official told the BBC; 171 survived. <a class="cite" href="#world-s5" title="BBC News" aria-label="Source 5">5</a></p>
+    
+  </div>
+  <div class="art-src"><p class="src-h">Sources</p><ol class="sources num"><li id="world-s1"><span class="sn">1</span><div><a href="https://www.bbc.com/news/articles/cqj6l9z18rn5o" target="_blank" rel="noopener">UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict</a><span class="src-meta"><span class="outlet">BBC News</span><span class="chip t-mostly" title="BBC News — lean: Center. Media Bias/Fact Check: Least Biased / Mostly Factual. Ad Fontes Media: Middle / Reliable, Analysis/Fact Reporting.">Rated mostly reliable</span><span class="lean">Center</span></span></div></li><li id="world-s2"><span class="sn">2</span><div><a href="https://www.washingtonexaminer.com/news/white-house/4819216/trump-reversal-from-first-administration-turkey-f35s-dropping-russian-missile-contract/" target="_blank" rel="noopener">Trump gives Turkey F-35s in exchange for dropping Russian missile contract</a><span class="src-meta"><span class="outlet">Washington Examiner</span><span class="chip t-mixed" title="Washington Examiner — lean: Right. Media Bias/Fact Check: Right / Mixed factual. Ad Fontes Media: Skews Right / Generally Reliable, Analysis or Other Issues.">Rated mixed reliability</span><span class="lean">Right</span></span></div></li><li id="world-s3"><span class="sn">3</span><div><a href="https://www.bbc.com/news/articles/c6j9myvpx1xvo" target="_blank" rel="noopener">North Korea and China pledged closer ties in Kim&#x27;s first state visit</a><span class="src-meta"><span class="outlet">BBC News</span><span class="chip t-mostly" title="BBC News — lean: Center. Media Bias/Fact Check: Least Biased / Mostly Factual. Ad Fontes Media: Middle / Reliable, Analysis/Fact Reporting.">Rated mostly reliable</span><span class="lean">Center</span></span></div></li><li id="world-s4"><span class="sn">4</span><div><a href="https://www.bbc.com/news/articles/c60qjpp72l3go" target="_blank" rel="noopener">India wants a bigger parliament – but who wins, who loses?</a><span class="src-meta"><span class="outlet">BBC News</span><span class="chip t-mostly" title="BBC News — lean: Center. Media Bias/Fact Check: Least Biased / Mostly Factual. Ad Fontes Media: Middle / Reliable, Analysis/Fact Reporting.">Rated mostly reliable</span><span class="lean">Center</span></span></div></li><li id="world-s5"><span class="sn">5</span><div><a href="https://www.bbc.com/news/articles/cqkg7d1z4yv1o" target="_blank" rel="noopener">More than 220 migrants die after boat capsizes off Mauritania, official says</a><span class="src-meta"><span class="outlet">BBC News</span><span class="chip t-mostly" title="BBC News — lean: Center. Media Bias/Fact Check: Least Biased / Mostly Factual. Ad Fontes Media: Middle / Reliable, Analysis/Fact Reporting.">Rated mostly reliable</span><span class="lean">Center</span></span></div></li></ol></div>
+</article></section><section class="sec" id="massachusetts"><h2>Massachusetts</h2>
+<article class="block art" id="massachusetts">
+  <div class="art-body">
+    <h3>Lawmakers reach a deal on a school cellphone ban and social-media limits for kids; Boston votes today on closing three schools</h3>
+    
+    
+    <p>Beacon Hill negotiators announced one of the first agreements of the session&#x27;s final weeks, on phones in schools and kids&#x27; social media, and Boston&#x27;s School Committee votes today on closing schools, including one with a large special-education program. <a class="cite" href="#massachusetts-s1" title="CommonWealth Beacon" aria-label="Source 1">1</a> <a class="cite" href="#massachusetts-s2" title="WBUR" aria-label="Source 2">2</a></p><h4 class="sub">Education</h4><p>House and Senate negotiators reached a &#x27;preliminary agreement&#x27; on a bill that would ban student cellphone use for the whole school day, &#x27;bell to bell,&#x27; bar &#x27;addictive social media platforms&#x27; from letting children under 14 have accounts, and prohibit platforms from requiring minors to use addictive features, co-chairs Sen. Brendan Crighton and Rep. Alice Peisch said Monday night, according to State House News Service. The final text is not yet public. The House had proposed the under-14 ban, which LGBTQ+ advocates opposed because young people often find support online; the Senate had instead required platforms to turn off features like autoplay by default for minors. The full Legislature must approve the final bill, then the governor. <a class="cite" href="#massachusetts-s1" title="CommonWealth Beacon" aria-label="Source 1">1</a></p><p>Boston&#x27;s School Committee votes today on closing Charlestown High School, East Boston Early Education Center, and Greater Egleston, as the district shrinks from 119 schools toward 95 because of falling enrollment. About 250 of Charlestown&#x27;s roughly 560 students have disabilities, and its transition program teaches independent-living skills; families say closing it in 2028 would cut students off from trusted teachers and an accessible building. <a class="cite" href="#massachusetts-s2" title="WBUR" aria-label="Source 2">2</a></p>
+    
+  </div>
+  <div class="art-src"><p class="src-h">Sources</p><ol class="sources num"><li id="massachusetts-s1"><span class="sn">1</span><div><a href="https://commonwealthbeacon.org/government/state-government/negotiators-report-agreement-on-school-cellphone-social-media-bill/" target="_blank" rel="noopener">Negotiators report agreement on school cellphone, social media bill (State House News Service, via CommonWealth Beacon)</a><span class="src-meta"><span class="outlet">CommonWealth Beacon</span><span class="chip t-high" title="CommonWealth Beacon — lean: Center. Media Bias/Fact Check: Least Biased / High factual. Ad Fontes Media: Not rated.">Rated highly reliable</span><span class="lean">Center</span></span></div></li><li id="massachusetts-s2"><span class="sn">2</span><div><a href="https://www.wbur.org/news/2026/12/01/disabilities-charlestown-boston-students-closure" target="_blank" rel="noopener">At Charlestown High, students with disabilities found independence. Now their school may close</a><span class="src-meta"><span class="outlet">WBUR</span><span class="chip t-high" title="WBUR — lean: Center-Left. Media Bias/Fact Check: Left-Center / High factual. Ad Fontes Media: Not rated.">Rated highly reliable</span><span class="lean">Center-Left</span></span></div></li></ol></div>
+</article></section><section class="sec" id="new_hampshire"><h2>New Hampshire</h2>
+<article class="block art" id="new_hampshire">
+  <div class="art-body">
+    <h3>Ayotte names three state Supreme Court picks before Democrats take over the council that confirms them</h3>
+    
+    
+    <p>Gov. Kelly Ayotte moved to fill nine judicial vacancies, including three on the state Supreme Court, while Republicans still hold the Executive Council that must approve them. The new Democratic-led Legislature is sworn in today. <a class="cite" href="#new_hampshire-s1" title="NHPR (New Hampshire Public Radio)" aria-label="Source 1">1</a></p><h4 class="sub">Courts</h4><p>Ayotte said she will nominate Superior Court Judges Daniel St. Hilaire and Rudolph &#x27;Rudy&#x27; Ogden to the Supreme Court and current Justice Dan Will as chief justice, replacing Gordon MacDonald, who resigned in September after an ethics scandal. She also named picks for two Superior Court and four Circuit Court seats, some empty for months. Nominees need a majority of the five-member Executive Council, where Republicans hold four seats now; Democrats will hold all five in January. <a class="cite" href="#new_hampshire-s1" title="NHPR (New Hampshire Public Radio)" aria-label="Source 1">1</a></p><p>Democrats, including incoming House Speaker Alexis Simpson, asked Ayotte to wait for the new council, and critics pointed to her support as a U.S. senator in 2016 for refusing hearings on President Obama&#x27;s Supreme Court nominee in an election year, NHPR reported. <a class="cite" href="#new_hampshire-s1" title="NHPR (New Hampshire Public Radio)" aria-label="Source 1">1</a></p><h4 class="sub">Legislature</h4><p>Lawmakers return to Concord today for Organization Day, when the new House and Senate are sworn in, choose leaders, and elect a secretary of state, with Democrats controlling both chambers for the next two years. <a class="cite" href="#new_hampshire-s1" title="NHPR (New Hampshire Public Radio)" aria-label="Source 1">1</a></p>
+    
+  </div>
+  <div class="art-src"><p class="src-h">Sources</p><ol class="sources num"><li id="new_hampshire-s1"><span class="sn">1</span><div><a href="https://www.nhpr.org/nh-news/2026-12-01/ayotte-judges-nh-newhampshire-nominees-supreme-court" target="_blank" rel="noopener">Ayotte to nominate slate of judges in lame duck period, as Democrats criticize timing</a><span class="src-meta"><span class="outlet">NHPR (New Hampshire Public Radio)</span><span class="chip t-high" title="NHPR (New Hampshire Public Radio) — lean: Center-Left. Media Bias/Fact Check: Left-Center / High factual. Ad Fontes Media: Not rated.">Rated highly reliable</span><span class="lean">Center-Left</span></span></div></li></ol></div>
+</article></section><section class="sec" id="ai"><h2>Artificial Intelligence</h2>
+<article class="block art" id="ai">
+  <div class="art-body">
+    <h3>Nvidia&#x27;s CEO testifies for 12 hours on chip exports to China; lawmakers of both parties say he was evasive</h3>
+    
+    
+    <p>Nvidia CEO Jensen Huang testified under oath behind closed doors for nearly 12 hours before the House Foreign Affairs Committee and the House Select Committee on China, about how the company&#x27;s most advanced AI chips reached China and his relationship with a Chinese executive U.S. officials say had contact with a Chinese spy agency, NPR reported. <a class="cite" href="#ai-s1" title="NPR" aria-label="Source 1">1</a></p><p>Huang said the relationship did not compromise national security and that Nvidia follows U.S. export laws. Chairman Brian Mast (R-Fla.) said Huang showed &#x27;willful blindness&#x27; and often answered &#x27;I do not recall.&#x27; Ranking Democrat Gregory Meeks said Huang acknowledged some U.S. AI chips had been diverted to China against export rules, and outlined further investigations of Nvidia and of the Trump administration&#x27;s handling of chip trade with China. The committees plan to release a transcript. <a class="cite" href="#ai-s1" title="NPR" aria-label="Source 1">1</a></p>
+    
+  </div>
+  <div class="art-src"><p class="src-h">Sources</p><ol class="sources num"><li id="ai-s1"><span class="sn">1</span><div><a href="https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings" target="_blank" rel="noopener">Lawmakers describe &#x27;willful blindness&#x27; by Nvidia&#x27;s Huang about national security</a><span class="src-meta"><span class="outlet">NPR</span><span class="chip t-high" title="NPR — lean: Center-Left. Media Bias/Fact Check: Left-Center / High factual. Ad Fontes Media: Skews Left / Reliable.">Rated highly reliable</span><span class="lean">Center-Left</span></span></div></li></ol></div>
+</article></section>
+<section class="spectrum" aria-label="Political lean of outlets cited"><p class="sp-h">Outlets cited today, by lean</p><div class="sp-row"><div class="sp-cell"><span class="sp-n">0</span><span class="sp-l">Left</span></div><div class="sp-cell"><span class="sp-n">3</span><span class="sp-l">Center-Left</span></div><div class="sp-cell"><span class="sp-n">2</span><span class="sp-l">Center</span></div><div class="sp-cell"><span class="sp-n">0</span><span class="sp-l">Center-Right</span></div><div class="sp-cell"><span class="sp-n">1</span><span class="sp-l">Right</span></div></div><p class="sp-f">Official records and agency documents are not counted.</p></section>
+<footer>
+  <p>Reliability and lean labels summarize ratings from Media Bias/Fact Check and Ad Fontes Media.
+  The weaker a source's rating, the more prominently this page flags it.</p>
+  <p>Compiled 2026-12-02 3:15 a.m. ET.</p>
+  <p><a href="../archive/index.html">Past briefings</a></p>
+</footer>
+<script>
+(function(){try{var d="2026-12-02";var now=new Date();
+var et=new Intl.DateTimeFormat('en-CA',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit'}).format(now);
+if(et>d){var el=document.getElementById('stale');el.textContent="Heads up: this is the "+d+" briefing. Today's hasn't been published yet.";el.style.display='block';}}catch(e){}})();
+</script></div></body>
+</html>
