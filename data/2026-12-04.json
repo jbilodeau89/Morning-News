@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04 3:15 a.m. ET",
+  "sections": {
+    "federal": {
+      "headline": "Trump signs the permitting overhaul into law; watchdog finds ICE cut training for new deportation officers",
+      "dek": "Plus 63 pardons and commutations, a second DOJ suit over Illinois in-state tuition, a dismissed suit over Maine's transgender-athlete policy, and FAA money in play for next week's stopgap.",
+      "paragraphs": [
+        "The president signed what CBS News called the biggest overhaul of federal permitting in decades, a federal watchdog found that immigration enforcement trained thousands of new officers in a fraction of the usual time, and the administration's legal fights over education policy continued in court. Congress has a week left before federal funding runs out Dec. 11. [1] [3] [6]",
+        {
+          "subhead": "Education"
+        },
+        "A federal judge in Maine dismissed the Justice Department's lawsuit over the state's policy allowing transgender girls to compete on girls' sports teams, without an opinion, after a discovery dispute and a motion from Maine, K-12 Dive reported. The suit followed Maine's refusal to sign an Education Department agreement that would have adopted federal definitions of sex. Maine's attorney general called it a rejection of attempts to force states to adopt the administration's 'preferred policies'; the Justice Department did not comment. [4]",
+        "The Justice Department sued Illinois for a second time over in-state college tuition for students in the country illegally, saying a revised state law still gives them a benefit not available to all U.S. citizens after a judge struck down the earlier version in July, the Washington Examiner reported. The department says it is its 28th such suit nationwide. [5]",
+        {
+          "subhead": "Energy & environment"
+        },
+        "President Trump signed the Bipartisan American Affordability and Jobs Act at the Interior Department, calling it 'one of the most monumental acts of economic legislation in American history.' The law speeds environmental approvals for both renewable and fossil-fuel projects, limits when and how projects can be challenged in court, and requires data centers to pay for the new power generation and transmission they need, CBS News reported. Supporters include labor unions and the clean-energy and fossil-fuel industries; many environmental groups and tribes opposed it, and Rep. Jared Huffman (D-Calif.) called it 'the most sweeping rollback of environmental protections' in modern history. [1]",
+        {
+          "subhead": "Immigration & justice"
+        },
+        "The Department of Homeland Security inspector general found that ICE shortened its basic academy for recruits without police experience from about 72 days to 42, cutting instruction in firearms, use of force, and legal authority, without documented analysis. About 2,200 officers went through that program and 3,516 more, with prior law-enforcement experience, through a self-paced online course with unlimited exam attempts, together nearly 60% of ICE's deportation officers. ICE said it is adding crowd-control, vehicle-stop, live-fire, and medical training and that on-the-job training continues after graduation. [3]",
+        "President Trump granted pardons or commutations to 63 people, including several the White House said were prosecuted by the Biden administration for Clean Air Act violations; a full list was not released. [2]",
+        {
+          "subhead": "Budget"
+        },
+        "Senate Majority Leader John Thune said the stopgap funding bill needed by Dec. 11 is the 'perfect legislative vehicle' for money to modernize air traffic control, after the Transportation Department sought as much as $50 billion following last month's nationwide ground stop. Thune and other senators have questioned that figure, noting about $8 billion approved last year remains unspent. [6]"
+      ],
+      "sources": [
+        {
+          "url": "https://www.cbsnews.com/news/trump-signs-bipartisan-permitting-reform-bill-energy-projects-baaja/",
+          "title": "Trump signs sweeping bipartisan permitting reform bill aimed at boosting energy projects"
+        },
+        {
+          "url": "https://abcnews.com/Politics/trump-grants-pardons-commutations-63-individuals/story?id=138646331",
+          "title": "Trump grants pardons, commutations to 63 individuals -- including Clean Air Act violators"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/ice-weakened-training-requirements-new-recruits/",
+          "title": "ICE weakened training requirements for new recruits as it ramped up hiring, federal watchdog finds"
+        },
+        {
+          "url": "https://www.k12dive.com/news/judge-scraps-justice-department-suit-over-maine-transgender-student-sports/876368/",
+          "title": "Judge scraps Justice Department suit over Maine transgender student sports"
+        },
+        {
+          "url": "https://www.washingtonexaminer.com/news/justice/4822386/doj-illinois-in-state-tuition-illegal-immigrants-preferential-treatment/",
+          "title": "DOJ sues Illinois for second time over in-state tuition for illegal immigrants"
+        },
+        {
+          "url": "https://www.washingtonexaminer.com/news/senate/4822826/thune-pivot-faa-funding-request/",
+          "title": "Thune says FAA funding could be part of stopgap bill"
+        }
+      ]
+    },
+    "world": {
+      "headline": "Canada drops its 2030 climate target as a fast-track projects bill passes; Venezuela's exiled opposition leader returns",
+      "paragraphs": [
+        "Canada formally backed away from its climate pledge while advancing a law to speed pipelines and other major projects, Venezuela's opposition welcomed home the man many regard as the rightful winner of its 2024 election, and Russia kept up daytime strikes on Kyiv. [1] [2] [3]",
+        {
+          "subhead": "Americas"
+        },
+        "Prime Minister Mark Carney said Canada will not meet its 2030 climate targets, calling them 'well-intentioned' but unsuited to current challenges, and said the country will focus on a 'sustainable economy' and an energy transition rather than measures like banning gas-powered cars. The same day the House of Commons narrowly passed Bill C-39, which would fast-track major projects including pipelines; critics say it undermines environmental rules. [1]",
+        "Edmundo González Urrutia, the opposition candidate many consider the winner of Venezuela's disputed 2024 election, returned after two years in exile in Spain to crowds chanting 'elections now.' Maduro was removed from power by U.S. forces in January. [2]",
+        {
+          "subhead": "Europe"
+        },
+        "A Russian strike on a shopping center in Kyiv's Obolon district killed at least five people Thursday, a day after attacks killed 25 across Ukraine. Fast jet-powered drones and missiles are overwhelming air defenses, the BBC reported. [3]"
+      ],
+      "sources": [
+        {
+          "url": "https://www.bbc.com/news/articles/cmdx1jkl51wlo",
+          "title": "Carney abandons 2030 climate target as his major projects bill advances"
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/c3702117kdj5o",
+          "title": "Exiled opposition leader Edmundo González returns to Venezuela"
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/ck879rx3ywxxo",
+          "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv"
+        }
+      ]
+    },
+    "massachusetts": {
+      "headline": "Boston votes to close three schools serving about 300 students with disabilities; late budget bill puts state's finances on alert",
+      "paragraphs": [
+        "Boston moved ahead with another round of school closures, the state comptroller warned that the Legislature's unfinished year-end spending bill is delaying key financial reports, and a dispute over the new Canadian hydropower line went to federal court. [1] [2] [3]",
+        {
+          "subhead": "Education"
+        },
+        "The Boston School Committee voted 6–1 to close Charlestown High School, East Boston Early Education Center, and Greater Egleston High School at the end of the 2027–2028 school year. The three schools enroll about 750 students, including roughly 300 with disabilities; Charlestown's special-education and transition programs drew emotional protests. It is the fourth round of closures since 2024 under Mayor Michelle Wu's plan to shrink the district to 95 schools by 2030, and Boston will have 97 schools by 2028. [1]",
+        {
+          "subhead": "Budget"
+        },
+        "Comptroller William McNamara told lawmakers and Gov. Maura Healey that several required financial reports will be late because the House and Senate still have not agreed on the spending bill that closes the books on fiscal 2026, which ended more than five months ago and is past its legal deadline. He warned further delay could put federal funding or the state's bond rating at risk; a lower rating would raise the state's borrowing costs. Almost all of the Legislature's other major 2026 bills are also stalled in House–Senate negotiations. [2]",
+        {
+          "subhead": "Energy"
+        },
+        "Eversource, National Grid, and Unitil faced Hydro-Québec in federal court in Boston over tens of millions of dollars, in the first legal fight over New England Clean Energy Connect, the transmission line that began delivering Canadian hydropower less than 11 months ago. At issue is whether last winter's extreme cold let Hydro-Québec avoid paying damages when it stopped sending power to Massachusetts utilities. The case could shape the course of the 20-year project. [3]"
+      ],
+      "sources": [
+        {
+          "url": "https://www.wbur.org/news/2026/12/03/boston-school-closures-approved-charlestown-egleston",
+          "title": "Boston School Committee votes to close three schools, despite protests from students and staff"
+        },
+        {
+          "url": "https://commonwealthbeacon.org/government/state-government/amid-legislative-freeze-routine-spending-bill-is-already-one-of-the-latest-in-decades/",
+          "title": "Amid legislative freeze, annual spending bill is already one of the latest in decades and holding up a key report"
+        },
+        {
+          "url": "https://commonwealthbeacon.org/energy/fate-of-landmark-hydropower-project-beset-by-years-of-delay-lands-in-federal-court/",
+          "title": "Fate of landmark hydropower project, beset by years of delay, lands in federal court"
+        }
+      ]
+    },
+    "new_hampshire": {
+      "headline": "Parents sue over the new school-closure law ahead of Saturday's Sutton vote; Dartmouth Health reports a $76 million loss",
+      "paragraphs": [
+        "Saturday's first-ever vote under New Hampshire's new school-closure law is now headed to court, the state's largest health system reported a steep annual loss, and NHPR reported on how a lawmaker sought to influence a confidential Supreme Court matter. [1] [2] [3]",
+        {
+          "subhead": "Education"
+        },
+        "Parents in the Kearsarge Regional School District sued in Merrimack County Superior Court to stop Sutton Central School from closing if Saturday's district-wide vote approves it. They argue the new law, which lets 20 voters force a closure vote across all of a district's towns, violates the district's charter, which lets only the host town's voters close its school. If the petition passes, the school's 64 students would move to another district school by July. Only one of the 70 petitioners appears to live in Sutton, and a second petition is circulating to close Warner's elementary school. [1]",
+        {
+          "subhead": "Health care"
+        },
+        "Dartmouth Health posted a $76.42 million operating loss for the fiscal year ending Sept. 30, citing higher-than-expected labor, benefit, and medication costs. It laid off 124 employees and eliminated 303 open positions in September, and in November outsourced its health-information department, laying off 51 more. Cost cuts produced a $10 million gain in the final quarter. [2]",
+        {
+          "subhead": "Courts"
+        },
+        "Emails obtained by NHPR show that Rep. Joseph Barton of Littleton, who was not a party to the case and is not a lawyer, used an intermediary to get his emergency petition in a confidential child-custody case in front of Justice Bryan Gould and other Supreme Court justices. Juvenile cases in New Hampshire are confidential. The reporting comes as the court, already short two justices, awaits confirmation hearings on Gov. Kelly Ayotte's nominees. [3]"
+      ],
+      "sources": [
+        {
+          "url": "https://www.nhpr.org/education/2026-12-03/kearsarge-parents-sue-to-protect-sutton-chool-from-abrupt-closure-under-new-state-law",
+          "title": "Kearsarge parents sue to protect school from abrupt closure under new state law"
+        },
+        {
+          "url": "https://www.nhpr.org/nh-news/2026-12-03/dartmouth-health-76-milliondollar-operating-loss-labor-medication-costs",
+          "title": "Dartmouth Health posts $76.42 million year-end operating loss (Valley News, via NHPR)"
+        },
+        {
+          "url": "https://www.nhpr.org/nh-news/2026-12-03/nh-supreme-court-emails-show-backchannel-discussion-of-confidential-custody-case",
+          "title": "NH Supreme Court emails show backchannel discussion of confidential custody case"
+        }
+      ]
+    },
+    "ai": {
+      "headline": "Nvidia's CEO tells senators AI chips were smuggled into China; sources say Commerce stalled dozens of smuggling probes",
+      "paragraphs": [
+        "Nvidia CEO Jensen Huang acknowledged in his first public testimony on the issue that the company's AI chips have been smuggled into China, as new reporting suggested federal export enforcement against such smuggling was blocked inside the Commerce Department. China, meanwhile, proposed rules for human relationships with companion robots. [1] [2] [3]",
+        {
+          "subhead": "Government & regulation"
+        },
+        "In a three-hour Senate Banking Committee hearing, Huang said, 'regretfully, I do believe that computers are being smuggled with our chips in it,' but argued the smuggling came from customers, not the company. Senators accused him of lying and endangering national security, the BBC reported. [1]",
+        "Commerce Department investigators grew so frustrated by interference from Secretary Howard Lutnick and Undersecretary Jeffrey Kessler, who oversees export enforcement, that they began sending Nvidia-related cases to the FBI, four people familiar with the department told CBS News; one said 50 to 60 investigations were cut back after repeated meetings with Nvidia executives. A Lutnick spokesman called the allegations 'completely false.' [2]",
+        "China's Ministry of Industry and Information Technology proposed rules to curb 'excessive emotional companionship' with humanoid robots, which would have to remind users regularly that they are not human and get consent before any physical contact. China is the world's largest producer of humanoid robots. [3]"
+      ],
+      "sources": [
+        {
+          "url": "https://www.bbc.com/news/articles/cmrrgn7k29wdo",
+          "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/lutnick-commerce-nvidia-chip-smuggling-cases-fbi/",
+          "title": "Lutnick, deputies impeded probes into Nvidia chip smuggling, insiders say"
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/ckpdwyxg0nn7o",
+          "title": "China seeks to regulate relationships between humans and robots"
+        }
+      ]
+    }
+  }
+}
