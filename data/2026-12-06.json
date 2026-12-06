@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06 3:14 a.m. ET",
+  "note": "A short weekend edition. Massachusetts had no new state policy news on Saturday.",
+  "sections": {
+    "federal": {
+      "headline": "Military carries out its first execution since 1961; F-16 loss near Hormuz probed as possible friendly fire",
+      "dek": "Plus a border-agency warning that migrants who pay cartel-linked smugglers could face terrorism charges.",
+      "paragraphs": [
+        "The Army executed the Fort Hood shooter by firing squad after the Supreme Court declined to intervene, the military is investigating whether a U.S. fighter jet lost near the Strait of Hormuz was downed by its own side, and Customs and Border Protection says it will seek terrorism charges against some migrants who pay smugglers. [1] [2] [3]",
+        {
+          "subhead": "Justice"
+        },
+        "Nidal Hasan, the former Army psychiatrist who killed 13 people at Fort Hood in 2009, was executed Saturday by a 14-member Army firing squad, the first execution carried out by the U.S. military since 1961. The Supreme Court had denied his request for a delay on Friday. The administration had planned to livestream the execution but President Trump canceled that plan after criticism. [1]",
+        {
+          "subhead": "Defense"
+        },
+        "The U.S. military is investigating whether the F-16 that went down near the Strait of Hormuz on Friday was hit by friendly fire, U.S. officials told CBS News, though a surface-to-air missile has not been ruled out. Iran's military said another U.S. F-16 shot it down by mistake. The pilot, who ejected near the coast of Oman, was picked up by an unmanned surface vessel and is in good condition. [2]",
+        {
+          "subhead": "Immigration"
+        },
+        "CBP Commissioner Rodney Scott said migrants who pay smugglers working for cartels the U.S. has designated as foreign terrorist organizations will be referred for prosecution for providing 'material support' to terrorists, a charge carrying more than a decade in prison, rather than only for illegal entry, the Washington Examiner reported. The administration has designated 22 Latin American criminal groups as terrorist organizations; an analyst at the Washington Office on Latin America called the policy 'big.' Border apprehensions are at their lowest in 65 years. [3]"
+      ],
+      "sources": [
+        {
+          "url": "https://www.bbc.com/news/articles/cv8e0507432jo",
+          "title": "US military executes Fort Hood attacker by firing squad"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/",
+          "title": "Downing of U.S. F-16 fighter jet near Strait of Hormuz under investigation as possible friendly fire incident, sources say"
+        },
+        {
+          "url": "https://www.washingtonexaminer.com/policy/immigration/4823415/cbp-terrorism-charges-migrants-border-smugglers/",
+          "title": "CBP threatens terrorism charges for migrants who pay border smugglers"
+        }
+      ]
+    },
+    "world": {
+      "headline": "Israel targets Hamas's military chief; militants kill eight at a Pakistani mine; Iran says five tankers hit in Hormuz",
+      "dek": "Plus Gambia's presidential vote count.",
+      "paragraphs": [
+        "Violence flared on several fronts tied to the Middle East wars and regional insurgencies, while Gambia awaited results of a presidential election. [1] [2] [3] [4]",
+        {
+          "subhead": "Middle East"
+        },
+        "Israel said it targeted Nafiz Sabih, the head of Hamas's military wing in Gaza, in an overnight strike; it was not yet clear whether he was killed. [1]",
+        "Iran's Revolutionary Guard said five tankers that it accused of violating its blockade caught fire after being 'struck by explosions' in the Strait of Hormuz. The claim could not be independently verified; the UK Maritime Trade Operations center reported three vessels struck in the area. Iran has kept the strait largely closed since the U.S.–Israeli war began in February and tanker traffic is far below prewar levels. [3]",
+        {
+          "subhead": "Asia"
+        },
+        "Militants killed eight people, including one Australian and two South Africans, in an attack on the Reko Diq copper and gold project run by Canada's Barrick in Pakistan's Balochistan province, where dozens were taken hostage, Pakistan's government said. [2]",
+        {
+          "subhead": "Africa"
+        },
+        "Gambians voted Saturday, dropping marbles into drums marked for each candidate, in a presidential election in which President Adama Barrow is seeking a third term against opposition leader Ousainou Darboe; results are expected Sunday. Inflation and months of power blackouts were major voter concerns. [4]"
+      ],
+      "sources": [
+        {
+          "url": "https://www.bbc.com/news/articles/cmkgk17zkgqeo",
+          "title": "Israel says it targeted Hamas military chief in overnight Gaza strike"
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/cm782xw1dw56o",
+          "title": "Three foreigners among eight killed in militant attack on Pakistan mine"
+        },
+        {
+          "url": "https://www.dw.com/en/iran-says-5-tankers-struck-by-explosions-in-strait-of-hormuz/a-80151330",
+          "title": "Iran says 5 tankers 'struck by explosions' in Strait of Hormuz"
+        },
+        {
+          "url": "https://www.dw.com/en/barrow-seeking-third-term-in-gambias-presidential-election/a-80147951",
+          "title": "Barrow seeking third term in Gambia's presidential election"
+        }
+      ]
+    },
+    "massachusetts": {},
+    "new_hampshire": {
+      "headline": "Voters reject the first school closure attempted under the new state law, 1,004 to 221",
+      "paragraphs": [
+        "In the first test of a new state law that lets 20 voters force a district-wide vote on closing a school, Kearsarge Regional School District voters overwhelmingly rejected closing Sutton Central School, 1,004 to 221, with more than 1,200 people turning out. Had it passed, the school's 64 students would have moved to another district school by July. [1]",
+        "The law, which took effect Oct. 8 after little legislative debate, let voters in all seven district towns decide rather than only Sutton's. Parents have also sued, arguing it conflicts with the district's charter, and a second petition has circulated to close Warner's elementary school. The vote does not change the law itself. [1]"
+      ],
+      "sources": [
+        {
+          "url": "https://www.nhpr.org/education/2026-12-05/sutton-central-school-kearsarge-regional-school-district-closure-declining-enrollment",
+          "title": "Kearsarge voters overwhelmingly reject effort to close Sutton's elementary school"
+        }
+      ]
+    },
+    "ai": {
+      "headline": "Anthropic and OpenAI say their AI models found weaknesses in internet encryption; MI6 chief warns of AI-driven cyber disruption",
+      "paragraphs": [
+        "Concerns about AI's effect on cybersecurity grew louder Saturday. Two leading AI developers said their unreleased models found flaws in widely used encryption, and the head of Britain's foreign intelligence service told a security forum to expect 'a period of broad, complex cyber disruption.' Disclosure: this briefing is written by Claude, which is made by Anthropic, one of the companies involved. [1] [2]",
+        "In a joint statement, Anthropic and OpenAI said researchers testing unreleased models separately found weaknesses 'in the underlying mathematics' of some of the cryptography that protects the internet, reported them to the federal government, and are working with officials on when to disclose them; they said the findings are not an immediate threat to the public, the Washington Examiner reported. Both companies said they are moving their own systems to post-quantum cryptography, newer encryption standards built on different math, several years ahead of schedule, and they backed a government push, including a National Security Agency warning this past week, to speed that transition. [1]",
+        "MI6 chief Blaise Metreweli told the Doha Forum that AI is 'being used to accelerate conflict' and that intelligence agencies are tracking 'potentially catastrophic risks' that AI could speed access to chemical, biological, or autonomous weapons. She urged governments, businesses, and the public to follow cybersecurity guidance now, and tied rising hybrid attacks in Europe to Russia. [2]"
+      ],
+      "sources": [
+        {
+          "url": "https://www.washingtonexaminer.com/policy/technology/4824334/anthropic-openai-cybersecurity-weakness-cryptography/",
+          "title": "AI companies say their discovery of cyber risks prompted cryptography push"
+        },
+        {
+          "url": "https://www.dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332",
+          "title": "'Act now' on AI weapons threat, warns UK spy chief"
+        }
+      ]
+    }
+  }
+}
