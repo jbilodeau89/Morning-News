@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10 3:15 a.m. ET",
+  "sections": {
+    "federal": {
+      "headline": "House passes a stopgap to March 19 as Senate Democrats block the broader package; Fed raises rates",
+      "dek": "Also: the Education Department strips the American Bar Association of its law-school accrediting role, the House passes a stock-trading ban, and justices split on third-country deportations.",
+      "paragraphs": [
+        "With funding set to run out at midnight Friday, the House on Wednesday passed a short-term bill to keep the government open through March 19. In the Senate, Democrats blocked a first step on the larger package, 45-50, saying they want to see its full text. Majority Leader John Thune then set up a possible vote on the House bill. [1]",
+        {
+          "subhead": "Shutdown"
+        },
+        "The House bill adds full-year funding for Congress, military construction and Veterans Affairs. Senate leaders want to pair government funding with the farm bill, health provisions, the annual defense bill (which carries an extension of a warrantless surveillance program) and extra defense money. Negotiators are still fighting over Democrats' push to bar Pentagon funds for the Iran war except for defense. House Appropriations Chairman Tom Cole told the Senate it could 'pick up a pretty easy bill to pass.' [1]",
+        {
+          "subhead": "Economy"
+        },
+        "The Federal Reserve, led by Chairman Kevin Warsh, unanimously raised its benchmark rate a quarter point to a range of 4% to 4.25%, despite President Trump's calls for cuts. Most officials expect at least two more increases next year. The Fed's preferred inflation measure rose to 3.8% in October, and the core measure, which leaves out food and energy, rose to 3.3%. That suggests price pressure goes beyond war-driven energy costs. [2]",
+        {
+          "subhead": "Education"
+        },
+        "The Education Department ended the American Bar Association council's 74-year role as a federally recognized accreditor of law schools, effective immediately. It cited 26 instances of noncompliance with federal rules and said the council was not independent enough. The department said students will see no immediate effect on federal student aid, and affected schools have up to 18 months to find another accreditor. [3]",
+        {
+          "subhead": "Courts and Congress"
+        },
+        "At the Supreme Court, a majority of justices voiced concern about deporting migrants to third countries with little notice, but they split sharply over whether courts may review those removals; ABC reports the court signaled it will likely uphold them. Justice Amy Coney Barrett, a possible swing vote, described 'an obstacle course of jurisdictional bars.' [4]",
+        "The House voted 296-126 to ban members of Congress, the president, vice president, Supreme Court justices and their families from buying stocks. They could keep or sell stocks they already own, but must report sales in advance. A broader version covering senior executive officials failed, 242-177. The Senate has not acted. [5]"
+      ],
+      "sources": [
+        {
+          "url": "https://www.cbsnews.com/news/government-shutdown-house-vote-continuing-resolution-march-19/",
+          "title": "House passes short-term funding bill to avoid shutdown as broader Senate deal stalls"
+        },
+        {
+          "url": "https://www.washingtonexaminer.com/policy/finance-and-economy/4828308/fed-raises-interest-rates-defiance-of-trump/",
+          "title": "Fed raises interest rates in defiance of Trump"
+        },
+        {
+          "url": "https://www.washingtonexaminer.com/policy/education/4829134/education-department-aba-law-school-accrediting/",
+          "title": "Education Department strips ABA of law school accrediting role"
+        },
+        {
+          "url": "https://abcnews.com/Politics/justices-divided-trump-policy-rapid-deportations-3rd-countries/story?id=138793697",
+          "title": "Justices divided over Trump policy of rapid deportations to 3rd countries"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/house-passes-limits-stock-purchases/",
+          "title": "House passes bill to ban stock purchases by presidents and members of Congress"
+        }
+      ]
+    },
+    "world": {
+      "headline": "Israel's parliament votes today on Eisenkot's government; Rubio calls Zelensky 'ungrateful'",
+      "dek": "Plus a drone attack aimed at Colombia's president, another mass school kidnapping in Nigeria and an EU plan to cut reliance on China for raw materials.",
+      "paragraphs": [
+        "Israel's parliament is expected to approve a minority government today that would make Gadi Eisenkot prime minister, ending Benjamin Netanyahu's tenure. After a last-minute deal with the ultra-Orthodox party UTJ, Eisenkot's bloc holds 54 of 120 seats, and the two Arab-led parties have pledged to abstain. He would be Israel's first Mizrahi prime minister. The BBC reports his government is expected to crack down on settler violence in the West Bank, while Netanyahu's far-right partners have vowed protests to bring it down. [1]",
+        {
+          "subhead": "Ukraine"
+        },
+        "Secretary of State Marco Rubio called Ukrainian President Volodymyr Zelensky 'ungrateful' after Zelensky told Politico that the Trump administration does not want Ukraine to defeat Russia. Rubio also warned that the war may not end soon, even as U.S. envoys met Ukrainian and European officials. [2]",
+        {
+          "subhead": "Americas and Africa"
+        },
+        "Colombian President Abelardo De La Espriella said a drone that killed one person in Pasto appeared aimed at his security team and helicopter, calling it a 'terrorist attack.' In Nigeria, gunmen killed a teacher and abducted 25 students, 14 girls and 11 boys, from a secondary school in Kogi State on Tuesday. Nobody has claimed responsibility. [3] [4]",
+        {
+          "subhead": "Europe"
+        },
+        "The European Commission proposed a 'Diversify EU' package to secure critical minerals such as lithium and cobalt. It aims to keep any single outside country from supplying more than 65% of any strategic raw material, and to guard against retaliatory trade measures. China appears to be the target, though it is not named. [5]"
+      ],
+      "sources": [
+        {
+          "url": "https://www.bbc.com/news/articles/ck868dxzxpgyo",
+          "title": "Israel's parliament to vote on new government as Eisenkot hopes to replace Netanyahu"
+        },
+        {
+          "url": "https://www.dw.com/en/ukraine-rubio-calls-zelenskyys-remarks-ungrateful-to-us/a-80186003",
+          "title": "Ukraine: Rubio calls Zelenskyy's remarks 'ungrateful' to US"
+        },
+        {
+          "url": "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004",
+          "title": "Colombia president says he was targeted by drone strike"
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/cvlyjxkx377go",
+          "title": "Gunmen kill teacher and abduct 25 students in Nigeria school raid"
+        },
+        {
+          "url": "https://www.dw.com/en/eu-announces-economic-protection-measures/a-80183068",
+          "title": "EU announces economic protection measures"
+        }
+      ]
+    },
+    "massachusetts": {
+      "headline": "Beacon Hill deals reached on school phone bans, youth social media limits and assaults on health workers",
+      "dek": "Both bills could get final votes today. Also: Healey denies her first commutation requests.",
+      "paragraphs": [
+        "Two House-Senate compromises broke loose Wednesday from the logjam of stalled bills. One would ban student cellphone use in public schools all day and restrict social media for those under 14. The other would toughen penalties for assaulting health care workers. Both chambers plan sessions today. [1] [2]",
+        {
+          "subhead": "Schools and social media"
+        },
+        "The compromise (S 3315) directs the state education department to set a statewide standard for all-day school cellphone bans, leaving districts discretion on how to carry it out. It bars children under 14 from accounts on platforms with addictive features like autoplay and infinite scroll, where at least 10% of daily young users average an hour or more a day; gaming platforms are excluded. Platforms would rely largely on users' own claims of their age rather than ID checks, and users under 18 would get default safety settings. [1]",
+        {
+          "subhead": "Health care workers"
+        },
+        "The health care deal doubles the maximum penalty for intentional assaults that cause serious injury, from five to 10 years. It extends protection for providers and ambulance crews to any time they are on duty, not only while treating patients. Employers would have to give assaulted workers paid time off to go to court. Negotiators said the bill also avoids criminalizing patients who act out because of a medical or behavioral crisis or an intellectual disability. [2]",
+        {
+          "subhead": "Clemency"
+        },
+        "Gov. Maura Healey rejected her first three commutation requests, for Scott Kirwan, William Florentino and Randy Arias, all convicted of murder. The state's pardons board had recommended shortening their sentences, and a lawyer called Kirwan 'the perfect candidate.' Her office said she remains committed to clemency 'while prioritizing public safety.' A fourth request is pending. [3]"
+      ],
+      "sources": [
+        {
+          "url": "https://commonwealthbeacon.org/government/state-government/compromise-relies-on-self-reported-age-to-keep-youth-off-social-media/",
+          "title": "Compromise relies on self-reported age to keep youth off social media"
+        },
+        {
+          "url": "https://www.wbur.org/news/2026/12/09/massachusetts-healthcare-worker-violence-bill-deal",
+          "title": "Beacon Hill negotiators strike deal to stiffen penalties for assaulting healthcare workers"
+        },
+        {
+          "url": "https://www.wbur.org/news/2026/12/09/advocates-gov-healey-denied-commutation-recommendations",
+          "title": "Advocates question why Gov. Healey denied commutation recommendations"
+        }
+      ]
+    },
+    "new_hampshire": {
+      "headline": "Shaheen gives her farewell Senate speech; Teamsters strike at Pembroke grocery warehouse drags on",
+      "paragraphs": [
+        "Sen. Jeanne Shaheen, 79, gave her final Senate floor speech Wednesday, closing a political career of more than 50 years. She was New Hampshire's governor for three terms and its senator since 2009, and she was the first woman elected both U.S. senator and governor. NHPR describes her as having reshaped the state Democratic Party. [1]",
+        {
+          "subhead": "Labor"
+        },
+        "Striking Teamsters at Associated Grocers of New England's Pembroke warehouse will stay out at least until the next bargaining session Dec. 17. A union steward said the company refused, at a federally mediated session Tuesday, to drop its plan to end contributions to the union pension fund. The union says it wants to keep the pension, good insurance and good wages. [2]",
+        {
+          "subhead": "Data centers"
+        },
+        "Seabrook's Planning Board holds a public hearing Dec. 14 on a zoning amendment that would ban large data centers, which officials say would protect the town's water supply. If advanced, it would go to the 2027 Town Meeting. [3]"
+      ],
+      "sources": [
+        {
+          "url": "https://www.nhpr.org/nh-news/2026-12-09/final-senate-remarks-jeanne-shaheen-nh-newhampshire-politics",
+          "title": "In final Senate remarks, Shaheen reflects on half a century in NH politics"
+        },
+        {
+          "url": "https://indepthnh.org/2026/12/09/no-end-in-sight-for-associated-grocers-strike/",
+          "title": "No End in Sight for Associated Grocers Strike"
+        },
+        {
+          "url": "https://www.nhpr.org/nh-news/2026-12-09/data-centers-seabrook-considers-ban-newhampshire",
+          "title": "Seabrook eyes ban on large data centers (Portsmouth Herald)"
+        }
+      ]
+    },
+    "ai": {
+      "headline": "Nvidia cuts Jensen Huang's pay to $1 and warns of possible export fines; Hawley proposes a data-center pause",
+      "paragraphs": [
+        "Nvidia's securities filing shows CEO Jensen Huang agreed to cut his base salary from $1.5 million to $1 and take no bonuses or new stock awards until 2028. He also forfeited $189 million in stock awards when he resigned. Nvidia warned it may owe large fines and may have to revise past financial statements as it reviews chip shipments in Taiwan. Huang returns to Capitol Hill today for a closed, classified House Intelligence Committee session. [1] [2]",
+        "Sen. Josh Hawley of Missouri became the first Senate Republican to propose a moratorium on AI data centers. His bill would impose a one-year pause on new and upgraded data centers unless developers cover utility costs so rates don't rise, compensate landowners, hold local hearings, disclose financial incentives and drop nondisclosure agreements. Sen. Bernie Sanders and Rep. Alexandria Ocasio-Cortez filed an open-ended pause bill in March. [3]"
+      ],
+      "sources": [
+        {
+          "url": "https://www.bbc.com/news/articles/cw62pd2vdv0go",
+          "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal"
+        },
+        {
+          "url": "https://abcnews.com/Politics/nvidia-ceo-jensen-huang-returning-house-classified-hearing/story?id=138757435",
+          "title": "Nvidia CEO Jensen Huang returning to House for classified hearing"
+        },
+        {
+          "url": "https://www.washingtonexaminer.com/news/senate/4828717/josh-hawley-bill-pause-new-ai-data-centers-one-year/",
+          "title": "Hawley bill would pause new AI data centers for one year pending guardrails"
+        }
+      ]
+    }
+  }
+}
