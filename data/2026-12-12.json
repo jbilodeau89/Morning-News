@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12 3:15 a.m. ET",
+  "note": "Correction: Friday's briefing said the administration plans to close at least 14 organ procurement organizations. The Washington Examiner has updated its story: 10 face closure, because 4 of the 14 lowest performers have already shut down or merged.",
+  "sections": {
+    "federal": {
+      "headline": "Shutdown averted: Senate sends stopgap to Trump, 82-14; House passes farm bill delaying SNAP cuts two years",
+      "dek": "Also: the Supreme Court pauses restored protections for Venezuelans and takes up Trump's acting U.S. attorneys, an appeals court shields Sen. Mark Kelly, and the CDC raises its measles death count to 17.",
+      "paragraphs": [
+        "The Senate voted 82-14 late Friday, hours before the midnight deadline, to pass the House bill funding the government through March 19, mostly at current levels. It now goes to President Trump. Sen. Rick Scott held up final passage for several hours seeking a vote on permanent daylight saving time, then relented after Trump urged the Senate to keep the government open. The broader package with the defense bill and health provisions was left for later. [1]",
+        {
+          "subhead": "Food aid and health"
+        },
+        "The House passed a five-year farm bill, 376-43, that would delay for two years the SNAP cuts in last year's tax-and-spending law, including the requirement that states start paying part of benefit costs. It would also allow year-round sales of E15 ethanol fuel and restore country-of-origin labels for beef. The Senate is expected to support it but may run out of time before the holidays; most opponents were Republican hardliners. [2]",
+        "The CDC now counts 17 measles deaths in an epidemic of more than 7,800 cases. That is up from 13 earlier Friday, after it dropped a death-certificate-based policy that experts said undercounted deaths and accepted state health departments' tallies. [3]",
+        {
+          "subhead": "Courts"
+        },
+        "Justice Elena Kagan temporarily paused an appeals court ruling that would restore temporary protected status for hundreds of thousands of Venezuelans; the government says the ruling could free about 2,000 detainees and block more than 300 removals. A response is due Dec. 18. The court also agreed to decide whether the administration lawfully installed acting U.S. attorneys in Albany and Las Vegas without Senate confirmation, with a ruling expected by June. [4] [5]",
+        "A federal appeals panel ruled 2-1 that Defense Secretary Pete Hegseth cannot punish Sen. Mark Kelly, a retired Navy captain, over a video telling troops they may refuse unlawful orders. The majority called the retaliation 'incompatible with the First Amendment's special protection of political speech.' [6]"
+      ],
+      "sources": [
+        {
+          "url": "https://www.cbsnews.com/news/government-shutdown-senate-house/",
+          "title": "Senate passes House bill to avoid government shutdown, sending it to Trump"
+        },
+        {
+          "url": "https://abcnews.com/Politics/house-passes-farm-bill-delays-snap-cuts-2/story?id=138857397",
+          "title": "House passes farm bill that delays SNAP cuts for 2 years"
+        },
+        {
+          "url": "https://www.statnews.com/2026/12/11/cdc-measles-death-count-now-matches-states/",
+          "title": "CDC measles death count now matches states' tally"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/supreme-court-halts-venezuelan-tps-deportation-protections/",
+          "title": "Supreme Court temporarily halts order to reinstate deportation protections for some Venezuelan migrants"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/supreme-court-trump-acting-us-attorney-appointments/",
+          "title": "Supreme Court agrees to look at Trump's acting U.S. attorney appointments"
+        },
+        {
+          "url": "https://abcnews.com/Politics/court-rules-hegseth-punish-sen-mark-kelly-video/story?id=138849147",
+          "title": "Appeals court upholds ruling Hegseth can't punish Sen. Mark Kelly for unlawful orders video"
+        }
+      ]
+    },
+    "world": {
+      "headline": "Russia and Ukraine back Trump-brokered holiday ceasefires on a day attacks killed 29 Ukrainians",
+      "paragraphs": [
+        "After separate calls with President Trump, Russia and Ukraine signaled support for two ceasefires: Dec. 31 through Jan. 2, and Jan. 6 through Jan. 8, the Orthodox Christmas period. Trump also said a prisoner swap would return 1,702 people to each side; Zelensky called it 'the largest exchange in this war,' though he stopped short of confirming the ceasefires were agreed. [1]",
+        "The same day, Russian attacks killed 29 people across Ukraine, local officials said, including 20 on a passenger bus in Zaporizhzhia. A car bomb in Kyiv killed three senior military officers. Zelensky called the bus strike 'absolutely insane, savage.' [2]",
+        {
+          "subhead": "Europe"
+        },
+        "Serbia declared a state of emergency in Obrenovac, southwest of Belgrade, after overnight blasts at an explosives factory; hundreds sought treatment, according to local media. In France, Prime Minister Sébastien Lecornu survived two no-confidence votes and used special constitutional powers to push the 2027 budget through without a vote. He won over the far-right National Rally with pension concessions. [3] [4]",
+        {
+          "subhead": "United States"
+        },
+        "A 19-year-old gunman wearing body armor with a swastika killed one person and wounded another outside a Milwaukee mosque Friday before an armed bystander shot him dead. Police called it 'a targeted attack on the Muslim community.' [5]"
+      ],
+      "sources": [
+        {
+          "url": "https://www.bbc.com/news/articles/c6y80m73jd1go",
+          "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires"
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/cm782y0v445do",
+          "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine"
+        },
+        {
+          "url": "https://www.dw.com/en/hundreds-injured-after-huge-blast-at-serbian-explosives-factory/a-80206839",
+          "title": "Hundreds injured after huge blast at Serbian explosives factory"
+        },
+        {
+          "url": "https://www.dw.com/en/france-pm-survives-no-confidence-votes-to-pass-2027-budget-by-decree/a-80200259",
+          "title": "France: PM survives no-confidence votes to pass 2027 budget by decree"
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/cq4gnd3v81dro",
+          "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque"
+        }
+      ]
+    },
+    "massachusetts": {
+      "headline": "Cost watchdog orders Blue Cross, UnitedHealthcare and UMass Memorial to file spending-improvement plans",
+      "paragraphs": [
+        "The Health Policy Commission voted Thursday to require performance improvement plans from Blue Cross Blue Shield of Massachusetts, UnitedHealthcare and UMass Memorial Health, whose spending growth exceeded the state's cost benchmark. Each has 45 days to file a plan or ask for a waiver or extension. The board also opened a review of how Optum's expansion since 2018 has affected costs, access and quality. Mass General Brigham completed the nation's first such plan. [1]",
+        "Most of the MBTA Blue Line, from Bowdoin to Orient Heights, is closed from today through Dec. 20 for work. Shuttle buses will add 40 to 55 minutes to trips across the harbor. [2]"
+      ],
+      "sources": [
+        {
+          "url": "https://commonwealthbeacon.org/health-care/health-policy-commission-puts-blue-cross-united-umass-memorial-on-improvement-plans/",
+          "title": "Health Policy Commission puts Blue Cross, United, UMass Memorial on improvement plans"
+        },
+        {
+          "url": "https://www.wbur.org/news/2026/12/11/mbta-blue-line-shutdown-december-shuttle-buses",
+          "title": "The MBTA is shutting down most of the Blue Line for 9 days starting Saturday"
+        }
+      ]
+    },
+    "new_hampshire": {
+      "headline": "Supreme Court rules against a third abuse survivor this week; flu deaths double",
+      "dek": "Also: Kearsarge voters seek to rewrite the district's school-closure rules.",
+      "paragraphs": [
+        "The New Hampshire Supreme Court on Friday upheld the dismissal of a lawsuit by a former Mount Prospect Academy resident, ruling he filed too late because he knew he was being hurt when the abuse occurred. InDepthNH counts it as the court's third major ruling this week against survivors of child abuse seeking to hold the state or officials accountable, after the YDC verdict reversal and a New Boston police case. [1]",
+        {
+          "subhead": "Health"
+        },
+        "Flu deaths in New Hampshire doubled in two weeks to 12 this season, state data show, and respiratory illness is high or very high in six counties. Activity usually peaks from late December through February; last season's 73 flu deaths made it one of the deadliest on record. [2]",
+        {
+          "subhead": "Schools"
+        },
+        "Thirty-two Kearsarge Regional voters filed a petition to change district rules so all seven towns, not just the town where a school sits, can vote to close it. The petition follows last week's 1,004-221 rejection of closing Sutton Central School, a district-wide vote some said bypassed the current rules. It goes to the Jan. 9 annual meeting and needs a two-thirds majority. [3]"
+      ],
+      "sources": [
+        {
+          "url": "https://indepthnh.org/2026/12/11/nh-supreme-court-again-rules-against-a-child-abuse-survivor/",
+          "title": "NH Supreme Court again rules against a child abuse survivor"
+        },
+        {
+          "url": "https://www.nhpr.org/health/2026-12-11/flu-deaths-respiratory-infection-nh-newhampshire",
+          "title": "Flu deaths have doubled in NH in two weeks, as respiratory infection becomes widespread"
+        },
+        {
+          "url": "https://www.nhpr.org/education/2026-12-11/kearsarge-voters-file-a-second-petition-aimed-at-closing-district-schools",
+          "title": "Kearsarge voters file a second petition aimed at closing district schools"
+        }
+      ]
+    },
+    "ai": {
+      "headline": "Commerce insiders say Huang's clout with Trump stalled Nvidia smuggling probes; AI-linked cyberattacks prompt a Maryland emergency",
+      "paragraphs": [
+        "Commerce Department sources told CBS News that Nvidia CEO Jensen Huang's closeness to President Trump made the agency move slowly on export cases involving alleged Chinese smugglers of Nvidia chips. No one explicitly ordered agents to back off, they said, but Nvidia cases 'ground to a halt.' The Disruptive Technology Strike Force, an interagency unit, was disbanded in 2025, leaving at least 40 cases involving illegal Nvidia chip trading unresolved. [1]",
+        "Maryland Gov. Wes Moore declared a state of emergency after what he called 'coordinated AI-driven cybersecurity incidents' knocked the state's unemployment-insurance portal offline. At least 16 other states' systems are under Labor Department investigation. [2]",
+        "California Gov. Gavin Newsom signed an executive order directing agencies to prepare for possible new limits on advanced AI, including on systems that can improve themselves and emergency procedures to shut down dangerous models. It also orders stronger state encryption. [3]"
+      ],
+      "sources": [
+        {
+          "url": "https://www.cbsnews.com/news/commerce-officials-nvidia-jensen-huang-trump-china/",
+          "title": "Commerce officials say Nvidia CEO Jensen Huang's clout with Trump slowed export control probes involving China"
+        },
+        {
+          "url": "https://www.washingtonexaminer.com/policy/technology/4831710/wes-moore-state-of-emergency-maryland-cyberattack",
+          "title": "Wes Moore declares Maryland emergency over cyberattacks"
+        },
+        {
+          "url": "https://www.washingtonexaminer.com/policy/technology/4831460/gavin-newsom-executive-order-ai-rules-cybersecurity-protections/",
+          "title": "Newsom pushes tougher AI rules and cybersecurity protections"
+        }
+      ]
+    }
+  }
+}
