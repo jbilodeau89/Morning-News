@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13 3:14 a.m. ET",
+  "note": "A shorter Sunday edition.",
+  "sections": {
+    "federal": {
+      "headline": "Trump signs the stopgap, funding the government to March 19; Justice Department moves to exclude undocumented immigrants from census counts",
+      "dek": "Also: Republicans win the last two House races of the midterms in Louisiana.",
+      "paragraphs": [
+        "President Trump said Saturday he has signed the short-term funding bill, ending the shutdown threat. 'There will be no shutdown,' he told reporters. The House passed it 344-74 Wednesday and the Senate 82-14 Friday; it keeps the government open through March 19. [1]",
+        {
+          "subhead": "Census"
+        },
+        "The Justice Department's Office of Legal Counsel withdrew a 1988 opinion that people in the country illegally must be counted in the census used to divide House seats among the states. Assistant Attorney General T. Elliot Gaiser wrote that later court rulings 'cast its advice into doubt' and that its reasoning gave the department 'methodological pause.' [2]",
+        {
+          "subhead": "Elections"
+        },
+        "Republicans won both Louisiana House runoffs Saturday, CBS projects, the final races of the midterms. Gabe Firment won the 5th District and Blake Miguez the 6th, a seat redrawn in May to eliminate one of the state's two majority-Black districts after an April Supreme Court ruling weakened part of the Voting Rights Act. Democrats will hold 260 House seats to Republicans' 175 in January. [3]"
+      ],
+      "sources": [
+        {
+          "url": "https://www.cbsnews.com/news/government-shutdown-senate-house/",
+          "title": "Government shutdown averted as Trump signs short-term funding bill"
+        },
+        {
+          "url": "https://www.washingtonexaminer.com/news/justice/4832161/doj-reverses-guidance-census-illegal-immigrants/",
+          "title": "DOJ reverses guidance requiring census to count illegal immigrants"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/louisiana-house-runoffs-republicans-win-midterm-seats/",
+          "title": "Republicans win last 2 House seats of midterms in Louisiana runoffs, CBS News projects"
+        }
+      ]
+    },
+    "world": {
+      "headline": "Leaders gather for Trump's G20 in Miami; Canada and India strike a free-trade deal; Belgium's government falls",
+      "paragraphs": [
+        "Canadian Prime Minister Mark Carney and Indian Prime Minister Narendra Modi concluded talks on a trade agreement that would cut or eliminate tariffs on more than 95% of trade between the two countries, two years after they expelled each other's diplomats. Both are diversifying away from the United States. They plan to sign it next year and head next to the G20 summit in Miami. [1]",
+        "The White House said Trump will host Chinese leader Xi Jinping for a 'small bilateral dinner' Tuesday after the summit, their fourth meeting this year, but no major announcements are expected. Russia's Vladimir Putin is expected to join virtually. [2]",
+        "Belgian Prime Minister Bart De Wever resigned after months of failed budget talks in his five-party coalition; King Philippe accepted, and De Wever stays on as caretaker. He called the crisis 'serious' and said it 'comes at the worst possible moment.' [3]"
+      ],
+      "sources": [
+        {
+          "url": "https://www.cbsnews.com/news/canada-india-free-trade-deal-tariffs/",
+          "title": "Canada, India announce trade deal to reduce or eliminate nearly all tariffs"
+        },
+        {
+          "url": "https://www.dw.com/en/g20-summit-us-downplays-expectations-for-trump-xi-dinner/a-80210928",
+          "title": "G20 summit: US downplays expectations for Trump-Xi dinner"
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/c9772g3v4ng6o",
+          "title": "Belgium's prime minister resigns after failed budget negotiations"
+        }
+      ]
+    },
+    "massachusetts": {
+      "headline": "State's building-electrification study runs nearly two years late after consultant was almost fully paid",
+      "paragraphs": [
+        "A $279,000 study of how and at what cost to move Massachusetts buildings off fossil fuels, due to the Massachusetts Clean Energy Center in March 2025, remains unfinished, CommonWealth Beacon reports; nearly all the money had been paid to Somerville consultant NMR Group by late 2025, invoices show. House energy committee chair Mark Cusack is pressing the agency to speed it up; completion is now expected next month. It follows the outlet's report that a separate $379,000 study the agency commissioned was never made public. [1]",
+        "A federal judge ruled Friday that Boston Marathon bomber Dzhokhar Tsarnaev's death sentence stands, finding that neither of two jurors questioned for possible bias 'was knowingly dishonest' during jury selection. An appeals court had sent the issue back in 2024. [2]"
+      ],
+      "sources": [
+        {
+          "url": "https://commonwealthbeacon.org/energy/very-odd-payments-long-delays-draw-scrutiny-of-key-study-of-how-to-wean-mass-off-fossil-fuels/",
+          "title": "'Very odd' payments, long delays draw scrutiny of key study of how to wean Mass. off fossil fuels"
+        },
+        {
+          "url": "https://www.wbur.org/news/2026/12/12/boston-bombers-death-sentence-stands-after-judge-finds-no-disqualifying-juror-bias",
+          "title": "Boston bomber's death sentence stands after judge finds no disqualifying juror bias"
+        }
+      ]
+    },
+    "new_hampshire": {
+      "headline": "Outgoing Republican council starts hearings Monday on Ayotte's nine judicial nominees",
+      "paragraphs": [
+        "The Executive Council, 4-1 Republican until five Democrats take every seat in January, holds two days of hearings starting Monday on Gov. Kelly Ayotte's nominees: Superior Court Judges Daniel St. Hilaire and Rudolph Ogden III for the Supreme Court, Justice Daniel Will for chief justice, and six lower-court judges. Several incoming Democrats have promised close scrutiny of her picks. [1]",
+        "Arts groups are preparing to ask lawmakers to restore funding for the State Council on the Arts after last year's budget all but eliminated it, leaving the agency little money for grants, the Concord Monitor reports. [2]"
+      ],
+      "sources": [
+        {
+          "url": "https://www.nhpr.org/nh-news/2026-12-12/nh-newhampshire-executive-council-judicial-nominees-judges-supreme-court-ayotte",
+          "title": "Republican Executive Council set to vet 9 judicial nominees ahead of Democratic takeover (New Hampshire Bulletin)"
+        },
+        {
+          "url": "https://www.concordmonitor.com/2026/12/12/nh-arts-funding-advocacy/",
+          "title": "A year after lawmakers cut state arts funding, creative groups are gearing up to ask for more"
+        }
+      ]
+    },
+    "ai": {
+      "headline": "Amodei tells '60 Minutes' Claude should not 'take away people's agency'",
+      "paragraphs": [
+        "In an interview airing tonight on '60 Minutes,' Anthropic CEO Dario Amodei said he asks Claude for advice on company decisions and that it usually lays out pros and cons rather than telling him what to do. He said he does not want models trained to 'take away people's agency or tell them what to do.' Correspondent Ross Douthat also pressed him on whether AI companies should slow or stop development before models become too dangerous. Disclosure: this briefing is written by Claude, which is made by Anthropic. [1]"
+      ],
+      "sources": [
+        {
+          "url": "https://www.cbsnews.com/news/anthropics-dario-amodei-claude-60-minutes-preview/",
+          "title": "Anthropic's Dario Amodei: \"I don't think we should train Claude to take away people's agency or tell them what to do\""
+        }
+      ]
+    }
+  }
+}
