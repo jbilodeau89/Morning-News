@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14 3:14 a.m. ET",
+  "note": "A lighter Monday edition after a quiet weekend for state news.",
+  "sections": {
+    "federal": {
+      "headline": "Judge blocks HUD rule that would have cut housing aid to mixed-status families; Democrats eye the defense bill to curb Iran war funds",
+      "paragraphs": [
+        "A federal judge on Friday postponed a Department of Housing and Urban Development rule, set to take effect today, that could deny federal housing assistance to a family if any member lacks eligible citizenship or immigration status. Judge Brian Murphy wrote that the plaintiffs persuasively argued, and HUD 'appears to concede,' that the rule would cause 'homelessness, displacement, and family separation' for tens of thousands of families. The rule stays on hold while the lawsuit proceeds. [1]",
+        {
+          "subhead": "Congress"
+        },
+        "Sen. Tammy Duckworth said Sunday on 'Face the Nation' that 'a deal can be made' to bar Pentagon money for offensive operations in Iran, and she wants it in the annual defense bill, which was left unfinished when Congress passed only a stopgap last week. She said negotiators are 'very close' on the Iran language; the holdup is the broader defense bill and supplemental spending. [2]",
+        {
+          "subhead": "Politics"
+        },
+        "The Democratic National Committee picked Philadelphia over Boston and Denver for its 2028 convention, Aug. 7 to 10, citing Pennsylvania's battleground status. [3]"
+      ],
+      "sources": [
+        {
+          "url": "https://www.wbur.org/news/2026/12/13/federal-judge-halts-hud-rule-that-would-have-stripped-assistance-from-mixed-status-families",
+          "title": "Federal judge halts HUD rule that would have stripped assistance from mixed-status families"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/tammy-duckworth-ndaa-deal-funding-congress/",
+          "title": "Sen. Duckworth says \"a deal can be made\" to bar Pentagon funding for offensive operations in Iran"
+        },
+        {
+          "url": "https://www.wbur.org/news/2026/12/13/boston-loses-philadelphia-democratic-national-convention",
+          "title": "Boston loses to Philadelphia in bid to host the 2028 Democratic National Convention"
+        }
+      ]
+    },
+    "world": {
+      "headline": "Trump opens G20 at his Doral resort with Putin joining by video; Israel's new government signals a shift on Gaza",
+      "dek": "Also: a deadly earthquake in northwest China.",
+      "paragraphs": [
+        "President Trump hosts the two-day G20 summit at his Doral resort near Miami starting today, followed by a private dinner with Chinese President Xi Jinping Tuesday, their fourth meeting this year. The White House hopes to extend a trade truce with China that expires in early January but expects no announcements. [1]",
+        "The Kremlin said Vladimir Putin will join remotely at Trump's invitation. British Prime Minister Andy Burnham said he will 'stay in the room and unequivocally call out Russia's illegal invasion,' rather than walk out. Ukrainian President Volodymyr Zelensky warned allies against warmly welcoming Russia 'while it is trying to cause a blackout in Ukraine during freezing weather.' [2] [3]",
+        {
+          "subhead": "Middle East"
+        },
+        "Israel's new foreign minister, Yair Lapid, called the suffering in Gaza a 'human tragedy,' saying 1.4 million people living in tents without electricity or sewage add nothing to Israel's security, while vowing to keep fighting Hamas. Prime Minister Gadi Eisenkot said he would launch today the state inquiry into the Oct. 7, 2023, security failures that Netanyahu had blocked. Trump is expected to host Eisenkot in Florida next week. [4] [5]",
+        {
+          "subhead": "Asia"
+        },
+        "A magnitude 5.8 earthquake in China's Gansu province killed at least 61 people and injured more than 100, state media report, with snow and icy roads slowing rescues. [6]"
+      ],
+      "sources": [
+        {
+          "url": "https://www.cbsnews.com/news/trump-g20-summit-doral-xi-jinping-vladimir-putin/",
+          "title": "What to know as Trump prepares to host G20 summit at Doral resort"
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/cmwy0zje01glo",
+          "title": "Burnham will call out Putin if he joins G20 via video"
+        },
+        {
+          "url": "https://www.dw.com/en/as-trump-welcomes-russia-to-g20-zelenskyy-appeals-to-ukraines-allies/a-80212564",
+          "title": "As Trump welcomes Russia to G20, Zelenskyy appeals to Ukraine's allies"
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/c6p9d3n7981ro",
+          "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'"
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/cqn7046m1k77o",
+          "title": "Trump to host new Israeli PM in Florida next week"
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/c6p9d30727jro",
+          "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather"
+        }
+      ]
+    },
+    "massachusetts": {
+      "headline": "Boston loses its bid for the 2028 Democratic convention",
+      "paragraphs": [
+        "Boston was one of three finalists, but the Democratic National Committee chose Philadelphia for its August 2028 convention, noting Pennsylvania is a battleground state while Massachusetts has not voted Republican for president in decades. Gov. Maura Healey and Mayor Michelle Wu had backed the bid. It was otherwise a quiet weekend for state policy news. [1]"
+      ],
+      "sources": [
+        {
+          "url": "https://www.wbur.org/news/2026/12/13/boston-loses-philadelphia-democratic-national-convention",
+          "title": "Boston loses to Philadelphia in bid to host the 2028 Democratic National Convention"
+        }
+      ]
+    },
+    "new_hampshire": {
+      "headline": "Executive Council opens hearings today on Ayotte's judicial nominees; a program steers Afghan refugees into forestry jobs",
+      "paragraphs": [
+        "The outgoing 4-1 Republican Executive Council begins two days of hearings today on Gov. Kelly Ayotte's nine judicial nominees, including two for the Supreme Court and Justice Daniel Will for chief justice, before five Democrats take every seat in January. [1]",
+        "A new initiative started by the Hubbard Brook Research Foundation, the New Hampshire Timberland Owners Association, UNH Extension and Building Community in New Hampshire is placing refugees and immigrants in forest-industry jobs. Among the first hires are two Afghan men who worked with the U.S. military and now work at a Henniker sawmill, the Concord Monitor reports. [2]"
+      ],
+      "sources": [
+        {
+          "url": "https://www.nhpr.org/nh-news/2026-12-12/nh-newhampshire-executive-council-judicial-nominees-judges-supreme-court-ayotte",
+          "title": "Republican Executive Council set to vet 9 judicial nominees ahead of Democratic takeover (New Hampshire Bulletin)"
+        },
+        {
+          "url": "https://www.nhpr.org/nh-news/2026-12-13/new-forest-initiative-whitemountains-refugees-forestry-workforce",
+          "title": "New initiative brings refugees into NH forest industry (Concord Monitor)"
+        }
+      ]
+    },
+    "ai": {
+      "headline": "Raimondo says Lutnick let China gain in AI; Himes vows to subpoena Rubio's Huang memo",
+      "paragraphs": [
+        "Former Commerce Secretary Gina Raimondo told ABC's 'This Week' that her successor, Howard Lutnick, 'enabled China to gain ground on us' by rolling back her export controls and replacing them 'with nothing else.' Lutnick responded that Raimondo herself had said Nvidia 'can, will and should' sell AI chips to China. [1]",
+        "Rep. Jim Himes, top Democrat on the House Intelligence Committee, said the panel will seek Secretary of State Marco Rubio's classified memo on Nvidia CEO Jensen Huang's ties to a suspected Chinese intelligence asset, and will subpoena it once Democrats take control if it isn't provided. [2]",
+        {
+          "subhead": "Safety"
+        },
+        "On '60 Minutes,' Anthropic CEO Dario Amodei said the chance of AI wiping out humanity is 'much lower' than the 10% estimate an Anthropic researcher gave in September, adding 'I don't think probabilities are the right way to think about this.' Disclosure: this briefing is written by Claude, which is made by Anthropic. Separately, Microsoft President Brad Smith warned on Fox of a 'perfect storm' of AI-driven cyberattacks and urged Congress to legislate before an emergency. [3] [4]"
+      ],
+      "sources": [
+        {
+          "url": "https://abcnews.com/Politics/raimondo-lutnick-enabled-china-gain-ground-us-ai/story?id=138883963",
+          "title": "Raimondo: Lutnick 'enabled China to gain ground on us' in AI race"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/jim-himes-marco-rubio-subpoena-jensen-huang-memo/",
+          "title": "Rep. Himes says Democrats will subpoena Marco Rubio if necessary for memo on Jensen Huang"
+        },
+        {
+          "url": "https://www.washingtonexaminer.com/policy/technology/4833048/anthropic-ceo-dario-amodei-rejects-ai-extinction-prediction/",
+          "title": "Anthropic CEO Dario Amodei rejects AI researcher's extinction prediction"
+        },
+        {
+          "url": "https://www.washingtonexaminer.com/policy/technology/4832992/microsoft-brad-smith-perfect-storm-ai-cybersecurity/",
+          "title": "Microsoft president warns of 'perfect storm' as AI outpaces cybersecurity"
+        }
+      ]
+    }
+  }
+}
