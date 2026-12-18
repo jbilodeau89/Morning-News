@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light dark">
+<title>Policy Briefing — Friday, December 18, 2026</title>
+<style>
+:root{--bg:#f7f5f0;--card:#fff;--ink:#1c1b19;--muted:#5f5b53;--line:#e4dfd4;--accent:#1f4e79;
+--labor:#8a4b0f;--labor-bg:#fbeedd;--health:#0d6b58;--health-bg:#dff3ec;--edu:#5a3d8a;--edu-bg:#ece5f7;
+--other:#4a4a4a;--other-bg:#ececec;--warn:#8a1c1c;--warn-bg:#fdecea;--caut:#7a5a00;--caut-bg:#fff6d9;
+--ok:#1d6b35;--ok-bg:#e2f3e7}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#151514;--card:#1f1f1d;--ink:#ecebe7;
+--muted:#a9a59c;--line:#34332f;--accent:#8fb8e3;--labor:#f0b070;--labor-bg:#3a2a18;--health:#6fd3b8;
+--health-bg:#17332b;--edu:#c3a9f0;--edu-bg:#2c2440;--other:#cfcfcf;--other-bg:#2e2e2e;--warn:#f2a3a3;
+--warn-bg:#3b1d1d;--caut:#f1d27a;--caut-bg:#3a3117;--ok:#8fdba5;--ok-bg:#1b3323}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:680px;margin:0 auto;padding:0 16px 48px}
+header.top{padding:28px 0 8px}
+.kicker{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0}
+h1{font-size:28px;line-height:1.2;margin:4px 0 2px}
+.date{color:var(--muted);margin:0}
+.stale{display:none;background:var(--caut-bg);color:var(--caut);border-radius:10px;padding:10px 12px;margin:14px 0 0;font-size:15px}
+.note{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:16px 0 0;font-size:16px}
+nav.jump{position:sticky;top:0;z-index:5;background:var(--bg);display:flex;flex-wrap:nowrap;gap:6px;padding:8px 0;scrollbar-width:none;margin-top:12px;border-bottom:1px solid var(--line);overflow-x:auto}
+nav.jump a{flex:0 0 auto;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 9px;font-size:13.5px;font-weight:600}
+nav.jump a span{color:var(--muted);font-weight:500;margin-left:3px}
+section.sec{scroll-margin-top:60px;padding-top:28px}
+.sec-kicker{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 2px}
+nav.jump::-webkit-scrollbar{display:none}
+h2{font-size:22px;margin:0 0 10px;padding-bottom:6px;border-bottom:2px solid var(--ink)}
+.empty{color:var(--muted);font-style:italic}
+.block{--c:var(--accent);--cbg:var(--other-bg);background:var(--card);border:1px solid var(--line);border-top:5px solid var(--c);border-radius:14px;margin:0 0 18px;overflow:hidden;scroll-margin-top:60px}
+.bk-labor{--c:var(--labor);--cbg:var(--labor-bg)}.bk-healthcare{--c:var(--health);--cbg:var(--health-bg)}.bk-education{--c:var(--edu);--cbg:var(--edu-bg)}
+.bk-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:14px 16px 0}
+.bk-head h3{font-size:21px;line-height:1.25;margin:0;color:var(--c)}
+.bk-count{font-size:13px;color:var(--muted);white-space:nowrap}
+.overview{background:var(--cbg);margin:12px 16px 0;border-radius:10px;padding:10px 12px}
+.overview p{margin:0}.ov-h{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--c);margin-bottom:2px!important}
+.toc{margin:12px 16px 0;padding-left:22px;font-size:15px}.toc li{margin:0 0 4px}.toc a{color:var(--ink);text-decoration-color:var(--line)}
+.item{padding:16px;border-top:1px solid var(--line);margin-top:14px;scroll-margin-top:60px}
+.item h4{font-size:18px;line-height:1.3;margin:0 0 4px}
+.status{font-size:13px;color:var(--muted);margin:0 0 10px}
+dl{margin:0}.row{margin:0 0 10px}
+dt{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+dd{margin:2px 0 0}
+.trust{border-radius:10px;padding:10px 12px;margin:0 0 12px;font-size:15px}
+.trust p{margin:0 0 4px}.trust ul{margin:4px 0 0;padding-left:18px}
+.trust-h{font-weight:700}
+.trust.warning{background:var(--warn-bg);color:var(--warn);border-left:4px solid var(--warn)}
+.trust.caution{background:var(--caut-bg);color:var(--caut);border-left:4px solid var(--caut)}
+.src-h{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin:12px 0 4px}
+.sources{list-style:none;margin:0;padding:0}
+.sources li{padding:8px 0;border-top:1px solid var(--line);font-size:15px;overflow-wrap:anywhere}
+.src-meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:3px;font-size:13px;color:var(--muted)}
+.outlet{font-weight:600;color:var(--ink)}
+.chip{border-radius:6px;padding:1px 7px;font-weight:600}
+.t-primary,.t-high{color:var(--ok);background:var(--ok-bg)}
+.t-mostly{color:var(--other);background:var(--other-bg)}
+.t-mixed{color:var(--caut);background:var(--caut-bg)}
+.t-low,.t-unrated{color:var(--warn);background:var(--warn-bg)}
+.spectrum{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:28px 0 0}
+.sp-h{margin:0 0 8px;font-weight:700;font-size:15px}
+.sp-row{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;text-align:center}
+.sp-cell{background:var(--bg);border-radius:8px;padding:6px 2px}
+.sp-n{display:block;font-size:20px;font-weight:700}.sp-l{display:block;font-size:11px;color:var(--muted)}
+.sp-f{margin:8px 0 0;font-size:13px;color:var(--muted)}
+footer{margin-top:28px;font-size:14px;color:var(--muted)}
+footer p{margin:0 0 8px}
+.archive li{margin:0 0 8px}
+.art{border-top-color:var(--accent)}
+.art-body{padding:16px 16px 4px}
+.art-body h3{font-size:22px;line-height:1.25;margin:0 0 6px}
+.dek{color:var(--muted);font-size:16px;margin:0 0 12px}
+.art-body p{margin:0 0 14px}
+.art-body h4.sub{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:18px 0 6px}
+.cite{display:inline-block;min-width:1.5em;padding:0 4px;margin:0 1px;border-radius:6px;font-size:12px;line-height:1.5;font-weight:700;text-align:center;text-decoration:none;vertical-align:2px;background:var(--ok-bg);color:var(--ok);border:1px solid transparent}
+.cite.weak{background:var(--caut-bg);color:var(--caut);border-color:var(--caut)}
+.art-src{padding:0 16px 12px;border-top:1px solid var(--line)}
+.sources.num li{display:flex;gap:8px;scroll-margin-top:60px}
+.sources.num .sn{flex:0 0 auto;font-weight:700;color:var(--muted);min-width:1.4em}
+.sources.num li:target{background:var(--caut-bg)}
+</style>
+
+</head>
+<body><div class="wrap">
+<header class="top">
+  <p class="kicker">Morning Policy Briefing</p>
+  <h1>What changed, and who it affects</h1>
+  <p class="date">Friday, December 18, 2026</p>
+  <p class="stale" id="stale"></p>
+  
+</header>
+<nav class="jump" aria-label="Sections"><a href="#federal">Federal</a><a href="#world">World</a><a href="#massachusetts">Mass.</a><a href="#new_hampshire">N.H.</a><a href="#ai">AI</a></nav>
+<section class="sec" id="federal"><h2>Federal</h2>
+<article class="block art" id="federal">
+  <div class="art-body">
+    <h3>Congress overrides Trump&#x27;s Epstein veto, 415-5 and 98-1; Justice Department vows a court challenge</h3>
+    <p class="dek">Also: the U.S. records its first net migration loss since 1954, and school boards sue over the federal school-choice tax credit rule.</p>
+    
+    <p>In a rare rebuke of the president, the House voted 415-5 and the Senate 98-1 on Thursday to override Trump&#x27;s veto of the Epstein Files Transparency Act II, making it law. The six members voting to sustain the veto were Republicans: Reps. Andy Ogles, Tom McClintock, John Rutherford, Clay Higgins and Chuck Edwards, and Sen. Tommy Tuberville. <a class="cite" href="#federal-s1" title="CBS News" aria-label="Source 1">1</a></p><p>The law lets members of Congress, state attorneys general and Epstein survivors sue the Justice Department if it fails to comply with last year&#x27;s law requiring release of the Epstein records. Attorney General Todd Blanche said the department will challenge it in court, arguing it already complied; lawmakers have criticized withheld and redacted documents. <a class="cite" href="#federal-s2" title="CBS News" aria-label="Source 2">2</a></p><h4 class="sub">Immigration</h4><p>More people left the United States than arrived this year, the first net migration loss since 1954, according to a Census Bureau report released Thursday; population growth now comes almost entirely from births outpacing deaths. <a class="cite weak" href="#federal-s3" title="Washington Examiner" aria-label="Source 3">3</a></p><h4 class="sub">Education</h4><p>The National School Boards Association and others sued the Treasury Department over a temporary rule for the new Education Freedom Tax Credit, which lets taxpayers redirect money to private-school scholarship groups starting Jan. 1. The suit says the rule was rushed and disadvantages public schools. The program is expected to raise about $26 billion by 2030; 32 states, plus D.C. and Pennsylvania, have signaled interest. <a class="cite" href="#federal-s4" title="K-12 Dive" aria-label="Source 4">4</a></p>
+    <aside class="trust caution" role="note"><p class="trust-h">Source note</p><p>Citations shown in yellow come from outlets with weaker reliability ratings; the text names the outlet wherever it relies on them.</p><ul><li><strong>Source 3: Rated mixed reliability.</strong> Washington Examiner — lean: Right. Media Bias/Fact Check: Right / Mixed factual. Ad Fontes Media: Skews Right / Generally Reliable, Analysis or Other Issues.</li></ul></aside>
+  </div>
+  <div class="art-src"><p class="src-h">Sources</p><ol class="sources num"><li id="federal-s1"><span class="sn">1</span><div><a href="https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/" target="_blank" rel="noopener">House and Senate override Trump&#x27;s veto of bill to release more Epstein files</a><span class="src-meta"><span class="outlet">CBS News</span><span class="chip t-high" title="CBS News — lean: Center-Left. Media Bias/Fact Check: Left-Center / High factual. Ad Fontes Media: Middle / Reliable.">Rated highly reliable</span><span class="lean">Center-Left</span></span></div></li><li id="federal-s2"><span class="sn">2</span><div><a href="https://www.cbsnews.com/news/blanche-says-justice-department-will-challenge-new-epstein-files-bill-in-court/" target="_blank" rel="noopener">Blanche says Justice Department will challenge new Epstein files law in court</a><span class="src-meta"><span class="outlet">CBS News</span><span class="chip t-high" title="CBS News — lean: Center-Left. Media Bias/Fact Check: Left-Center / High factual. Ad Fontes Media: Middle / Reliable.">Rated highly reliable</span><span class="lean">Center-Left</span></span></div></li><li id="federal-s3"><span class="sn">3</span><div><a href="https://www.washingtonexaminer.com/policy/immigration/4838958/us-first-net-migration-loss-1954/" target="_blank" rel="noopener">US records first net migration loss since 1954</a><span class="src-meta"><span class="outlet">Washington Examiner</span><span class="chip t-mixed" title="Washington Examiner — lean: Right. Media Bias/Fact Check: Right / Mixed factual. Ad Fontes Media: Skews Right / Generally Reliable, Analysis or Other Issues.">Rated mixed reliability</span><span class="lean">Right</span></span></div></li><li id="federal-s4"><span class="sn">4</span><div><a href="https://www.k12dive.com/news/school-choice-temporary-rule-is-unlawful-lawsuit-charges/886234/" target="_blank" rel="noopener">School choice temporary rule is unlawful, lawsuit charges</a><span class="src-meta"><span class="outlet">K-12 Dive</span><span class="chip t-high" title="K-12 Dive — lean: Center. Media Bias/Fact Check: Least Biased / High factual. Ad Fontes Media: Not rated.">Rated highly reliable</span><span class="lean">Center</span></span></div></li></ol></div>
+</article></section><section class="sec" id="world"><h2>World</h2>
+<article class="block art" id="world">
+  <div class="art-body">
+    <h3>Israel&#x27;s new government advances 3,000 settler homes; Egypt to train a new Gaza police force</h3>
+    <p class="dek">Also: the European Central Bank raises rates again, and police enter the headquarters of Spain&#x27;s far-right Vox.</p>
+    
+    <p>Israel&#x27;s planning council advanced construction plans for more than 3,000 settler homes in the occupied West Bank, drawing condemnation from Palestinians and Israeli peace groups. Defense Minister Avigdor Lieberman said the government is &#x27;committed to strengthening the settlements.&#x27; <a class="cite" href="#world-s1" title="BBC News" aria-label="Source 1">1</a></p><p>Under a deal with Trump&#x27;s Board of Peace and a U.S.-backed Palestinian administration, Egypt will train a new civilian police force for Gaza, part of plans to replace Hamas as the territory&#x27;s governing authority. Reconstruction has yet to begin almost a year after the ceasefire. <a class="cite" href="#world-s2" title="BBC News" aria-label="Source 2">2</a></p><h4 class="sub">Europe</h4><p>The European Central Bank raised rates for the third time this year, citing the &#x27;energy shock&#x27; since the Iran war began. Spanish police entered Vox&#x27;s Madrid headquarters at the request of EU prosecutors investigating possible budget fraud, as the far-right party negotiates to join a coalition with the conservative People&#x27;s Party. <a class="cite" href="#world-s3" title="DW (Deutsche Welle)" aria-label="Source 3">3</a> <a class="cite" href="#world-s4" title="BBC News" aria-label="Source 4">4</a></p>
+    
+  </div>
+  <div class="art-src"><p class="src-h">Sources</p><ol class="sources num"><li id="world-s1"><span class="sn">1</span><div><a href="https://www.bbc.com/news/articles/c5gm3327y983o" target="_blank" rel="noopener">Israel&#x27;s new government condemned for advancing plans for 3,000 settler homes</a><span class="src-meta"><span class="outlet">BBC News</span><span class="chip t-mostly" title="BBC News — lean: Center. Media Bias/Fact Check: Least Biased / Mostly Factual. Ad Fontes Media: Middle / Reliable, Analysis/Fact Reporting.">Rated mostly reliable</span><span class="lean">Center</span></span></div></li><li id="world-s2"><span class="sn">2</span><div><a href="https://www.bbc.com/news/articles/ckg5rrpvl33go" target="_blank" rel="noopener">Board of Peace and Cairo sign deal to train new Gaza police force in Egypt</a><span class="src-meta"><span class="outlet">BBC News</span><span class="chip t-mostly" title="BBC News — lean: Center. Media Bias/Fact Check: Least Biased / Mostly Factual. Ad Fontes Media: Middle / Reliable, Analysis/Fact Reporting.">Rated mostly reliable</span><span class="lean">Center</span></span></div></li><li id="world-s3"><span class="sn">3</span><div><a href="https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905" target="_blank" rel="noopener">ECB raises interest rates again amid Iran war energy inflation</a><span class="src-meta"><span class="outlet">DW (Deutsche Welle)</span><span class="chip t-high" title="DW (Deutsche Welle) — lean: Center-Left. Media Bias/Fact Check: Left-Center / High factual. Ad Fontes Media: Skews Left (per Ground News summary; score not confirmed).">Rated highly reliable</span><span class="lean">Center-Left</span></span></div></li><li id="world-s4"><span class="sn">4</span><div><a href="https://www.bbc.com/news/articles/c6kgvvkj4q8vo" target="_blank" rel="noopener">Police sent to HQ of Spain&#x27;s far-right Vox party in EU fraud inquiry</a><span class="src-meta"><span class="outlet">BBC News</span><span class="chip t-mostly" title="BBC News — lean: Center. Media Bias/Fact Check: Least Biased / Mostly Factual. Ad Fontes Media: Middle / Reliable, Analysis/Fact Reporting.">Rated mostly reliable</span><span class="lean">Center</span></span></div></li></ol></div>
+</article></section><section class="sec" id="massachusetts"><h2>Massachusetts</h2>
+<article class="block art" id="massachusetts">
+  <div class="art-body">
+    <h3>Owner of Fall River assisted-living home indicted for manslaughter in fire that killed 10</h3>
+    <p class="dek">Also: incoming speaker Michlewitz spent about $420,000 in campaign money on outings with colleagues.</p>
+    
+    <p>Gabriel Care and its owner, Dennis Etzkorn, have been indicted on nine counts of manslaughter involving neglect of legal duty and two counts of permitting abuse of elderly or disabled people, nearly a year and a half after the July 2025 fire at Gabriel House in Fall River, the state&#x27;s deadliest in more than 40 years. <a class="cite" href="#massachusetts-s1" title="WBUR" aria-label="Source 1">1</a></p><p>A State House News Service review found Rep. Aaron Michlewitz, who says he has the votes to become House speaker, has spent about $420,000 in campaign funds since 2011 on dinners, conventions, sporting events and other outings tied to fellow lawmakers, plus about $10,000 in $100 donations to more than 70 colleagues and candidates. <a class="cite" href="#massachusetts-s2" title="WBUR" aria-label="Source 2">2</a></p>
+    
+  </div>
+  <div class="art-src"><p class="src-h">Sources</p><ol class="sources num"><li id="massachusetts-s1"><span class="sn">1</span><div><a href="https://www.wbur.org/news/2026/12/17/owner-fall-river-assisted-living-gabriel-house-indicted-fire" target="_blank" rel="noopener">Owner of Massachusetts assisted-living company indicted over fire that killed 10 in Fall River</a><span class="src-meta"><span class="outlet">WBUR</span><span class="chip t-high" title="WBUR — lean: Center-Left. Media Bias/Fact Check: Left-Center / High factual. Ad Fontes Media: Not rated.">Rated highly reliable</span><span class="lean">Center-Left</span></span></div></li><li id="massachusetts-s2"><span class="sn">2</span><div><a href="https://www.wbur.org/news/2026/12/17/aaron-michlewitz-campaign-spending-lawmakers-house-speaker" target="_blank" rel="noopener">On rise to the top, Michlewitz showered campaign cash on colleagues</a><span class="src-meta"><span class="outlet">WBUR</span><span class="chip t-high" title="WBUR — lean: Center-Left. Media Bias/Fact Check: Left-Center / High factual. Ad Fontes Media: Not rated.">Rated highly reliable</span><span class="lean">Center-Left</span></span></div></li></ol></div>
+</article></section><section class="sec" id="new_hampshire"><h2>New Hampshire</h2>
+<article class="block art" id="new_hampshire">
+  <div class="art-body">
+    <h3>House Democrats move to restore the ban on weapons in the House chamber</h3>
+    
+    
+    <p>The House Rules Committee voted along party lines Tuesday to reinstate a ban on guns and other deadly weapons in Representatives Hall, one of several rule changes Democrats are pushing with their new majority. Weapons were first banned in 1971; Republicans lifted the ban in 2011, and the policy has flipped with each change in control since. Current rules let members carry concealed weapons but not display them. &#x27;I am concerned first and foremost for the safety of our members and the safety of the public,&#x27; said Rep. Nick Germana of Keene. <a class="cite" href="#new_hampshire-s1" title="NHPR (New Hampshire Public Radio)" aria-label="Source 1">1</a></p>
+    
+  </div>
+  <div class="art-src"><p class="src-h">Sources</p><ol class="sources num"><li id="new_hampshire-s1"><span class="sn">1</span><div><a href="https://www.nhpr.org/nh-news/2026-12-17/nh-newhampshire-democrats-ban-on-weapons-guns-house-chamber-nh-politics" target="_blank" rel="noopener">Democrats look to reinstate ban on weapons in NH House chamber</a><span class="src-meta"><span class="outlet">NHPR (New Hampshire Public Radio)</span><span class="chip t-high" title="NHPR (New Hampshire Public Radio) — lean: Center-Left. Media Bias/Fact Check: Left-Center / High factual. Ad Fontes Media: Not rated.">Rated highly reliable</span><span class="lean">Center-Left</span></span></div></li></ol></div>
+</article></section><section class="sec" id="ai"><h2>Artificial Intelligence</h2>
+<article class="block art" id="ai">
+  <div class="art-body">
+    <h3>Lutnick deflects blame for Nvidia chips reaching China and predicts Alice Huang will be indicted &#x27;very soon&#x27;</h3>
+    <p class="dek">Also: Anthropic publishes AI-generated biology leads with $100 million in grants, and a surge of AI-powered hacking.</p>
+    
+    <p>At a heated Senate Banking hearing, Commerce Secretary Howard Lutnick said Nvidia&#x27;s internal &#x27;no-sell&#x27; list, which included Megaspeed from June 2025, was functionally equivalent to the government&#x27;s Entity List, which added Megaspeed only three weeks ago. Senators disputed that, and three former Commerce officials told CBS the lists are not the same. <a class="cite" href="#ai-s1" title="CBS News" aria-label="Source 1">1</a></p><p>Lutnick also said he expects former Megaspeed executive Alice Huang and an associate to be indicted &#x27;very, very soon,&#x27; though CBS reports Attorney General Todd Blanche said he was unaware of the charges. <a class="cite" href="#ai-s2" title="CBS News" aria-label="Source 2">2</a></p><h4 class="sub">Science and security</h4><p>Anthropic published hundreds of potential biological discoveries that it says thousands of Claude agents found in public genomic data, and offered scientists up to $100 million in grants to test them. CEO Dario Amodei said AI is now good enough at spotting patterns to &#x27;arrive at genuinely good ideas for scientific research.&#x27; Disclosure: this briefing is written by Claude, which is made by Anthropic. <a class="cite" href="#ai-s3" title="BBC News" aria-label="Source 3">3</a></p><p>The BBC reports an unprecedented global surge in cyberattacks since November, hitting government services such as Britain&#x27;s Department for Work and Pensions as well as major companies, and attributes it largely to a powerful new AI hacking tool. <a class="cite" href="#ai-s4" title="BBC News" aria-label="Source 4">4</a></p>
+    
+  </div>
+  <div class="art-src"><p class="src-h">Sources</p><ol class="sources num"><li id="ai-s1"><span class="sn">1</span><div><a href="https://www.cbsnews.com/news/breaking-down-lutnicks-claims-during-his-congressional-testimony-on-nvidia-chip-scandal/" target="_blank" rel="noopener">Breaking down Lutnick&#x27;s claims during his congressional testimony on Nvidia chip scandal</a><span class="src-meta"><span class="outlet">CBS News</span><span class="chip t-high" title="CBS News — lean: Center-Left. Media Bias/Fact Check: Left-Center / High factual. Ad Fontes Media: Middle / Reliable.">Rated highly reliable</span><span class="lean">Center-Left</span></span></div></li><li id="ai-s2"><span class="sn">2</span><div><a href="https://www.cbsnews.com/news/howard-lutnick-alice-huang-indictment-todd-blanche/" target="_blank" rel="noopener">Lutnick says he expects Alice Huang indictment &quot;very soon,&quot; but Blanche unaware of charges</a><span class="src-meta"><span class="outlet">CBS News</span><span class="chip t-high" title="CBS News — lean: Center-Left. Media Bias/Fact Check: Left-Center / High factual. Ad Fontes Media: Middle / Reliable.">Rated highly reliable</span><span class="lean">Center-Left</span></span></div></li><li id="ai-s3"><span class="sn">3</span><div><a href="https://www.bbc.com/news/articles/cq8e00j065nro" target="_blank" rel="noopener">Anthropic unveils hundreds of potential biological AI discoveries</a><span class="src-meta"><span class="outlet">BBC News</span><span class="chip t-mostly" title="BBC News — lean: Center. Media Bias/Fact Check: Least Biased / Mostly Factual. Ad Fontes Media: Middle / Reliable, Analysis/Fact Reporting.">Rated mostly reliable</span><span class="lean">Center</span></span></div></li><li id="ai-s4"><span class="sn">4</span><div><a href="https://www.bbc.com/news/articles/cm879zv1v791o" target="_blank" rel="noopener">&#x27;Chaos phase of cyber-security is here&#x27; - how one AI tool is supercharging hacking</a><span class="src-meta"><span class="outlet">BBC News</span><span class="chip t-mostly" title="BBC News — lean: Center. Media Bias/Fact Check: Least Biased / Mostly Factual. Ad Fontes Media: Middle / Reliable, Analysis/Fact Reporting.">Rated mostly reliable</span><span class="lean">Center</span></span></div></li></ol></div>
+</article></section>
+<section class="spectrum" aria-label="Political lean of outlets cited"><p class="sp-h">Outlets cited today, by lean</p><div class="sp-row"><div class="sp-cell"><span class="sp-n">0</span><span class="sp-l">Left</span></div><div class="sp-cell"><span class="sp-n">4</span><span class="sp-l">Center-Left</span></div><div class="sp-cell"><span class="sp-n">2</span><span class="sp-l">Center</span></div><div class="sp-cell"><span class="sp-n">0</span><span class="sp-l">Center-Right</span></div><div class="sp-cell"><span class="sp-n">1</span><span class="sp-l">Right</span></div></div><p class="sp-f">Official records and agency documents are not counted.</p></section>
+<footer>
+  <p>Reliability and lean labels summarize ratings from Media Bias/Fact Check and Ad Fontes Media.
+  The weaker a source's rating, the more prominently this page flags it.</p>
+  <p>Compiled 2026-12-18 3:14 a.m. ET.</p>
+  <p><a href="../archive/index.html">Past briefings</a></p>
+</footer>
+<script>
+(function(){try{var d="2026-12-18";var now=new Date();
+var et=new Intl.DateTimeFormat('en-CA',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit'}).format(now);
+if(et>d){var el=document.getElementById('stale');el.textContent="Heads up: this is the "+d+" briefing. Today's hasn't been published yet.";el.style.display='block';}}catch(e){}})();
+</script></div></body>
+</html>

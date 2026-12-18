@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18 3:14 a.m. ET",
+  "sections": {
+    "federal": {
+      "headline": "Congress overrides Trump's Epstein veto, 415-5 and 98-1; Justice Department vows a court challenge",
+      "dek": "Also: the U.S. records its first net migration loss since 1954, and school boards sue over the federal school-choice tax credit rule.",
+      "paragraphs": [
+        "In a rare rebuke of the president, the House voted 415-5 and the Senate 98-1 on Thursday to override Trump's veto of the Epstein Files Transparency Act II, making it law. The six members voting to sustain the veto were Republicans: Reps. Andy Ogles, Tom McClintock, John Rutherford, Clay Higgins and Chuck Edwards, and Sen. Tommy Tuberville. [1]",
+        "The law lets members of Congress, state attorneys general and Epstein survivors sue the Justice Department if it fails to comply with last year's law requiring release of the Epstein records. Attorney General Todd Blanche said the department will challenge it in court, arguing it already complied; lawmakers have criticized withheld and redacted documents. [2]",
+        {
+          "subhead": "Immigration"
+        },
+        "More people left the United States than arrived this year, the first net migration loss since 1954, according to a Census Bureau report released Thursday; population growth now comes almost entirely from births outpacing deaths. [3]",
+        {
+          "subhead": "Education"
+        },
+        "The National School Boards Association and others sued the Treasury Department over a temporary rule for the new Education Freedom Tax Credit, which lets taxpayers redirect money to private-school scholarship groups starting Jan. 1. The suit says the rule was rushed and disadvantages public schools. The program is expected to raise about $26 billion by 2030; 32 states, plus D.C. and Pennsylvania, have signaled interest. [4]"
+      ],
+      "sources": [
+        {
+          "url": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/",
+          "title": "House and Senate override Trump's veto of bill to release more Epstein files"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/blanche-says-justice-department-will-challenge-new-epstein-files-bill-in-court/",
+          "title": "Blanche says Justice Department will challenge new Epstein files law in court"
+        },
+        {
+          "url": "https://www.washingtonexaminer.com/policy/immigration/4838958/us-first-net-migration-loss-1954/",
+          "title": "US records first net migration loss since 1954"
+        },
+        {
+          "url": "https://www.k12dive.com/news/school-choice-temporary-rule-is-unlawful-lawsuit-charges/886234/",
+          "title": "School choice temporary rule is unlawful, lawsuit charges"
+        }
+      ]
+    },
+    "world": {
+      "headline": "Israel's new government advances 3,000 settler homes; Egypt to train a new Gaza police force",
+      "dek": "Also: the European Central Bank raises rates again, and police enter the headquarters of Spain's far-right Vox.",
+      "paragraphs": [
+        "Israel's planning council advanced construction plans for more than 3,000 settler homes in the occupied West Bank, drawing condemnation from Palestinians and Israeli peace groups. Defense Minister Avigdor Lieberman said the government is 'committed to strengthening the settlements.' [1]",
+        "Under a deal with Trump's Board of Peace and a U.S.-backed Palestinian administration, Egypt will train a new civilian police force for Gaza, part of plans to replace Hamas as the territory's governing authority. Reconstruction has yet to begin almost a year after the ceasefire. [2]",
+        {
+          "subhead": "Europe"
+        },
+        "The European Central Bank raised rates for the third time this year, citing the 'energy shock' since the Iran war began. Spanish police entered Vox's Madrid headquarters at the request of EU prosecutors investigating possible budget fraud, as the far-right party negotiates to join a coalition with the conservative People's Party. [3] [4]"
+      ],
+      "sources": [
+        {
+          "url": "https://www.bbc.com/news/articles/c5gm3327y983o",
+          "title": "Israel's new government condemned for advancing plans for 3,000 settler homes"
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/ckg5rrpvl33go",
+          "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt"
+        },
+        {
+          "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905",
+          "title": "ECB raises interest rates again amid Iran war energy inflation"
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/c6kgvvkj4q8vo",
+          "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry"
+        }
+      ]
+    },
+    "massachusetts": {
+      "headline": "Owner of Fall River assisted-living home indicted for manslaughter in fire that killed 10",
+      "dek": "Also: incoming speaker Michlewitz spent about $420,000 in campaign money on outings with colleagues.",
+      "paragraphs": [
+        "Gabriel Care and its owner, Dennis Etzkorn, have been indicted on nine counts of manslaughter involving neglect of legal duty and two counts of permitting abuse of elderly or disabled people, nearly a year and a half after the July 2025 fire at Gabriel House in Fall River, the state's deadliest in more than 40 years. [1]",
+        "A State House News Service review found Rep. Aaron Michlewitz, who says he has the votes to become House speaker, has spent about $420,000 in campaign funds since 2011 on dinners, conventions, sporting events and other outings tied to fellow lawmakers, plus about $10,000 in $100 donations to more than 70 colleagues and candidates. [2]"
+      ],
+      "sources": [
+        {
+          "url": "https://www.wbur.org/news/2026/12/17/owner-fall-river-assisted-living-gabriel-house-indicted-fire",
+          "title": "Owner of Massachusetts assisted-living company indicted over fire that killed 10 in Fall River"
+        },
+        {
+          "url": "https://www.wbur.org/news/2026/12/17/aaron-michlewitz-campaign-spending-lawmakers-house-speaker",
+          "title": "On rise to the top, Michlewitz showered campaign cash on colleagues"
+        }
+      ]
+    },
+    "new_hampshire": {
+      "headline": "House Democrats move to restore the ban on weapons in the House chamber",
+      "paragraphs": [
+        "The House Rules Committee voted along party lines Tuesday to reinstate a ban on guns and other deadly weapons in Representatives Hall, one of several rule changes Democrats are pushing with their new majority. Weapons were first banned in 1971; Republicans lifted the ban in 2011, and the policy has flipped with each change in control since. Current rules let members carry concealed weapons but not display them. 'I am concerned first and foremost for the safety of our members and the safety of the public,' said Rep. Nick Germana of Keene. [1]"
+      ],
+      "sources": [
+        {
+          "url": "https://www.nhpr.org/nh-news/2026-12-17/nh-newhampshire-democrats-ban-on-weapons-guns-house-chamber-nh-politics",
+          "title": "Democrats look to reinstate ban on weapons in NH House chamber"
+        }
+      ]
+    },
+    "ai": {
+      "headline": "Lutnick deflects blame for Nvidia chips reaching China and predicts Alice Huang will be indicted 'very soon'",
+      "dek": "Also: Anthropic publishes AI-generated biology leads with $100 million in grants, and a surge of AI-powered hacking.",
+      "paragraphs": [
+        "At a heated Senate Banking hearing, Commerce Secretary Howard Lutnick said Nvidia's internal 'no-sell' list, which included Megaspeed from June 2025, was functionally equivalent to the government's Entity List, which added Megaspeed only three weeks ago. Senators disputed that, and three former Commerce officials told CBS the lists are not the same. [1]",
+        "Lutnick also said he expects former Megaspeed executive Alice Huang and an associate to be indicted 'very, very soon,' though CBS reports Attorney General Todd Blanche said he was unaware of the charges. [2]",
+        {
+          "subhead": "Science and security"
+        },
+        "Anthropic published hundreds of potential biological discoveries that it says thousands of Claude agents found in public genomic data, and offered scientists up to $100 million in grants to test them. CEO Dario Amodei said AI is now good enough at spotting patterns to 'arrive at genuinely good ideas for scientific research.' Disclosure: this briefing is written by Claude, which is made by Anthropic. [3]",
+        "The BBC reports an unprecedented global surge in cyberattacks since November, hitting government services such as Britain's Department for Work and Pensions as well as major companies, and attributes it largely to a powerful new AI hacking tool. [4]"
+      ],
+      "sources": [
+        {
+          "url": "https://www.cbsnews.com/news/breaking-down-lutnicks-claims-during-his-congressional-testimony-on-nvidia-chip-scandal/",
+          "title": "Breaking down Lutnick's claims during his congressional testimony on Nvidia chip scandal"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/howard-lutnick-alice-huang-indictment-todd-blanche/",
+          "title": "Lutnick says he expects Alice Huang indictment \"very soon,\" but Blanche unaware of charges"
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/cq8e00j065nro",
+          "title": "Anthropic unveils hundreds of potential biological AI discoveries"
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/cm879zv1v791o",
+          "title": "'Chaos phase of cyber-security is here' - how one AI tool is supercharging hacking"
+        }
+      ]
+    }
+  }
+}
