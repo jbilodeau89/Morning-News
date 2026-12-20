@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20 3:15 a.m. ET",
+  "note": "A short Sunday edition; Massachusetts had no new state policy news Saturday. Clarification: Friday's briefing, citing the Washington Examiner, called this year's net migration loss the first since 1954; the Concord Monitor, citing Census estimates, says it is the first since the 1930s.",
+  "sections": {
+    "federal": {
+      "headline": "ICE prepares nationwide arrests of Somali refugees; administration moves ahead with $7.8 billion arms sales over Democratic objections",
+      "paragraphs": [
+        "ICE has asked U.S. Citizenship and Immigration Services for a list of Somali immigrants who could be arrested and deported under Secretary of State Marco Rubio's Friday directive, two officials told CBS News. It is expected to target about 4,400 refugees without green cards and about 1,000 who lost temporary protected status. [1]",
+        "The State Department confirmed $7.8 billion in weapons sales to Israel, the United Arab Emirates, El Salvador and Georgia, saying the Israeli portion replenishes stockpiles used against Hamas, Hezbollah and others. Sen. Jeanne Shaheen of New Hampshire, the top Democrat on Foreign Relations, said moving the sales over her longstanding holds at the end of the Congress 'is the antithesis of transparency'; Congress is about to leave for the holidays, making it hard to block them. [2]",
+        "Ohio's Supreme Court, 6-1, upheld the state's ban on puberty blockers and hormone therapy for transgender patients under 18. [3]"
+      ],
+      "sources": [
+        {
+          "url": "https://www.cbsnews.com/news/ice-prepares-for-nationwide-arrests-somali-refugees-following-rubio-directive/",
+          "title": "ICE prepares for nationwide arrests of Somali refugees following Rubio directive"
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/cqy7r713k6m4o",
+          "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel"
+        },
+        {
+          "url": "https://www.washingtonexaminer.com/policy/healthcare/4840807/ohio-supreme-court-upholds-ban-puberty-blockers-hormone-therapy-transgender-youth/",
+          "title": "Ohio Supreme Court upholds ban on puberty blockers for transgender youth"
+        }
+      ]
+    },
+    "world": {
+      "headline": "Pro-Netanyahu protests turn violent in Tel Aviv; Romania blames Russia for drone attacks on ships",
+      "paragraphs": [
+        "Thousands of Netanyahu supporters rallied in Tel Aviv Saturday demanding Prime Minister Gadi Eisenkot's removal; police said 29 officers were hurt and more than 20 people arrested. Protesters object that his government relies on Arab lawmakers' support, and some at recent protests have chanted 'Death to Arabs.' Netanyahu has encouraged the protests; National Security Minister Yair Golan said 'mob attacks on innocent Arab citizens are not protest.' [1] [2]",
+        "Romanian President Nicușor Dan said there is 'no doubt' Russian drones launched from occupied Crimea attacked three cargo ships off Romania's coast Friday, amid wider European concern over Russian attacks on Ukraine's backers. [3]"
+      ],
+      "sources": [
+        {
+          "url": "https://www.dw.com/en/israel-protests-turn-violent-as-netanyahu-seeks-eisenkot-ouster/a-80267265",
+          "title": "Israel protests turn violent as Netanyahu seeks Eisenkot ouster"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/israel-anti-government-protest-tel-aviv-netanyahu-eisenkot/",
+          "title": "Thousands of anti-government protesters rally in Tel Aviv with Netanyahu's support"
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/ck1wrwzzd1vxo",
+          "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters"
+        }
+      ]
+    },
+    "massachusetts": {},
+    "new_hampshire": {
+      "headline": "New Hampshire's population inches up as falling immigration shrinks New England",
+      "paragraphs": [
+        "New Hampshire gained a little population last year while New England as a whole shrank because fewer immigrants arrived, according to UNH demographer Ken Johnson. The state has had more deaths than births since 2017, so only newcomers keep it from shrinking. Nationally, the Census Bureau estimates net immigration was a loss of about 28,000 people from July 2025 to July 2026. [1]"
+      ],
+      "sources": [
+        {
+          "url": "https://www.nhpr.org/nh-news/2026-12-19/newhampshire-population-up-new-england-immigration-trends",
+          "title": "NH population up a smidgeon as immigration trends shift (Concord Monitor)"
+        }
+      ]
+    },
+    "ai": {
+      "headline": "Commerce blacklists a Taiwan firm six months after diplomats flagged it as a $200 million chip-smuggling hub",
+      "paragraphs": [
+        "The Commerce Department added Taiwan's Long Wins Ltd. to its export blacklist Friday, a day after Secretary Howard Lutnick was grilled over enforcement. A June State Department cable had identified the company as the center of a network responsible for more than $200 million in smuggled Nvidia chips, CBS reports. [1]",
+        "Australia's Home Affairs department reported a 'cyber incident' taking some online services offline, the latest in a wave of attacks there on banks, supermarkets and government agencies. [2]"
+      ],
+      "sources": [
+        {
+          "url": "https://www.cbsnews.com/news/long-wins-ltd-commerce-state-department-chip-smuggling-blacklist/",
+          "title": "Diplomats sounded alarms months before Commerce added suspect firm to official chip smuggling blacklist"
+        },
+        {
+          "url": "https://www.dw.com/en/australia-cyberattacks-hacking-home-affairs/a-80267318",
+          "title": "Australia's Home Affairs department hit in latest cyberattack"
+        }
+      ]
+    }
+  }
+}
