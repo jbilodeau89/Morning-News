@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21 3:14 a.m. ET",
+  "note": "A lighter Monday edition: Massachusetts and New Hampshire had no new state policy news over the weekend.",
+  "sections": {
+    "federal": {
+      "headline": "Defense bill dies in the Senate, ending a 65-year streak; Congress renews surveillance powers and sends Trump a college sports overhaul",
+      "dek": "Also: the Senate confirms more than 100 Trump nominees before Republicans lose the majority, and a major storm threatens Christmas travel.",
+      "paragraphs": [
+        "In a weekend sprint before the 119th Congress ends, the Senate fell short of the 60 votes needed to advance the annual defense policy bill, breaking a streak of more than 65 years in which Congress passed one. [1] [2]",
+        "The Senate voted 73-25 to renew Section 702 of the Foreign Intelligence Surveillance Act, which permits warrantless collection of foreigners' communications and can sweep in Americans', until June 17, 2027. [2]",
+        {
+          "subhead": "Education"
+        },
+        "The Senate voted 71-27 to pass the Protect College Sports Act, sending it to President Trump. It sets national rules on athlete pay and transfers, caps international athletes at 20% of a team's roster, limits coach buyouts and gives colleges more legal protection to enforce the rules. [3]",
+        {
+          "subhead": "Nominations"
+        },
+        "Just after midnight Sunday, the Senate voted 50-47 to confirm a package of 103 executive-branch nominees, including a new head of the Consumer Financial Protection Bureau, two SEC members, five U.S. attorneys, about two dozen ambassadors and a new National Counterterrorism Center director. Thune says the Republican Senate has confirmed more than 600 Trump civilian nominees. [4]",
+        {
+          "subhead": "Weather"
+        },
+        "Forecasters warn a powerful storm from Tuesday through Christmas Day could bring rain, snow, severe weather and travel disruption during what officials expect to be one of the busiest holiday air-travel seasons in 20 years. [5]"
+      ],
+      "sources": [
+        {
+          "url": "https://www.washingtonexaminer.com/policy/defense/4840874/ndaa-annual-defense-bill-fails-senate/",
+          "title": "Annual defense bill fails in Senate, snapping 65-year streak"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/senate-fisa-ndaa-iran-war/",
+          "title": "Senate approves spy authority while defense bill falls short in final sprint"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/college-sports-overhaul-trump-protect-act/",
+          "title": "Congress approves sweeping overhaul of college sports, sending bill to Trump for signature"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/trump-nominees-confirmed-senate-republicans-lose-majority/",
+          "title": "More than 100 Trump nominees confirmed by Senate as Republicans prepare to lose majority"
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/cq6228l377mdo",
+          "title": "US braces for storm that could bring Christmas travel disruption"
+        }
+      ]
+    },
+    "world": {
+      "headline": "Ukraine says strikes on the Crimean Bridge have halted rail traffic; Eisenkot vows not to 'surrender' to violent protests",
+      "paragraphs": [
+        "Ukraine's General Staff said a 'multi-stage' weekend operation on the Crimean Bridge's arch and rail section 'completely halted' rail traffic to occupied Crimea; the Russian-installed regional head said Ukraine fired more than 200 drones and missiles. [1]",
+        "Israeli Prime Minister Gadi Eisenkot told his cabinet he 'will not surrender' after Saturday's violent protests by Netanyahu supporters in Tel Aviv, where DW now reports about 45 arrests, and urged Netanyahu to 'act responsibly.' [2]",
+        "Tens of thousands of Hezbollah supporters rallied in central Beirut amid the group's worst confrontation with the Lebanese state in nearly two decades, following the government's decision to disarm it; at least one person was shot dead as crowds left. [3]"
+      ],
+      "sources": [
+        {
+          "url": "https://www.bbc.com/news/articles/cxnvvyqjeldzo",
+          "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says"
+        },
+        {
+          "url": "https://www.dw.com/en/israel-eisenkot-wont-surrender-after-violent-far-right-protests/a-80267265",
+          "title": "Israel: Eisenkot 'won't surrender' after violent far-right protests"
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/cq3dd9xlz8x9o",
+          "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut"
+        }
+      ]
+    },
+    "massachusetts": {},
+    "new_hampshire": {},
+    "ai": {
+      "headline": "Nvidia board says it consulted Bessent and other officials before rehiring Huang; Sen. Kennedy says Lutnick is 'good at dodging'",
+      "paragraphs": [
+        "Nvidia's letter to Congress says its board began speaking with senior Trump administration officials, including Treasury Secretary Scott Bessent, on Nov. 12, a day after CEO Jensen Huang resigned, for guidance on national security concerns. ABC reports it is the first public confirmation that Bessent was in direct contact; the letter does not mention Trump, who has said he 'made the deal.' [1]",
+        "Republican Sen. John Kennedy said on 'Face the Nation' that Commerce Secretary Howard Lutnick is 'good at dodging and bobbing and weaving' but must explain export enforcement, calling the chip diversion 'pancreatic cancer serious.' [2]"
+      ],
+      "sources": [
+        {
+          "url": "https://abcnews.com/Politics/nvidia-board-spoke-clayton-bessent-after-huang-resigned/story?id=139049233",
+          "title": "Nvidia board says it spoke to Clayton and Bessent after Huang resigned"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/john-kennedy-nividia-howard-lutnick-testimony-senate/",
+          "title": "Sen. Kennedy says Lutnick is \"good at dodging\" on Nvidia"
+        }
+      ]
+    }
+  }
+}
