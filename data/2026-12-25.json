@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25 3:15 a.m. ET",
+  "note": "A short Christmas Day edition. Massachusetts had no new state policy news on Christmas Eve.",
+  "sections": {
+    "federal": {
+      "headline": "Trump won't rule out military action against Cuba; a Republican senator says Congress must approve it",
+      "dek": "Also: the Pentagon commits planes to deportation flights, and a judge orders thousands of names restored to ICE's detainee locator.",
+      "paragraphs": [
+        "President Trump refused to rule out military action against Cuba in the coming days, as the U.S. holds military exercises near the island; Cuban President Miguel Díaz-Canel warned of a fierce response to any attack. Republican Sen. Jerry Moran said Cuba poses no imminent threat and military action should not happen without congressional authorization. [1] [2]",
+        "A December Pentagon memo authorizes nine military flights a week to transport immigrants for deportation, the latest of several 2026 agreements giving DHS use of military planes and troops, according to documents obtained by the Associated Press. [3]",
+        "A federal judge ordered the government to restore the names of thousands of detainees removed from ICE's Online Detainee Locator System, which families and lawyers use to find people; advocates say the October change hid about 32% of people in ICE custody, likely over 20,000. [4]"
+      ],
+      "sources": [
+        {
+          "url": "https://www.dw.com/en/trump-doesnt-rule-out-us-military-action-against-cuba/a-80293716",
+          "title": "Trump doesn't rule out US military action against Cuba"
+        },
+        {
+          "url": "https://abcnews.com/Politics/republican-senator-congress-authorize-military-action-cuba-amid/story?id=139148685",
+          "title": "Republican senator says Congress would have to authorize military action against Cuba"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/pentagon-memos-us-military-planes-national-guard-deportation/",
+          "title": "U.S. military to provide planes, National Guard troops to support Trump's deportation efforts, Pentagon memos reveal (AP)"
+        },
+        {
+          "url": "https://abcnews.com/US/administration-restore-names-ice-detainees-disappeared-database-judge/story?id=139172571",
+          "title": "Administration must restore names of ICE detainees that 'disappeared' from database, judge rules"
+        }
+      ]
+    },
+    "world": {
+      "headline": "Putin and Zelensky say the Christmas ceasefire is holding; Ukraine and Europe push to extend it",
+      "paragraphs": [
+        "Both Vladimir Putin and Volodymyr Zelensky said the 48-hour Christmas ceasefire is being observed, with Zelensky describing 'calm' at the front. Ukraine and its European allies want the truce extended to cover the full two weeks through Orthodox Christmas; two more 48-hour pauses are planned for New Year's and Jan. 6-7. [1]",
+        "A suicide bomber killed at least 27 people at a funeral in Pakistan's Khyber-Pakhtunkhwa province for a member of a peace committee that negotiates with local militants, one of the country's deadliest attacks in recent years. [2]"
+      ],
+      "sources": [
+        {
+          "url": "https://www.dw.com/en/ukraine-zelenskyy-putin-say-christmas-ceasefire-is-holding/live-80289926",
+          "title": "Ukraine: Zelenskyy, Putin say Christmas ceasefire is holding"
+        },
+        {
+          "url": "https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052",
+          "title": "Pakistan: Suicide bombing at funeral kills at least 27 people"
+        }
+      ]
+    },
+    "massachusetts": {},
+    "new_hampshire": {
+      "headline": "Christmas Eve flooding closes roads and forces evacuations; electric bills to dip in February",
+      "paragraphs": [
+        "Heavy rain Thursday caused road closures and evacuations in parts of New Hampshire, and the National Weather Service issued flash flood warnings, with more rain overnight into Christmas Day expected to push several rivers to flood. [1]",
+        "New winter electricity supply rates starting Feb. 1 will trim a typical 650-kilowatt-hour monthly bill by about $9 for Unitil customers, $11 for Eversource and $17 for Liberty, through Aug. 1. [2]"
+      ],
+      "sources": [
+        {
+          "url": "https://www.nhpr.org/nh-news/2026-12-24/nh-newhampshre-flooding-flood-pemigewasset-saco-suncook-rivers-dangerous-weather-christmas",
+          "title": "Heavy rain and flooding cause road closures and evacuations in some NH communities"
+        },
+        {
+          "url": "https://www.nhpr.org/nh-news/2026-12-24/electric-rates-newhampshire-lower-nh-winter-supply-rate",
+          "title": "Most electric rates to get a bit lower in February (Concord Monitor)"
+        }
+      ]
+    },
+    "ai": {
+      "headline": "Trump says he will sign the chip export-control bill; New York extends its data center moratorium",
+      "paragraphs": [
+        "Trump said he will sign the AI chip export-control package Congress passed unanimously, telling NBC, 'I think it's a bill that can cause lots of problems but I'm going to sign it. I'm not going to do a veto.' He has warned it could hurt the economy and spark a trade war with China. [1]",
+        "New York Gov. Kathy Hochul extended the state's moratorium on data center construction through the end of 2027 and signed new rules requiring developers to bear the cost of their energy needs and giving communities more say over projects. [2]"
+      ],
+      "sources": [
+        {
+          "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/",
+          "title": "Trump says he will sign export controls bill into law"
+        },
+        {
+          "url": "https://www.washingtonexaminer.com/policy/energy-and-environment/4844544/kathy-hochul-new-york-data-center-moratorium-2027/",
+          "title": "Hochul extends NY data center moratorium through end of 2027"
+        }
+      ]
+    }
+  }
+}
