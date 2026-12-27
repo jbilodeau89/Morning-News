@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27 3:15 a.m. ET",
+  "note": "A short holiday-weekend edition. Massachusetts, New Hampshire and AI policy had no significant new developments on Saturday.",
+  "sections": {
+    "federal": {
+      "headline": "Lawmakers in both parties warn Trump against military action in Cuba without Congress; a nor'easter threatens the Northeast",
+      "paragraphs": [
+        "Members of both parties cautioned the administration against a military operation in Cuba without congressional approval. Incoming House Speaker Hakeem Jeffries said 'the United States must NOT launch military action against Cuba'; Republican Sen. Rand Paul asked, 'Can we not start a new war please'; and outgoing Republican Sen. Bill Cassidy said there has been 'zero effort' to show Cuba is a significant security risk. [1]",
+        "A rapidly strengthening coastal storm, likely a nor'easter, is forecast for Sunday night into Monday along the I-95 corridor from Washington to Boston, with heavy rain and strong coastal winds hitting many of the same communities that saw record Christmas Eve rain. [2]"
+      ],
+      "sources": [
+        {
+          "url": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/",
+          "title": "U.S. lawmakers warn Trump administration not to conduct military operation against Cuba"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/",
+          "title": "Potential nor'easter could cause another holiday travel headache"
+        }
+      ]
+    },
+    "world": {
+      "headline": "Israel kills Hezbollah's top military commander; pro-Netanyahu protest turns violent in Tel Aviv",
+      "paragraphs": [
+        "An Israeli airstrike in the Mount Lebanon area killed Bilal Abu Issa, Hezbollah's chief of staff and second in command, which Hezbollah confirmed. It is Israel's most significant strike on the group since Gadi Eisenkot became prime minister. Beirut suspended all flights Sunday as Hezbollah supporters' anti-government protests again blocked roads to the airport. [1] [2]",
+        "In Tel Aviv, pro-Netanyahu demonstrators broke onto the Ayalon Highway and clashed with police, who used stun grenades; paramedics treated 123 people, including 37 officers, and 29 people were arrested. [3]",
+        "Finland accused a Russian military plane of violating its airspace near Porvoo, days after shooting down what it believes was a Russian Kh-101 cruise missile, apparently the first object downed over Finland since World War II. In Chad, Boko Haram killed 56 soldiers near the Niger border, the army said, and a crowd crush killed at least 21 people waiting for food and gifts in Bauchi, Nigeria. [4] [5] [6]"
+      ],
+      "sources": [
+        {
+          "url": "https://www.bbc.com/news/articles/cw5yy4l24873o",
+          "title": "Hezbollah's top military commander killed in Israeli air strike"
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/c6y44ped40gzo",
+          "title": "Beirut suspends all flights as protests block roads again after Christmas pause"
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/c50mmvep8xwzo",
+          "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police"
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/cmq55l7xl5qpo",
+          "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile"
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/cm700e9dg8xwo",
+          "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says"
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/cwp883p2qeg5o",
+          "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria"
+        }
+      ]
+    },
+    "massachusetts": {},
+    "new_hampshire": {},
+    "ai": {}
+  }
+}
