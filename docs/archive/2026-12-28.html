@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light dark">
+<title>Policy Briefing — Monday, December 28, 2026</title>
+<style>
+:root{--bg:#f7f5f0;--card:#fff;--ink:#1c1b19;--muted:#5f5b53;--line:#e4dfd4;--accent:#1f4e79;
+--labor:#8a4b0f;--labor-bg:#fbeedd;--health:#0d6b58;--health-bg:#dff3ec;--edu:#5a3d8a;--edu-bg:#ece5f7;
+--other:#4a4a4a;--other-bg:#ececec;--warn:#8a1c1c;--warn-bg:#fdecea;--caut:#7a5a00;--caut-bg:#fff6d9;
+--ok:#1d6b35;--ok-bg:#e2f3e7}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#151514;--card:#1f1f1d;--ink:#ecebe7;
+--muted:#a9a59c;--line:#34332f;--accent:#8fb8e3;--labor:#f0b070;--labor-bg:#3a2a18;--health:#6fd3b8;
+--health-bg:#17332b;--edu:#c3a9f0;--edu-bg:#2c2440;--other:#cfcfcf;--other-bg:#2e2e2e;--warn:#f2a3a3;
+--warn-bg:#3b1d1d;--caut:#f1d27a;--caut-bg:#3a3117;--ok:#8fdba5;--ok-bg:#1b3323}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:680px;margin:0 auto;padding:0 16px 48px}
+header.top{padding:28px 0 8px}
+.kicker{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0}
+h1{font-size:28px;line-height:1.2;margin:4px 0 2px}
+.date{color:var(--muted);margin:0}
+.stale{display:none;background:var(--caut-bg);color:var(--caut);border-radius:10px;padding:10px 12px;margin:14px 0 0;font-size:15px}
+.note{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:16px 0 0;font-size:16px}
+nav.jump{position:sticky;top:0;z-index:5;background:var(--bg);display:flex;flex-wrap:nowrap;gap:6px;padding:8px 0;scrollbar-width:none;margin-top:12px;border-bottom:1px solid var(--line);overflow-x:auto}
+nav.jump a{flex:0 0 auto;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 9px;font-size:13.5px;font-weight:600}
+nav.jump a span{color:var(--muted);font-weight:500;margin-left:3px}
+section.sec{scroll-margin-top:60px;padding-top:28px}
+.sec-kicker{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 2px}
+nav.jump::-webkit-scrollbar{display:none}
+h2{font-size:22px;margin:0 0 10px;padding-bottom:6px;border-bottom:2px solid var(--ink)}
+.empty{color:var(--muted);font-style:italic}
+.block{--c:var(--accent);--cbg:var(--other-bg);background:var(--card);border:1px solid var(--line);border-top:5px solid var(--c);border-radius:14px;margin:0 0 18px;overflow:hidden;scroll-margin-top:60px}
+.bk-labor{--c:var(--labor);--cbg:var(--labor-bg)}.bk-healthcare{--c:var(--health);--cbg:var(--health-bg)}.bk-education{--c:var(--edu);--cbg:var(--edu-bg)}
+.bk-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:14px 16px 0}
+.bk-head h3{font-size:21px;line-height:1.25;margin:0;color:var(--c)}
+.bk-count{font-size:13px;color:var(--muted);white-space:nowrap}
+.overview{background:var(--cbg);margin:12px 16px 0;border-radius:10px;padding:10px 12px}
+.overview p{margin:0}.ov-h{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--c);margin-bottom:2px!important}
+.toc{margin:12px 16px 0;padding-left:22px;font-size:15px}.toc li{margin:0 0 4px}.toc a{color:var(--ink);text-decoration-color:var(--line)}
+.item{padding:16px;border-top:1px solid var(--line);margin-top:14px;scroll-margin-top:60px}
+.item h4{font-size:18px;line-height:1.3;margin:0 0 4px}
+.status{font-size:13px;color:var(--muted);margin:0 0 10px}
+dl{margin:0}.row{margin:0 0 10px}
+dt{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+dd{margin:2px 0 0}
+.trust{border-radius:10px;padding:10px 12px;margin:0 0 12px;font-size:15px}
+.trust p{margin:0 0 4px}.trust ul{margin:4px 0 0;padding-left:18px}
+.trust-h{font-weight:700}
+.trust.warning{background:var(--warn-bg);color:var(--warn);border-left:4px solid var(--warn)}
+.trust.caution{background:var(--caut-bg);color:var(--caut);border-left:4px solid var(--caut)}
+.src-h{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin:12px 0 4px}
+.sources{list-style:none;margin:0;padding:0}
+.sources li{padding:8px 0;border-top:1px solid var(--line);font-size:15px;overflow-wrap:anywhere}
+.src-meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:3px;font-size:13px;color:var(--muted)}
+.outlet{font-weight:600;color:var(--ink)}
+.chip{border-radius:6px;padding:1px 7px;font-weight:600}
+.t-primary,.t-high{color:var(--ok);background:var(--ok-bg)}
+.t-mostly{color:var(--other);background:var(--other-bg)}
+.t-mixed{color:var(--caut);background:var(--caut-bg)}
+.t-low,.t-unrated{color:var(--warn);background:var(--warn-bg)}
+.spectrum{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:28px 0 0}
+.sp-h{margin:0 0 8px;font-weight:700;font-size:15px}
+.sp-row{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;text-align:center}
+.sp-cell{background:var(--bg);border-radius:8px;padding:6px 2px}
+.sp-n{display:block;font-size:20px;font-weight:700}.sp-l{display:block;font-size:11px;color:var(--muted)}
+.sp-f{margin:8px 0 0;font-size:13px;color:var(--muted)}
+footer{margin-top:28px;font-size:14px;color:var(--muted)}
+footer p{margin:0 0 8px}
+.archive li{margin:0 0 8px}
+.art{border-top-color:var(--accent)}
+.art-body{padding:16px 16px 4px}
+.art-body h3{font-size:22px;line-height:1.25;margin:0 0 6px}
+.dek{color:var(--muted);font-size:16px;margin:0 0 12px}
+.art-body p{margin:0 0 14px}
+.art-body h4.sub{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:18px 0 6px}
+.cite{display:inline-block;min-width:1.5em;padding:0 4px;margin:0 1px;border-radius:6px;font-size:12px;line-height:1.5;font-weight:700;text-align:center;text-decoration:none;vertical-align:2px;background:var(--ok-bg);color:var(--ok);border:1px solid transparent}
+.cite.weak{background:var(--caut-bg);color:var(--caut);border-color:var(--caut)}
+.art-src{padding:0 16px 12px;border-top:1px solid var(--line)}
+.sources.num li{display:flex;gap:8px;scroll-margin-top:60px}
+.sources.num .sn{flex:0 0 auto;font-weight:700;color:var(--muted);min-width:1.4em}
+.sources.num li:target{background:var(--caut-bg)}
+</style>
+
+</head>
+<body><div class="wrap">
+<header class="top">
+  <p class="kicker">Morning Policy Briefing</p>
+  <h1>What changed, and who it affects</h1>
+  <p class="date">Monday, December 28, 2026</p>
+  <p class="stale" id="stale"></p>
+  
+</header>
+<nav class="jump" aria-label="Sections"><a href="#federal">Federal</a><a href="#world">World</a><a href="#massachusetts">Mass.</a><a href="#new_hampshire">N.H.</a><a href="#ai">AI</a></nav>
+<section class="sec" id="federal"><h2>Federal</h2>
+<article class="block art" id="federal">
+  <div class="art-body">
+    <h3>Trump says U.S. struck a Cuban naval yard in Havana</h3>
+    <p class="dek">The strike came a day after lawmakers in both parties warned against military action without Congress.</p>
+    
+    <p>President Trump said Monday that the U.S. military had carried out a &quot;precision&quot; strike on a military facility and naval shipyard in the port of Havana, which he said Cuba was using to build and test attack drones. His claims could not be independently verified right away. He warned of a &quot;much more powerful and severe attack&quot; if Cuba makes offensive moves; CBS News reported the operation was limited and no further strikes were planned. Iran condemned it as &quot;military aggression.&quot; <a class="cite" href="#federal-s1" title="DW (Deutsche Welle)" aria-label="Source 1">1</a></p><p>The strike followed a weekend of warnings from Capitol Hill. Incoming House Speaker Hakeem Jeffries wrote that &quot;the United States must NOT launch military action against Cuba,&quot; and Republican Sen. Rand Paul asked, &quot;Can we not start a new war please.&quot; Several lawmakers argued that an operation without congressional approval could be unconstitutional, while Republican Sen. Eric Schmitt said all options should be on the table. <a class="cite" href="#federal-s2" title="CBS News" aria-label="Source 2">2</a></p><h4 class="sub">Military help for deportations</h4><p>Separately, Pentagon memos obtained by the Associated Press show the Defense Department agreed this month to provide military planes for nine deportation flights a week, on top of a September deal allowing up to 5,000 National Guard troops to support Immigration and Customs Enforcement facilities. <a class="cite" href="#federal-s3" title="CBS News" aria-label="Source 3">3</a></p>
+    
+  </div>
+  <div class="art-src"><p class="src-h">Sources</p><ol class="sources num"><li id="federal-s1"><span class="sn">1</span><div><a href="https://www.dw.com/en/trump-says-us-military-launched-strike-on-cuba/a-80303103" target="_blank" rel="noopener">Trump says US military launched strike on Cuba (DW)</a><span class="src-meta"><span class="outlet">DW (Deutsche Welle)</span><span class="chip t-high" title="DW (Deutsche Welle) — lean: Center-Left. Media Bias/Fact Check: Left-Center / High factual. Ad Fontes Media: Skews Left (per Ground News summary; score not confirmed).">Rated highly reliable</span><span class="lean">Center-Left</span></span></div></li><li id="federal-s2"><span class="sn">2</span><div><a href="https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/" target="_blank" rel="noopener">U.S. lawmakers warn Trump administration not to conduct military operation against Cuba (CBS News)</a><span class="src-meta"><span class="outlet">CBS News</span><span class="chip t-high" title="CBS News — lean: Center-Left. Media Bias/Fact Check: Left-Center / High factual. Ad Fontes Media: Middle / Reliable.">Rated highly reliable</span><span class="lean">Center-Left</span></span></div></li><li id="federal-s3"><span class="sn">3</span><div><a href="https://www.cbsnews.com/news/pentagon-memos-us-military-planes-national-guard-deportation/" target="_blank" rel="noopener">U.S. military to provide planes, National Guard troops to support deportation efforts (CBS News)</a><span class="src-meta"><span class="outlet">CBS News</span><span class="chip t-high" title="CBS News — lean: Center-Left. Media Bias/Fact Check: Left-Center / High factual. Ad Fontes Media: Middle / Reliable.">Rated highly reliable</span><span class="lean">Center-Left</span></span></div></li></ol></div>
+</article></section><section class="sec" id="world"><h2>World</h2>
+<article class="block art" id="world">
+  <div class="art-body">
+    <h3>Serbia&#x27;s student movement wins the presidency; Ukraine fires its own missiles into Russia</h3>
+    
+    <aside class="trust warning" role="note"><p class="trust-h">Check the sources</p><p>Nothing in this section is confirmed by a highly rated outlet or an official record.</p><ul><li><strong>Sources 1, 2, 3: Rated mostly reliable.</strong> BBC News — lean: Center. Media Bias/Fact Check: Least Biased / Mostly Factual. Ad Fontes Media: Middle / Reliable, Analysis/Fact Reporting.</li></ul></aside>
+    <p>Radomir Saičić, the candidate of Serbia&#x27;s student-led Student List, won Sunday&#x27;s presidential election with roughly 84 to 87 percent of the vote, according to the movement and the pollster CRTA, on turnout of about 33 percent. The vote replaces Aleksandar Vučić, who left the post to run in October&#x27;s parliamentary election, which his side lost. EU Commission President Ursula von der Leyen congratulated Saičić. <a class="cite" href="#world-s1" title="BBC News" aria-label="Source 1">1</a></p><p>Ukrainian President Volodymyr Zelensky said Ukraine had, for the first time, struck a target in Russia using only Ukrainian-made ballistic and cruise missiles, hitting a plant in Bryansk region that he said supplies electronics for Russian missiles. Fighting resumed after the first of three short ceasefires ended Friday, and Zelensky warned of possible &quot;massive&quot; Russian attacks before the second ceasefire starts on New Year&#x27;s Eve. <a class="cite" href="#world-s2" title="BBC News" aria-label="Source 2">2</a></p><p>In Lebanon, crowds attended the funeral of Hezbollah chief of staff Bilal Abu Issa, killed Saturday in Israel&#x27;s most significant strike on the group since Gadi Eisenkot became prime minister this month. Lebanon&#x27;s president called the strike a violation of the U.S.-brokered ceasefire. <a class="cite" href="#world-s3" title="BBC News" aria-label="Source 3">3</a></p>
+    
+  </div>
+  <div class="art-src"><p class="src-h">Sources</p><ol class="sources num"><li id="world-s1"><span class="sn">1</span><div><a href="https://www.bbc.com/news/articles/cw2447qzr0vro" target="_blank" rel="noopener">Serbia&#x27;s student-led movement declares victory in presidential election (BBC)</a><span class="src-meta"><span class="outlet">BBC News</span><span class="chip t-mostly" title="BBC News — lean: Center. Media Bias/Fact Check: Least Biased / Mostly Factual. Ad Fontes Media: Middle / Reliable, Analysis/Fact Reporting.">Rated mostly reliable</span><span class="lean">Center</span></span></div></li><li id="world-s2"><span class="sn">2</span><div><a href="https://www.bbc.com/news/articles/cx2447z85m8do" target="_blank" rel="noopener">Zelensky hails strike on Russia using only Ukrainian missiles (BBC)</a><span class="src-meta"><span class="outlet">BBC News</span><span class="chip t-mostly" title="BBC News — lean: Center. Media Bias/Fact Check: Least Biased / Mostly Factual. Ad Fontes Media: Middle / Reliable, Analysis/Fact Reporting.">Rated mostly reliable</span><span class="lean">Center</span></span></div></li><li id="world-s3"><span class="sn">3</span><div><a href="https://www.bbc.com/news/articles/cw5yy4l24873o" target="_blank" rel="noopener">Funeral held for Hezbollah commander killed in Israeli strike (BBC)</a><span class="src-meta"><span class="outlet">BBC News</span><span class="chip t-mostly" title="BBC News — lean: Center. Media Bias/Fact Check: Least Biased / Mostly Factual. Ad Fontes Media: Middle / Reliable, Analysis/Fact Reporting.">Rated mostly reliable</span><span class="lean">Center</span></span></div></li></ol></div>
+</article></section><section class="sec" id="massachusetts"><h2>Massachusetts</h2>
+<article class="block art" id="massachusetts">
+  <div class="art-body">
+    <h3>Second storm in a week brings flood warnings to eastern Massachusetts</h3>
+    
+    
+    <p>A nor&#x27;easter is expected to bring 1 to 3 inches of rain across much of southern New England on Monday, with the heaviest rain from about 1 p.m. into the evening and damaging winds, according to the National Weather Service. It arrives just days after the Christmas Eve storm left ground waterlogged and rivers high. <a class="cite" href="#massachusetts-s1" title="The Boston Globe" aria-label="Source 1">1</a></p><p>Eastern Massachusetts is under a flood warning from noon to 6 p.m. Monday. Forecasters warned that coastal roads such as Morrissey Boulevard in Boston, and especially roads in North Shore towns, may flood at high tide. <a class="cite" href="#massachusetts-s1" title="The Boston Globe" aria-label="Source 1">1</a></p>
+    
+  </div>
+  <div class="art-src"><p class="src-h">Sources</p><ol class="sources num"><li id="massachusetts-s1"><span class="sn">1</span><div><a href="https://www.bostonglobe.com/2026/12/27/metro/noreaster-new-england/" target="_blank" rel="noopener">New England braces for nor&#x27;easter to bring more rain, damaging winds (Boston Globe)</a><span class="src-meta"><span class="outlet">The Boston Globe</span><span class="chip t-high" title="The Boston Globe — lean: Center-Left. Media Bias/Fact Check: Left-Center / High factual. Ad Fontes Media: Skews Left / Reliable.">Rated highly reliable</span><span class="lean">Center-Left</span></span></div></li></ol></div>
+</article></section><section class="sec" id="new_hampshire"><h2>New Hampshire</h2>
+<article class="block art" id="new_hampshire">
+  <div class="art-body">
+    <h3>Women now hold all of New Hampshire&#x27;s constitutional offices; storm brings rain and mountain snow</h3>
+    
+    
+    <p>For the first time, women hold every one of New Hampshire&#x27;s top constitutional offices: Gov. Kelly Ayotte, House Speaker Alexis Simpson, Senate President Rebecca Perkins Kwoka, Treasurer Monica Mezzapelle and Secretary of State Carleigh Beriont. Perkins Kwoka said women in leadership can raise issues like child care affordability; Ayotte said she looks forward to continuing bipartisan work on housing, child care and energy costs. <a class="cite" href="#new_hampshire-s1" title="NHPR (New Hampshire Public Radio)" aria-label="Source 1">1</a></p><p>Monday&#x27;s nor&#x27;easter could bring 2 to 3 inches of rain to southeast New Hampshire, with 4 to 6 inches of snow above 2,000 feet and up to a foot on the highest summits. Much of the region is under a flood watch. <a class="cite" href="#new_hampshire-s2" title="The Boston Globe" aria-label="Source 2">2</a></p><h4 class="sub">Coming Jan. 1</h4><p>Several laws take effect Thursday, including a ban on school attorneys and non-school staff questioning students without a parent or guardian present, a new route for people convicted of crimes to seek a new trial when new evidence emerges, and a business enterprise tax change with automatic rate cuts when the state runs a surplus. <a class="cite" href="#new_hampshire-s3" title="WMUR" aria-label="Source 3">3</a></p>
+    
+  </div>
+  <div class="art-src"><p class="src-h">Sources</p><ol class="sources num"><li id="new_hampshire-s1"><span class="sn">1</span><div><a href="https://www.nhpr.org/politics/2026-12-27/women-leaders-newhampshire-constitutional-offices" target="_blank" rel="noopener">Another NH first: Women now hold all of the state&#x27;s constitutional offices (NHPR)</a><span class="src-meta"><span class="outlet">NHPR (New Hampshire Public Radio)</span><span class="chip t-high" title="NHPR (New Hampshire Public Radio) — lean: Center-Left. Media Bias/Fact Check: Left-Center / High factual. Ad Fontes Media: Not rated.">Rated highly reliable</span><span class="lean">Center-Left</span></span></div></li><li id="new_hampshire-s2"><span class="sn">2</span><div><a href="https://www.bostonglobe.com/2026/12/27/metro/noreaster-new-england/" target="_blank" rel="noopener">New England braces for nor&#x27;easter (Boston Globe)</a><span class="src-meta"><span class="outlet">The Boston Globe</span><span class="chip t-high" title="The Boston Globe — lean: Center-Left. Media Bias/Fact Check: Left-Center / High factual. Ad Fontes Media: Skews Left / Reliable.">Rated highly reliable</span><span class="lean">Center-Left</span></span></div></li><li id="new_hampshire-s3"><span class="sn">3</span><div><a href="https://www.wmur.com/article/new-laws-2027-new-hampshire/74761811" target="_blank" rel="noopener">Notable laws taking effect in New Hampshire in 2027 (WMUR)</a><span class="src-meta"><span class="outlet">WMUR</span><span class="chip t-high" title="WMUR — lean: Center. Media Bias/Fact Check: Least Biased / High factual. Ad Fontes Media: Not rated.">Rated highly reliable</span><span class="lean">Center</span></span></div></li></ol></div>
+</article></section><section class="sec" id="ai"><h2>Artificial Intelligence</h2>
+<article class="block art" id="ai">
+  <div class="art-body">
+    <h3>Trump will let AI chip export bill become law without his signature</h3>
+    
+    <aside class="trust warning" role="note"><p class="trust-h">Check the sources</p><p>Nothing in this section is confirmed by a highly rated outlet or an official record.</p><ul><li><strong>Sources 1, 2: Rated mostly reliable.</strong> BBC News — lean: Center. Media Bias/Fact Check: Least Biased / Mostly Factual. Ad Fontes Media: Middle / Reliable, Analysis/Fact Reporting.</li></ul></aside>
+    <p>President Trump said Sunday he will not sign the Export Controls Modernization Act, which Congress passed unanimously, but will allow it to move forward. The bill combines five measures restricting sales of chipmaking equipment to China and other adversaries and asks allies to match U.S. limits. Trump called it &quot;hostile and insulting&quot; to China and warned it could spark a trade war; earlier in the week he had said he would sign it. China has promised countermeasures. <a class="cite" href="#ai-s1" title="BBC News" aria-label="Source 1">1</a></p><p>In Singapore, prosecutors on Monday charged the firm Megaspeed with two offenses tied to moving Nvidia chip servers, making Singapore the first country to charge the company. The U.S. is also investigating Megaspeed for allegedly helping ship Nvidia chips to China in violation of export controls. <a class="cite" href="#ai-s2" title="BBC News" aria-label="Source 2">2</a></p>
+    
+  </div>
+  <div class="art-src"><p class="src-h">Sources</p><ol class="sources num"><li id="ai-s1"><span class="sn">1</span><div><a href="https://www.bbc.com/news/articles/cr4ggw79p2qvo" target="_blank" rel="noopener">Trump says he will not sign bill that puts tight limits on AI chip exports (BBC)</a><span class="src-meta"><span class="outlet">BBC News</span><span class="chip t-mostly" title="BBC News — lean: Center. Media Bias/Fact Check: Least Biased / Mostly Factual. Ad Fontes Media: Middle / Reliable, Analysis/Fact Reporting.">Rated mostly reliable</span><span class="lean">Center</span></span></div></li><li id="ai-s2"><span class="sn">2</span><div><a href="https://www.bbc.com/news/articles/c6wyy9080x2mo" target="_blank" rel="noopener">Singapore becomes first country to charge Megaspeed in Nvidia chip scandal (BBC)</a><span class="src-meta"><span class="outlet">BBC News</span><span class="chip t-mostly" title="BBC News — lean: Center. Media Bias/Fact Check: Least Biased / Mostly Factual. Ad Fontes Media: Middle / Reliable, Analysis/Fact Reporting.">Rated mostly reliable</span><span class="lean">Center</span></span></div></li></ol></div>
+</article></section>
+<section class="spectrum" aria-label="Political lean of outlets cited"><p class="sp-h">Outlets cited today, by lean</p><div class="sp-row"><div class="sp-cell"><span class="sp-n">0</span><span class="sp-l">Left</span></div><div class="sp-cell"><span class="sp-n">4</span><span class="sp-l">Center-Left</span></div><div class="sp-cell"><span class="sp-n">2</span><span class="sp-l">Center</span></div><div class="sp-cell"><span class="sp-n">0</span><span class="sp-l">Center-Right</span></div><div class="sp-cell"><span class="sp-n">0</span><span class="sp-l">Right</span></div></div><p class="sp-f">Official records and agency documents are not counted.</p></section>
+<footer>
+  <p>Reliability and lean labels summarize ratings from Media Bias/Fact Check and Ad Fontes Media.
+  The weaker a source's rating, the more prominently this page flags it.</p>
+  <p>Compiled 2026-12-28 3:15 a.m. ET.</p>
+  <p><a href="../archive/index.html">Past briefings</a></p>
+</footer>
+<script>
+(function(){try{var d="2026-12-28";var now=new Date();
+var et=new Intl.DateTimeFormat('en-CA',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit'}).format(now);
+if(et>d){var el=document.getElementById('stale');el.textContent="Heads up: this is the "+d+" briefing. Today's hasn't been published yet.";el.style.display='block';}}catch(e){}})();
+</script></div></body>
+</html>

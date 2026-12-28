@@ -1,0 +1,109 @@
+{
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28 3:15 a.m. ET",
+ "sections": {
+  "federal": {
+   "headline": "Trump says U.S. struck a Cuban naval yard in Havana",
+   "dek": "The strike came a day after lawmakers in both parties warned against military action without Congress.",
+   "paragraphs": [
+    "President Trump said Monday that the U.S. military had carried out a \"precision\" strike on a military facility and naval shipyard in the port of Havana, which he said Cuba was using to build and test attack drones. His claims could not be independently verified right away. He warned of a \"much more powerful and severe attack\" if Cuba makes offensive moves; CBS News reported the operation was limited and no further strikes were planned. Iran condemned it as \"military aggression.\" [1]",
+    "The strike followed a weekend of warnings from Capitol Hill. Incoming House Speaker Hakeem Jeffries wrote that \"the United States must NOT launch military action against Cuba,\" and Republican Sen. Rand Paul asked, \"Can we not start a new war please.\" Several lawmakers argued that an operation without congressional approval could be unconstitutional, while Republican Sen. Eric Schmitt said all options should be on the table. [2]",
+    {
+     "subhead": "Military help for deportations"
+    },
+    "Separately, Pentagon memos obtained by the Associated Press show the Defense Department agreed this month to provide military planes for nine deportation flights a week, on top of a September deal allowing up to 5,000 National Guard troops to support Immigration and Customs Enforcement facilities. [3]"
+   ],
+   "sources": [
+    {
+     "url": "https://www.dw.com/en/trump-says-us-military-launched-strike-on-cuba/a-80303103",
+     "title": "Trump says US military launched strike on Cuba (DW)"
+    },
+    {
+     "url": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/",
+     "title": "U.S. lawmakers warn Trump administration not to conduct military operation against Cuba (CBS News)"
+    },
+    {
+     "url": "https://www.cbsnews.com/news/pentagon-memos-us-military-planes-national-guard-deportation/",
+     "title": "U.S. military to provide planes, National Guard troops to support deportation efforts (CBS News)"
+    }
+   ]
+  },
+  "world": {
+   "headline": "Serbia's student movement wins the presidency; Ukraine fires its own missiles into Russia",
+   "paragraphs": [
+    "Radomir Saičić, the candidate of Serbia's student-led Student List, won Sunday's presidential election with roughly 84 to 87 percent of the vote, according to the movement and the pollster CRTA, on turnout of about 33 percent. The vote replaces Aleksandar Vučić, who left the post to run in October's parliamentary election, which his side lost. EU Commission President Ursula von der Leyen congratulated Saičić. [1]",
+    "Ukrainian President Volodymyr Zelensky said Ukraine had, for the first time, struck a target in Russia using only Ukrainian-made ballistic and cruise missiles, hitting a plant in Bryansk region that he said supplies electronics for Russian missiles. Fighting resumed after the first of three short ceasefires ended Friday, and Zelensky warned of possible \"massive\" Russian attacks before the second ceasefire starts on New Year's Eve. [2]",
+    "In Lebanon, crowds attended the funeral of Hezbollah chief of staff Bilal Abu Issa, killed Saturday in Israel's most significant strike on the group since Gadi Eisenkot became prime minister this month. Lebanon's president called the strike a violation of the U.S.-brokered ceasefire. [3]"
+   ],
+   "sources": [
+    {
+     "url": "https://www.bbc.com/news/articles/cw2447qzr0vro",
+     "title": "Serbia's student-led movement declares victory in presidential election (BBC)"
+    },
+    {
+     "url": "https://www.bbc.com/news/articles/cx2447z85m8do",
+     "title": "Zelensky hails strike on Russia using only Ukrainian missiles (BBC)"
+    },
+    {
+     "url": "https://www.bbc.com/news/articles/cw5yy4l24873o",
+     "title": "Funeral held for Hezbollah commander killed in Israeli strike (BBC)"
+    }
+   ]
+  },
+  "massachusetts": {
+   "headline": "Second storm in a week brings flood warnings to eastern Massachusetts",
+   "paragraphs": [
+    "A nor'easter is expected to bring 1 to 3 inches of rain across much of southern New England on Monday, with the heaviest rain from about 1 p.m. into the evening and damaging winds, according to the National Weather Service. It arrives just days after the Christmas Eve storm left ground waterlogged and rivers high. [1]",
+    "Eastern Massachusetts is under a flood warning from noon to 6 p.m. Monday. Forecasters warned that coastal roads such as Morrissey Boulevard in Boston, and especially roads in North Shore towns, may flood at high tide. [1]"
+   ],
+   "sources": [
+    {
+     "url": "https://www.bostonglobe.com/2026/12/27/metro/noreaster-new-england/",
+     "title": "New England braces for nor'easter to bring more rain, damaging winds (Boston Globe)"
+    }
+   ]
+  },
+  "new_hampshire": {
+   "headline": "Women now hold all of New Hampshire's constitutional offices; storm brings rain and mountain snow",
+   "paragraphs": [
+    "For the first time, women hold every one of New Hampshire's top constitutional offices: Gov. Kelly Ayotte, House Speaker Alexis Simpson, Senate President Rebecca Perkins Kwoka, Treasurer Monica Mezzapelle and Secretary of State Carleigh Beriont. Perkins Kwoka said women in leadership can raise issues like child care affordability; Ayotte said she looks forward to continuing bipartisan work on housing, child care and energy costs. [1]",
+    "Monday's nor'easter could bring 2 to 3 inches of rain to southeast New Hampshire, with 4 to 6 inches of snow above 2,000 feet and up to a foot on the highest summits. Much of the region is under a flood watch. [2]",
+    {
+     "subhead": "Coming Jan. 1"
+    },
+    "Several laws take effect Thursday, including a ban on school attorneys and non-school staff questioning students without a parent or guardian present, a new route for people convicted of crimes to seek a new trial when new evidence emerges, and a business enterprise tax change with automatic rate cuts when the state runs a surplus. [3]"
+   ],
+   "sources": [
+    {
+     "url": "https://www.nhpr.org/politics/2026-12-27/women-leaders-newhampshire-constitutional-offices",
+     "title": "Another NH first: Women now hold all of the state's constitutional offices (NHPR)"
+    },
+    {
+     "url": "https://www.bostonglobe.com/2026/12/27/metro/noreaster-new-england/",
+     "title": "New England braces for nor'easter (Boston Globe)"
+    },
+    {
+     "url": "https://www.wmur.com/article/new-laws-2027-new-hampshire/74761811",
+     "title": "Notable laws taking effect in New Hampshire in 2027 (WMUR)"
+    }
+   ]
+  },
+  "ai": {
+   "headline": "Trump will let AI chip export bill become law without his signature",
+   "paragraphs": [
+    "President Trump said Sunday he will not sign the Export Controls Modernization Act, which Congress passed unanimously, but will allow it to move forward. The bill combines five measures restricting sales of chipmaking equipment to China and other adversaries and asks allies to match U.S. limits. Trump called it \"hostile and insulting\" to China and warned it could spark a trade war; earlier in the week he had said he would sign it. China has promised countermeasures. [1]",
+    "In Singapore, prosecutors on Monday charged the firm Megaspeed with two offenses tied to moving Nvidia chip servers, making Singapore the first country to charge the company. The U.S. is also investigating Megaspeed for allegedly helping ship Nvidia chips to China in violation of export controls. [2]"
+   ],
+   "sources": [
+    {
+     "url": "https://www.bbc.com/news/articles/cr4ggw79p2qvo",
+     "title": "Trump says he will not sign bill that puts tight limits on AI chip exports (BBC)"
+    },
+    {
+     "url": "https://www.bbc.com/news/articles/c6wyy9080x2mo",
+     "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal (BBC)"
+    }
+   ]
+  }
+ }
+}
