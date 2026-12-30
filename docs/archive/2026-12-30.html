@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light dark">
+<title>Policy Briefing — Wednesday, December 30, 2026</title>
+<style>
+:root{--bg:#f7f5f0;--card:#fff;--ink:#1c1b19;--muted:#5f5b53;--line:#e4dfd4;--accent:#1f4e79;
+--labor:#8a4b0f;--labor-bg:#fbeedd;--health:#0d6b58;--health-bg:#dff3ec;--edu:#5a3d8a;--edu-bg:#ece5f7;
+--other:#4a4a4a;--other-bg:#ececec;--warn:#8a1c1c;--warn-bg:#fdecea;--caut:#7a5a00;--caut-bg:#fff6d9;
+--ok:#1d6b35;--ok-bg:#e2f3e7}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#151514;--card:#1f1f1d;--ink:#ecebe7;
+--muted:#a9a59c;--line:#34332f;--accent:#8fb8e3;--labor:#f0b070;--labor-bg:#3a2a18;--health:#6fd3b8;
+--health-bg:#17332b;--edu:#c3a9f0;--edu-bg:#2c2440;--other:#cfcfcf;--other-bg:#2e2e2e;--warn:#f2a3a3;
+--warn-bg:#3b1d1d;--caut:#f1d27a;--caut-bg:#3a3117;--ok:#8fdba5;--ok-bg:#1b3323}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:680px;margin:0 auto;padding:0 16px 48px}
+header.top{padding:28px 0 8px}
+.kicker{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0}
+h1{font-size:28px;line-height:1.2;margin:4px 0 2px}
+.date{color:var(--muted);margin:0}
+.stale{display:none;background:var(--caut-bg);color:var(--caut);border-radius:10px;padding:10px 12px;margin:14px 0 0;font-size:15px}
+.note{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:16px 0 0;font-size:16px}
+nav.jump{position:sticky;top:0;z-index:5;background:var(--bg);display:flex;flex-wrap:nowrap;gap:6px;padding:8px 0;scrollbar-width:none;margin-top:12px;border-bottom:1px solid var(--line);overflow-x:auto}
+nav.jump a{flex:0 0 auto;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 9px;font-size:13.5px;font-weight:600}
+nav.jump a span{color:var(--muted);font-weight:500;margin-left:3px}
+section.sec{scroll-margin-top:60px;padding-top:28px}
+.sec-kicker{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 2px}
+nav.jump::-webkit-scrollbar{display:none}
+h2{font-size:22px;margin:0 0 10px;padding-bottom:6px;border-bottom:2px solid var(--ink)}
+.empty{color:var(--muted);font-style:italic}
+.block{--c:var(--accent);--cbg:var(--other-bg);background:var(--card);border:1px solid var(--line);border-top:5px solid var(--c);border-radius:14px;margin:0 0 18px;overflow:hidden;scroll-margin-top:60px}
+.bk-labor{--c:var(--labor);--cbg:var(--labor-bg)}.bk-healthcare{--c:var(--health);--cbg:var(--health-bg)}.bk-education{--c:var(--edu);--cbg:var(--edu-bg)}
+.bk-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:14px 16px 0}
+.bk-head h3{font-size:21px;line-height:1.25;margin:0;color:var(--c)}
+.bk-count{font-size:13px;color:var(--muted);white-space:nowrap}
+.overview{background:var(--cbg);margin:12px 16px 0;border-radius:10px;padding:10px 12px}
+.overview p{margin:0}.ov-h{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--c);margin-bottom:2px!important}
+.toc{margin:12px 16px 0;padding-left:22px;font-size:15px}.toc li{margin:0 0 4px}.toc a{color:var(--ink);text-decoration-color:var(--line)}
+.item{padding:16px;border-top:1px solid var(--line);margin-top:14px;scroll-margin-top:60px}
+.item h4{font-size:18px;line-height:1.3;margin:0 0 4px}
+.status{font-size:13px;color:var(--muted);margin:0 0 10px}
+dl{margin:0}.row{margin:0 0 10px}
+dt{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+dd{margin:2px 0 0}
+.trust{border-radius:10px;padding:10px 12px;margin:0 0 12px;font-size:15px}
+.trust p{margin:0 0 4px}.trust ul{margin:4px 0 0;padding-left:18px}
+.trust-h{font-weight:700}
+.trust.warning{background:var(--warn-bg);color:var(--warn);border-left:4px solid var(--warn)}
+.trust.caution{background:var(--caut-bg);color:var(--caut);border-left:4px solid var(--caut)}
+.src-h{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin:12px 0 4px}
+.sources{list-style:none;margin:0;padding:0}
+.sources li{padding:8px 0;border-top:1px solid var(--line);font-size:15px;overflow-wrap:anywhere}
+.src-meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:3px;font-size:13px;color:var(--muted)}
+.outlet{font-weight:600;color:var(--ink)}
+.chip{border-radius:6px;padding:1px 7px;font-weight:600}
+.t-primary,.t-high{color:var(--ok);background:var(--ok-bg)}
+.t-mostly{color:var(--other);background:var(--other-bg)}
+.t-mixed{color:var(--caut);background:var(--caut-bg)}
+.t-low,.t-unrated{color:var(--warn);background:var(--warn-bg)}
+.spectrum{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:28px 0 0}
+.sp-h{margin:0 0 8px;font-weight:700;font-size:15px}
+.sp-row{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;text-align:center}
+.sp-cell{background:var(--bg);border-radius:8px;padding:6px 2px}
+.sp-n{display:block;font-size:20px;font-weight:700}.sp-l{display:block;font-size:11px;color:var(--muted)}
+.sp-f{margin:8px 0 0;font-size:13px;color:var(--muted)}
+footer{margin-top:28px;font-size:14px;color:var(--muted)}
+footer p{margin:0 0 8px}
+.archive li{margin:0 0 8px}
+.art{border-top-color:var(--accent)}
+.art-body{padding:16px 16px 4px}
+.art-body h3{font-size:22px;line-height:1.25;margin:0 0 6px}
+.dek{color:var(--muted);font-size:16px;margin:0 0 12px}
+.art-body p{margin:0 0 14px}
+.art-body h4.sub{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:18px 0 6px}
+.cite{display:inline-block;min-width:1.5em;padding:0 4px;margin:0 1px;border-radius:6px;font-size:12px;line-height:1.5;font-weight:700;text-align:center;text-decoration:none;vertical-align:2px;background:var(--ok-bg);color:var(--ok);border:1px solid transparent}
+.cite.weak{background:var(--caut-bg);color:var(--caut);border-color:var(--caut)}
+.art-src{padding:0 16px 12px;border-top:1px solid var(--line)}
+.sources.num li{display:flex;gap:8px;scroll-margin-top:60px}
+.sources.num .sn{flex:0 0 auto;font-weight:700;color:var(--muted);min-width:1.4em}
+.sources.num li:target{background:var(--caut-bg)}
+</style>
+
+</head>
+<body><div class="wrap">
+<header class="top">
+  <p class="kicker">Morning Policy Briefing</p>
+  <h1>What changed, and who it affects</h1>
+  <p class="date">Wednesday, December 30, 2026</p>
+  <p class="stale" id="stale"></p>
+  
+</header>
+<nav class="jump" aria-label="Sections"><a href="#federal">Federal</a><a href="#world">World</a><a href="#massachusetts">Mass.</a><a href="#new_hampshire">N.H.</a><a href="#ai">AI</a></nav>
+<section class="sec" id="federal"><h2>Federal</h2>
+<article class="block art" id="federal">
+  <div class="art-body">
+    <h3>UN Security Council members condemn Cuba strikes as Trump says a &#x27;free Cuba&#x27; is coming</h3>
+    
+    
+    <p>At an emergency UN Security Council meeting Tuesday, called at Cuba&#x27;s request, Secretary-General António Guterres said the U.S. strikes were &quot;a violation of international law&quot; and the UN Charter. U.S. Ambassador Mike Waltz said Trump &quot;was damn right&quot; to order them, accusing Cuba of stockpiling explosive drone boats. Several countries, including allies, were skeptical; Britain&#x27;s ambassador said the UK had &quot;not seen evidence that would justify the military action.&quot; <a class="cite" href="#federal-s1" title="NHPR (New Hampshire Public Radio)" aria-label="Source 1">1</a></p><p>Trump said the U.S. is talking to Cuba &quot;on a daily basis,&quot; that a &quot;free Cuba&quot; is &quot;going to happen,&quot; and that Iran could have supplied some of the weapons targeted. Reuters reported he was briefed last year on Israeli intelligence that Iran had sent Cuba drones. Several defense analysts have said the drones pictured posed minimal threat to the U.S. <a class="cite" href="#federal-s2" title="BBC News" aria-label="Source 2">2</a></p><h4 class="sub">Truth Social ruling</h4><p>A federal judge, J. Paul Oetken, said Tuesday that Trump is likely violating the Constitution by letting Wall Street firms pay $100,000 a month to get his market-moving Truth Social posts before the public. The lawsuit was brought by The Intercept and the Freedom of the Press Foundation. <a class="cite" href="#federal-s3" title="CBS News" aria-label="Source 3">3</a></p>
+    
+  </div>
+  <div class="art-src"><p class="src-h">Sources</p><ol class="sources num"><li id="federal-s1"><span class="sn">1</span><div><a href="https://www.nhpr.org/national/2026-12-29/u-s-defends-cuba-strikes-during-u-n-security-council-emergency-meeting" target="_blank" rel="noopener">U.S. defends Cuba strikes during U.N. Security Council emergency meeting (NPR via NHPR)</a><span class="src-meta"><span class="outlet">NHPR (New Hampshire Public Radio)</span><span class="chip t-high" title="NHPR (New Hampshire Public Radio) — lean: Center-Left. Media Bias/Fact Check: Left-Center / High factual. Ad Fontes Media: Not rated.">Rated highly reliable</span><span class="lean">Center-Left</span></span></div></li><li id="federal-s2"><span class="sn">2</span><div><a href="https://www.bbc.com/news/articles/cm4gg0p7ljnyo" target="_blank" rel="noopener">Trump says US talking to Cuba &#x27;on daily basis&#x27; after strikes (BBC)</a><span class="src-meta"><span class="outlet">BBC News</span><span class="chip t-mostly" title="BBC News — lean: Center. Media Bias/Fact Check: Least Biased / Mostly Factual. Ad Fontes Media: Middle / Reliable, Analysis/Fact Reporting.">Rated mostly reliable</span><span class="lean">Center</span></span></div></li><li id="federal-s3"><span class="sn">3</span><div><a href="https://www.cbsnews.com/news/trump-truth-social-wall-street-ruling/" target="_blank" rel="noopener">Trump likely violates Constitution by letting Wall Street pay for early Truth Social posts, judge says (CBS News)</a><span class="src-meta"><span class="outlet">CBS News</span><span class="chip t-high" title="CBS News — lean: Center-Left. Media Bias/Fact Check: Left-Center / High factual. Ad Fontes Media: Middle / Reliable.">Rated highly reliable</span><span class="lean">Center-Left</span></span></div></li></ol></div>
+</article></section><section class="sec" id="world"><h2>World</h2>
+<article class="block art" id="world">
+  <div class="art-body">
+    <h3>Russia strikes Kyiv hours before a two-day New Year truce; Spain&#x27;s conservatives set to take power</h3>
+    
+    
+    <p>Russia launched an air attack on Kyiv shortly after midnight Wednesday, hours before a U.S.-brokered two-day New Year ceasefire was due to begin. Three people were hurt in the capital and one person was killed in nearby Boryspil. <a class="cite" href="#world-s1" title="DW (Deutsche Welle)" aria-label="Source 1">1</a></p><p>In Spain, King Felipe asked conservative People&#x27;s Party leader Alberto Núñez Feijóo to form a government after the far-right Vox party pledged to support him, putting him on track to become prime minister. <a class="cite" href="#world-s2" title="DW (Deutsche Welle)" aria-label="Source 2">2</a></p><p>In Germany, the death toll from Monday&#x27;s apartment building collapse in Leverkusen rose to eight, and police are investigating whether a 56-year-old resident deliberately set off an explosion. <a class="cite" href="#world-s3" title="DW (Deutsche Welle)" aria-label="Source 3">3</a></p>
+    
+  </div>
+  <div class="art-src"><p class="src-h">Sources</p><ol class="sources num"><li id="world-s1"><span class="sn">1</span><div><a href="https://www.dw.com/en/russia-attacks-kyiv-ahead-of-new-year-ceasefire/a-80318087" target="_blank" rel="noopener">Russia attacks Kyiv ahead of New Year ceasefire (DW)</a><span class="src-meta"><span class="outlet">DW (Deutsche Welle)</span><span class="chip t-high" title="DW (Deutsche Welle) — lean: Center-Left. Media Bias/Fact Check: Left-Center / High factual. Ad Fontes Media: Skews Left (per Ground News summary; score not confirmed).">Rated highly reliable</span><span class="lean">Center-Left</span></span></div></li><li id="world-s2"><span class="sn">2</span><div><a href="https://www.dw.com/en/spains-king-felipe-asks-conservative-leader-feijoo-to-form-government/a-80316036" target="_blank" rel="noopener">Spain&#x27;s King Felipe asks conservative leader Feijoo to form government (DW)</a><span class="src-meta"><span class="outlet">DW (Deutsche Welle)</span><span class="chip t-high" title="DW (Deutsche Welle) — lean: Center-Left. Media Bias/Fact Check: Left-Center / High factual. Ad Fontes Media: Skews Left (per Ground News summary; score not confirmed).">Rated highly reliable</span><span class="lean">Center-Left</span></span></div></li><li id="world-s3"><span class="sn">3</span><div><a href="https://www.dw.com/en/leverkusen-collapse-kills-eight-as-police-investigate-blast/a-79708217" target="_blank" rel="noopener">Leverkusen collapse kills eight as police investigate blast (DW)</a><span class="src-meta"><span class="outlet">DW (Deutsche Welle)</span><span class="chip t-high" title="DW (Deutsche Welle) — lean: Center-Left. Media Bias/Fact Check: Left-Center / High factual. Ad Fontes Media: Skews Left (per Ground News summary; score not confirmed).">Rated highly reliable</span><span class="lean">Center-Left</span></span></div></li></ol></div>
+</article></section><section class="sec" id="massachusetts"><h2>Massachusetts</h2>
+<article class="block art" id="massachusetts">
+  <div class="art-body">
+    <h3>Legislature passes public records rollback, climate bond and pet-shop ban; Healey now holds the cards</h3>
+    <p class="dek">Because the session ends in days, the governor can kill bills simply by not signing them.</p>
+    
+    <p>Returning Tuesday with seven days left in the session, lawmakers passed a flurry of major bills: the bill to scale back the voter-approved public records expansion, changes to financial reporting for ballot question campaigns, billions in borrowing for environmental projects, and a ban on selling cats and dogs in pet shops. The public records bill passed the House 114 to 30. State Auditor Diana DiZoglio, who backed the ballot question it would undo, yelled at lawmakers from the gallery and was escorted out. <a class="cite" href="#massachusetts-s1" title="The Boston Globe" aria-label="Source 1">1</a></p><p>Still unfinished are a sweeping economic development bill, energy affordability legislation and a primary care bill. Likely next speaker Aaron Michlewitz said he was &quot;optimistic&quot; about the Jan. 5 deadline. <a class="cite" href="#massachusetts-s1" title="The Boston Globe" aria-label="Source 1">1</a></p><p>Waiting until the last minute gives Gov. Maura Healey more power: with the Legislature about to dissolve, she can let bills die by not acting, with no chance of an override. Her office said she is on vacation out of state and will &quot;review&quot; the bills. &quot;I think the frustration is pretty widespread,&quot; said Sen. Jamie Eldridge. <a class="cite" href="#massachusetts-s2" title="The Boston Globe" aria-label="Source 2">2</a></p><h4 class="sub">MassHealth</h4><p>The state is also negotiating with federal Health Secretary Robert F. Kennedy Jr. on a five-year extension of the key federal waiver for MassHealth, which proposes a new hospital payment model meant to reward lower-cost care and reduce avoidable emergency visits. <a class="cite" href="#massachusetts-s3" title="CommonWealth Beacon" aria-label="Source 3">3</a></p>
+    
+  </div>
+  <div class="art-src"><p class="src-h">Sources</p><ol class="sources num"><li id="massachusetts-s1"><span class="sn">1</span><div><a href="https://www.bostonglobe.com/2026/12/29/metro/mass-legislature-session-bills-pass-deadline/" target="_blank" rel="noopener">Frantic, chaotic, sometimes tense: Lawmakers sprint to pass bills as deadline approaches (Boston Globe)</a><span class="src-meta"><span class="outlet">The Boston Globe</span><span class="chip t-high" title="The Boston Globe — lean: Center-Left. Media Bias/Fact Check: Left-Center / High factual. Ad Fontes Media: Skews Left / Reliable.">Rated highly reliable</span><span class="lean">Center-Left</span></span></div></li><li id="massachusetts-s2"><span class="sn">2</span><div><a href="https://www.bostonglobe.com/2026/12/30/metro/beacon-hill-legislature-healey/" target="_blank" rel="noopener">As lawmakers rush to finish major bills, Healey holds the cards (Boston Globe)</a><span class="src-meta"><span class="outlet">The Boston Globe</span><span class="chip t-high" title="The Boston Globe — lean: Center-Left. Media Bias/Fact Check: Left-Center / High factual. Ad Fontes Media: Skews Left / Reliable.">Rated highly reliable</span><span class="lean">Center-Left</span></span></div></li><li id="massachusetts-s3"><span class="sn">3</span><div><a href="https://commonwealthbeacon.org/health-care/masshealth-seeks-five-year-extension-of-key-federal-waiver/" target="_blank" rel="noopener">MassHealth seeks five-year extension of key federal waiver (CommonWealth Beacon)</a><span class="src-meta"><span class="outlet">CommonWealth Beacon</span><span class="chip t-high" title="CommonWealth Beacon — lean: Center. Media Bias/Fact Check: Least Biased / High factual. Ad Fontes Media: Not rated.">Rated highly reliable</span><span class="lean">Center</span></span></div></li></ol></div>
+</article></section><section class="sec" id="new_hampshire"><h2>New Hampshire</h2>
+<article class="block art" id="new_hampshire">
+  <div class="art-body">
+    <h3>EPA clears New Hampshire to end vehicle inspections; two justices formally reprimanded</h3>
+    
+    
+    <p>New Hampshire received federal approval to end its vehicle inspection program. EPA Administrator Lee Zeldin said Tuesday the agency &quot;worked at record speed&quot; to give residents &quot;relief from burdensome regulations.&quot; Supporters say modern cars make annual inspections unnecessary; some mechanics warn of more unsafe vehicles. A lawsuit by a Wilton woman who says emissions will worsen her asthma is still pending, and at least two bills would bring back emissions testing in some form. <a class="cite" href="#new_hampshire-s1" title="NHPR (New Hampshire Public Radio)" aria-label="Source 1">1</a></p><p>A special panel of substitute judges formally reprimanded state Supreme Court Justices Patrick Donovan and Melissa Countway on Tuesday for their role in a statement, tied to the Dianne Martin scandal that forced Chief Justice Gordon MacDonald to resign, that the Judicial Conduct Committee found misleading and false. The reprimand carries little actual punishment. <a class="cite" href="#new_hampshire-s2" title="InDepthNH.org" aria-label="Source 2">2</a></p><p>Federal officials also confirmed $1.18 billion for upgrades to the Manchester VA Medical Center under a new veterans law, though there is no construction timeline yet. <a class="cite" href="#new_hampshire-s3" title="NHPR (New Hampshire Public Radio)" aria-label="Source 3">3</a></p>
+    
+  </div>
+  <div class="art-src"><p class="src-h">Sources</p><ol class="sources num"><li id="new_hampshire-s1"><span class="sn">1</span><div><a href="https://www.nhpr.org/nh-news/2026-12-29/nh-gets-federal-approval-to-end-vehicle-inspections" target="_blank" rel="noopener">NH gets federal approval to end vehicle inspections (NHPR)</a><span class="src-meta"><span class="outlet">NHPR (New Hampshire Public Radio)</span><span class="chip t-high" title="NHPR (New Hampshire Public Radio) — lean: Center-Left. Media Bias/Fact Check: Left-Center / High factual. Ad Fontes Media: Not rated.">Rated highly reliable</span><span class="lean">Center-Left</span></span></div></li><li id="new_hampshire-s2"><span class="sn">2</span><div><a href="https://indepthnh.org/2026/12/29/supreme-court-disciplines-justices-donovan-and-countway/" target="_blank" rel="noopener">Supreme Court Disciplines Justices Donovan and Countway (InDepthNH)</a><span class="src-meta"><span class="outlet">InDepthNH.org</span><span class="chip t-high" title="InDepthNH.org — lean: Center. Media Bias/Fact Check: Least Biased / High factual. Ad Fontes Media: Not rated.">Rated highly reliable</span><span class="lean">Center</span></span></div></li><li id="new_hampshire-s3"><span class="sn">3</span><div><a href="https://www.nhpr.org/nh-news/2026-12-29/feds-to-spend-1-18b-upgrading-manchesters-va-medical-facility" target="_blank" rel="noopener">Feds to spend $1.18B upgrading Manchester&#x27;s VA medical facility (NHPR)</a><span class="src-meta"><span class="outlet">NHPR (New Hampshire Public Radio)</span><span class="chip t-high" title="NHPR (New Hampshire Public Radio) — lean: Center-Left. Media Bias/Fact Check: Left-Center / High factual. Ad Fontes Media: Not rated.">Rated highly reliable</span><span class="lean">Center-Left</span></span></div></li></ol></div>
+</article></section><section class="sec" id="ai"><h2>Artificial Intelligence</h2>
+<article class="block art" id="ai">
+  <div class="art-body">
+    <h3>AI CEOs called to testify in February; Google says Gemini code was stolen over Christmas</h3>
+    
+    
+    <p>The House Energy and Commerce Committee announced Tuesday that five AI company leaders will testify Feb. 9: Anthropic&#x27;s Dario Amodei, Google&#x27;s Sundar Pichai, Meta&#x27;s Mark Zuckerberg, OpenAI&#x27;s Sam Altman and SpaceX&#x27;s Elon Musk. Incoming chair Frank Pallone said Congress is ready to deliver &quot;strong, enforceable guardrails.&quot; <a class="cite" href="#ai-s1" title="CBS News" aria-label="Source 1">1</a></p><p>Google said an attacker used an employee&#x27;s credential to steal code for its Gemini 4 Hydrogen and Carbon models during a Dec. 24–25 intrusion, and it is working with the FBI. <a class="cite" href="#ai-s2" title="BBC News" aria-label="Source 2">2</a> In Wyoming, Gov. Mark Gordon declared a state of emergency and deployed the National Guard after AI-aided cyberattacks on state websites; Rhode Island, Kansas and Maryland have made similar declarations. <a class="cite" href="#ai-s3" title="ABC News" aria-label="Source 3">3</a></p><p>Anthropic removed an undisclosed module from its Claude Desktop app that gathered detailed information about some users&#x27; computers, after critics called it spyware. The company said it was a fraud-prevention test on fewer than 10 percent of accounts from Dec. 15 to 27, did not read chats or documents, and that it is deleting the data collected. (Disclosure: this briefing is written by Claude, which is made by Anthropic.) <a class="cite" href="#ai-s4" title="The Verge" aria-label="Source 4">4</a></p>
+    
+  </div>
+  <div class="art-src"><p class="src-h">Sources</p><ol class="sources num"><li id="ai-s1"><span class="sn">1</span><div><a href="https://www.cbsnews.com/news/ai-ceos-to-testify-before-congress-in-february/" target="_blank" rel="noopener">AI CEOs to testify before Congress in February (CBS News)</a><span class="src-meta"><span class="outlet">CBS News</span><span class="chip t-high" title="CBS News — lean: Center-Left. Media Bias/Fact Check: Left-Center / High factual. Ad Fontes Media: Middle / Reliable.">Rated highly reliable</span><span class="lean">Center-Left</span></span></div></li><li id="ai-s2"><span class="sn">2</span><div><a href="https://www.bbc.com/news/articles/cw3dd82971jgo" target="_blank" rel="noopener">Google says cutting-edge AI code stolen in Christmas hack (BBC)</a><span class="src-meta"><span class="outlet">BBC News</span><span class="chip t-mostly" title="BBC News — lean: Center. Media Bias/Fact Check: Least Biased / Mostly Factual. Ad Fontes Media: Middle / Reliable, Analysis/Fact Reporting.">Rated mostly reliable</span><span class="lean">Center</span></span></div></li><li id="ai-s3"><span class="sn">3</span><div><a href="https://abcnews.com/Politics/wyoming-governor-declares-state-emergency-deploys-national-guard/story?id=139237884" target="_blank" rel="noopener">Wyoming governor declares state of emergency after cyberattacks (ABC News)</a><span class="src-meta"><span class="outlet">ABC News</span><span class="chip t-high" title="ABC News — lean: Center-Left. Media Bias/Fact Check: Left-Center / High factual. Ad Fontes Media: Middle / Reliable.">Rated highly reliable</span><span class="lean">Center-Left</span></span></div></li><li id="ai-s4"><span class="sn">4</span><div><a href="https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner" target="_blank" rel="noopener">Anthropic removes Claude feature that silently scanned your devices (The Verge)</a><span class="src-meta"><span class="outlet">The Verge</span><span class="chip t-high" title="The Verge — lean: Center-Left. Media Bias/Fact Check: Left-Center / High factual. Ad Fontes Media: Skews Left / Reliable.">Rated highly reliable</span><span class="lean">Center-Left</span></span></div></li></ol></div>
+</article></section>
+<section class="spectrum" aria-label="Political lean of outlets cited"><p class="sp-h">Outlets cited today, by lean</p><div class="sp-row"><div class="sp-cell"><span class="sp-n">0</span><span class="sp-l">Left</span></div><div class="sp-cell"><span class="sp-n">6</span><span class="sp-l">Center-Left</span></div><div class="sp-cell"><span class="sp-n">3</span><span class="sp-l">Center</span></div><div class="sp-cell"><span class="sp-n">0</span><span class="sp-l">Center-Right</span></div><div class="sp-cell"><span class="sp-n">0</span><span class="sp-l">Right</span></div></div><p class="sp-f">Official records and agency documents are not counted.</p></section>
+<footer>
+  <p>Reliability and lean labels summarize ratings from Media Bias/Fact Check and Ad Fontes Media.
+  The weaker a source's rating, the more prominently this page flags it.</p>
+  <p>Compiled 2026-12-30 3:15 a.m. ET.</p>
+  <p><a href="../archive/index.html">Past briefings</a></p>
+</footer>
+<script>
+(function(){try{var d="2026-12-30";var now=new Date();
+var et=new Intl.DateTimeFormat('en-CA',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit'}).format(now);
+if(et>d){var el=document.getElementById('stale');el.textContent="Heads up: this is the "+d+" briefing. Today's hasn't been published yet.";el.style.display='block';}}catch(e){}})();
+</script></div></body>
+</html>
