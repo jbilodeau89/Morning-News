@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light dark">
+<title>Policy Briefing — Thursday, December 31, 2026</title>
+<style>
+:root{--bg:#f7f5f0;--card:#fff;--ink:#1c1b19;--muted:#5f5b53;--line:#e4dfd4;--accent:#1f4e79;
+--labor:#8a4b0f;--labor-bg:#fbeedd;--health:#0d6b58;--health-bg:#dff3ec;--edu:#5a3d8a;--edu-bg:#ece5f7;
+--other:#4a4a4a;--other-bg:#ececec;--warn:#8a1c1c;--warn-bg:#fdecea;--caut:#7a5a00;--caut-bg:#fff6d9;
+--ok:#1d6b35;--ok-bg:#e2f3e7}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#151514;--card:#1f1f1d;--ink:#ecebe7;
+--muted:#a9a59c;--line:#34332f;--accent:#8fb8e3;--labor:#f0b070;--labor-bg:#3a2a18;--health:#6fd3b8;
+--health-bg:#17332b;--edu:#c3a9f0;--edu-bg:#2c2440;--other:#cfcfcf;--other-bg:#2e2e2e;--warn:#f2a3a3;
+--warn-bg:#3b1d1d;--caut:#f1d27a;--caut-bg:#3a3117;--ok:#8fdba5;--ok-bg:#1b3323}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:680px;margin:0 auto;padding:0 16px 48px}
+header.top{padding:28px 0 8px}
+.kicker{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0}
+h1{font-size:28px;line-height:1.2;margin:4px 0 2px}
+.date{color:var(--muted);margin:0}
+.stale{display:none;background:var(--caut-bg);color:var(--caut);border-radius:10px;padding:10px 12px;margin:14px 0 0;font-size:15px}
+.note{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:16px 0 0;font-size:16px}
+nav.jump{position:sticky;top:0;z-index:5;background:var(--bg);display:flex;flex-wrap:nowrap;gap:6px;padding:8px 0;scrollbar-width:none;margin-top:12px;border-bottom:1px solid var(--line);overflow-x:auto}
+nav.jump a{flex:0 0 auto;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 9px;font-size:13.5px;font-weight:600}
+nav.jump a span{color:var(--muted);font-weight:500;margin-left:3px}
+section.sec{scroll-margin-top:60px;padding-top:28px}
+.sec-kicker{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 2px}
+nav.jump::-webkit-scrollbar{display:none}
+h2{font-size:22px;margin:0 0 10px;padding-bottom:6px;border-bottom:2px solid var(--ink)}
+.empty{color:var(--muted);font-style:italic}
+.block{--c:var(--accent);--cbg:var(--other-bg);background:var(--card);border:1px solid var(--line);border-top:5px solid var(--c);border-radius:14px;margin:0 0 18px;overflow:hidden;scroll-margin-top:60px}
+.bk-labor{--c:var(--labor);--cbg:var(--labor-bg)}.bk-healthcare{--c:var(--health);--cbg:var(--health-bg)}.bk-education{--c:var(--edu);--cbg:var(--edu-bg)}
+.bk-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:14px 16px 0}
+.bk-head h3{font-size:21px;line-height:1.25;margin:0;color:var(--c)}
+.bk-count{font-size:13px;color:var(--muted);white-space:nowrap}
+.overview{background:var(--cbg);margin:12px 16px 0;border-radius:10px;padding:10px 12px}
+.overview p{margin:0}.ov-h{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--c);margin-bottom:2px!important}
+.toc{margin:12px 16px 0;padding-left:22px;font-size:15px}.toc li{margin:0 0 4px}.toc a{color:var(--ink);text-decoration-color:var(--line)}
+.item{padding:16px;border-top:1px solid var(--line);margin-top:14px;scroll-margin-top:60px}
+.item h4{font-size:18px;line-height:1.3;margin:0 0 4px}
+.status{font-size:13px;color:var(--muted);margin:0 0 10px}
+dl{margin:0}.row{margin:0 0 10px}
+dt{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+dd{margin:2px 0 0}
+.trust{border-radius:10px;padding:10px 12px;margin:0 0 12px;font-size:15px}
+.trust p{margin:0 0 4px}.trust ul{margin:4px 0 0;padding-left:18px}
+.trust-h{font-weight:700}
+.trust.warning{background:var(--warn-bg);color:var(--warn);border-left:4px solid var(--warn)}
+.trust.caution{background:var(--caut-bg);color:var(--caut);border-left:4px solid var(--caut)}
+.src-h{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin:12px 0 4px}
+.sources{list-style:none;margin:0;padding:0}
+.sources li{padding:8px 0;border-top:1px solid var(--line);font-size:15px;overflow-wrap:anywhere}
+.src-meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:3px;font-size:13px;color:var(--muted)}
+.outlet{font-weight:600;color:var(--ink)}
+.chip{border-radius:6px;padding:1px 7px;font-weight:600}
+.t-primary,.t-high{color:var(--ok);background:var(--ok-bg)}
+.t-mostly{color:var(--other);background:var(--other-bg)}
+.t-mixed{color:var(--caut);background:var(--caut-bg)}
+.t-low,.t-unrated{color:var(--warn);background:var(--warn-bg)}
+.spectrum{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:28px 0 0}
+.sp-h{margin:0 0 8px;font-weight:700;font-size:15px}
+.sp-row{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;text-align:center}
+.sp-cell{background:var(--bg);border-radius:8px;padding:6px 2px}
+.sp-n{display:block;font-size:20px;font-weight:700}.sp-l{display:block;font-size:11px;color:var(--muted)}
+.sp-f{margin:8px 0 0;font-size:13px;color:var(--muted)}
+footer{margin-top:28px;font-size:14px;color:var(--muted)}
+footer p{margin:0 0 8px}
+.archive li{margin:0 0 8px}
+.art{border-top-color:var(--accent)}
+.art-body{padding:16px 16px 4px}
+.art-body h3{font-size:22px;line-height:1.25;margin:0 0 6px}
+.dek{color:var(--muted);font-size:16px;margin:0 0 12px}
+.art-body p{margin:0 0 14px}
+.art-body h4.sub{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:18px 0 6px}
+.cite{display:inline-block;min-width:1.5em;padding:0 4px;margin:0 1px;border-radius:6px;font-size:12px;line-height:1.5;font-weight:700;text-align:center;text-decoration:none;vertical-align:2px;background:var(--ok-bg);color:var(--ok);border:1px solid transparent}
+.cite.weak{background:var(--caut-bg);color:var(--caut);border-color:var(--caut)}
+.art-src{padding:0 16px 12px;border-top:1px solid var(--line)}
+.sources.num li{display:flex;gap:8px;scroll-margin-top:60px}
+.sources.num .sn{flex:0 0 auto;font-weight:700;color:var(--muted);min-width:1.4em}
+.sources.num li:target{background:var(--caut-bg)}
+</style>
+
+</head>
+<body><div class="wrap">
+<header class="top">
+  <p class="kicker">Morning Policy Briefing</p>
+  <h1>What changed, and who it affects</h1>
+  <p class="date">Thursday, December 31, 2026</p>
+  <p class="stale" id="stale"></p>
+  
+</header>
+<nav class="jump" aria-label="Sections"><a href="#federal">Federal</a><a href="#world">World</a><a href="#massachusetts">Mass.</a><a href="#new_hampshire">N.H.</a><a href="#ai">AI</a></nav>
+<section class="sec" id="federal"><h2>Federal</h2>
+<article class="block art" id="federal">
+  <div class="art-body">
+    <h3>Trump formally notifies Congress of Cuba strikes as CIA assessment undercuts the drone threat</h3>
+    
+    
+    <p>President Trump formally notified Congress of the Cuba strikes in a letter calling the attack &quot;limited, measured, planned,&quot; and said U.S. forces remain ready to defend Guantanamo Bay and the U.S. Embassy if Cuba escalates. He said Secretary of State Marco Rubio has been &quot;dispatched to deliver our terms&quot; to Havana; a person familiar with the matter said Rubio spoke briefly by phone with Raúl Castro&#x27;s grandson after the strikes. <a class="cite" href="#federal-s1" title="The Boston Globe" aria-label="Source 1">1</a></p><p>Two U.S. officials told CBS News that the CIA had assessed Cuban-made drones were not capable of reaching the U.S. mainland, despite Trump&#x27;s description of a &quot;deadly threat.&quot; Trump has said he had no specific statement from Cuba indicating an imminent attack. <a class="cite" href="#federal-s2" title="CBS News" aria-label="Source 2">2</a> Separately, an Associated Press analysis found suspicious, well-timed bets on Polymarket&#x27;s &quot;US strike on Cuba&quot; contract just before the attack, though far smaller than earlier bets around the Iran war and the Venezuela operation that led to criminal charges or investigations. <a class="cite" href="#federal-s3" title="The Boston Globe" aria-label="Source 3">3</a></p><h4 class="sub">Chinese cars banned</h4><p>Trump on Wednesday signed the bipartisan Connected Vehicle Security Act, banning the import, manufacture and sale of Chinese cars and related technology, and also covering vehicles from North Korea, Iran and Russia. He also proclaimed tariffs on refined copper imports: 15 percent from Jan. 1, doubling to 30 percent a year later. China said the U.S. had violated market principles. <a class="cite" href="#federal-s4" title="BBC News" aria-label="Source 4">4</a></p>
+    
+  </div>
+  <div class="art-src"><p class="src-h">Sources</p><ol class="sources num"><li id="federal-s1"><span class="sn">1</span><div><a href="https://www.bostonglobe.com/2026/12/30/nation/trump-congress-cuba-strikes/" target="_blank" rel="noopener">Trump has formally notified Congress of Cuba strikes (Boston Globe)</a><span class="src-meta"><span class="outlet">The Boston Globe</span><span class="chip t-high" title="The Boston Globe — lean: Center-Left. Media Bias/Fact Check: Left-Center / High factual. Ad Fontes Media: Skews Left / Reliable.">Rated highly reliable</span><span class="lean">Center-Left</span></span></div></li><li id="federal-s2"><span class="sn">2</span><div><a href="https://www.cbsnews.com/news/cia-cuba-made-drones-us/" target="_blank" rel="noopener">CIA assessed Cuban-made drones couldn&#x27;t reach U.S. mainland, officials say (CBS News)</a><span class="src-meta"><span class="outlet">CBS News</span><span class="chip t-high" title="CBS News — lean: Center-Left. Media Bias/Fact Check: Left-Center / High factual. Ad Fontes Media: Middle / Reliable.">Rated highly reliable</span><span class="lean">Center-Left</span></span></div></li><li id="federal-s3"><span class="sn">3</span><div><a href="https://www.bostonglobe.com/2026/12/30/nation/polymarket-bets-us-cuba-stirke/" target="_blank" rel="noopener">Suspicious Polymarket bets hit big just before the US strike on Cuba (Boston Globe)</a><span class="src-meta"><span class="outlet">The Boston Globe</span><span class="chip t-high" title="The Boston Globe — lean: Center-Left. Media Bias/Fact Check: Left-Center / High factual. Ad Fontes Media: Skews Left / Reliable.">Rated highly reliable</span><span class="lean">Center-Left</span></span></div></li><li id="federal-s4"><span class="sn">4</span><div><a href="https://www.bbc.com/news/articles/cr622xg3x9z9o" target="_blank" rel="noopener">Trump signs legislation to ban Chinese cars from US market (BBC)</a><span class="src-meta"><span class="outlet">BBC News</span><span class="chip t-mostly" title="BBC News — lean: Center. Media Bias/Fact Check: Least Biased / Mostly Factual. Ad Fontes Media: Middle / Reliable, Analysis/Fact Reporting.">Rated mostly reliable</span><span class="lean">Center</span></span></div></li></ol></div>
+</article></section><section class="sec" id="world"><h2>World</h2>
+<article class="block art" id="world">
+  <div class="art-body">
+    <h3>Russia-Ukraine New Year truce appears to hold as the largest prisoner swap begins</h3>
+    
+    
+    <p>A New Year ceasefire between Russia and Ukraine appeared to be holding after a final round of deadly strikes on both sides, including a Ukrainian drone strike that Russian officials said killed 18 people in Lgov in the Kursk region, and a Russian attack that killed one person in Kyiv. The first 700 of 1,400 prisoners were exchanged in Belarus, the largest swap so far. Putin and Trump spoke Wednesday about another round of peace talks in January, and a further two-day ceasefire is planned for next week. <a class="cite" href="#world-s1" title="BBC News" aria-label="Source 1">1</a></p><p>India set up a Delimitation Commission to redraw its electoral map, a major overhaul that would expand parliament and open more seats to women; opposition parties fear it will benefit the ruling BJP. <a class="cite" href="#world-s2" title="DW (Deutsche Welle)" aria-label="Source 2">2</a></p><p>Across Africa, governments called for de-escalation after the U.S. strikes on Cuba, which has long ties to the continent. <a class="cite" href="#world-s3" title="DW (Deutsche Welle)" aria-label="Source 3">3</a></p>
+    
+  </div>
+  <div class="art-src"><p class="src-h">Sources</p><ol class="sources num"><li id="world-s1"><span class="sn">1</span><div><a href="https://www.bbc.com/news/articles/ckz66dxqwvqyo" target="_blank" rel="noopener">New year ceasefire between Russia and Ukraine appears to be holding (BBC)</a><span class="src-meta"><span class="outlet">BBC News</span><span class="chip t-mostly" title="BBC News — lean: Center. Media Bias/Fact Check: Least Biased / Mostly Factual. Ad Fontes Media: Middle / Reliable, Analysis/Fact Reporting.">Rated mostly reliable</span><span class="lean">Center</span></span></div></li><li id="world-s2"><span class="sn">2</span><div><a href="https://www.dw.com/en/india-sets-up-commission-to-redraw-countrys-electoral-map/a-80323490" target="_blank" rel="noopener">India sets up commission to redraw country&#x27;s electoral map (DW)</a><span class="src-meta"><span class="outlet">DW (Deutsche Welle)</span><span class="chip t-high" title="DW (Deutsche Welle) — lean: Center-Left. Media Bias/Fact Check: Left-Center / High factual. Ad Fontes Media: Skews Left (per Ground News summary; score not confirmed).">Rated highly reliable</span><span class="lean">Center-Left</span></span></div></li><li id="world-s3"><span class="sn">3</span><div><a href="https://www.dw.com/en/african-states-condemn-us-strikes-on-cuba/a-80319339" target="_blank" rel="noopener">African states condemn US strikes on Cuba (DW)</a><span class="src-meta"><span class="outlet">DW (Deutsche Welle)</span><span class="chip t-high" title="DW (Deutsche Welle) — lean: Center-Left. Media Bias/Fact Check: Left-Center / High factual. Ad Fontes Media: Skews Left (per Ground News summary; score not confirmed).">Rated highly reliable</span><span class="lean">Center-Left</span></span></div></li></ol></div>
+</article></section><section class="sec" id="massachusetts"><h2>Massachusetts</h2>
+<article class="block art" id="massachusetts">
+  <div class="art-body">
+    <h3>Healey&#x27;s desk fills with end-of-session bills, including the public records rewrite; Snapchat settles</h3>
+    
+    
+    <p>House and Senate negotiators sent five major bills to Gov. Maura Healey on Tuesday, covering topics from ballot campaign finance reform to animal cruelty laws. Under the Legislature&#x27;s public records rewrite, only 20 specific categories of legislative records would be explicitly public, such as bill summaries and hearing transcripts, and lawmakers&#x27; emails and texts would not be. The ballot question it would replace passed with 86 percent of the vote. Healey has signed two bills this month: the school cellphone ban and a crackdown on violence in health care workplaces. <a class="cite" href="#massachusetts-s1" title="WBUR" aria-label="Source 1">1</a></p><p>Attorney General Andrea Campbell and 37 other attorneys general announced a $337 million settlement with Snapchat&#x27;s parent company, Snap Inc., including about $11.77 million for Massachusetts and new safety features for young users, such as a 90-minute time limit. The states had claimed the app was designed to &quot;entice and ensnare&quot; kids and teens. <a class="cite" href="#massachusetts-s2" title="WBUR" aria-label="Source 2">2</a></p><h4 class="sub">Coming in 2027</h4><p>Among rules already set for next year: school districts must adopt the bell-to-bell cellphone ban by Sept. 1, covering lunch, recess and smartwatches, with exceptions for some students. A part of the law restricting young teens&#x27; social media use does not take effect until 2028. <a class="cite" href="#massachusetts-s3" title="The Boston Globe" aria-label="Source 3">3</a></p>
+    
+  </div>
+  <div class="art-src"><p class="src-h">Sources</p><ol class="sources num"><li id="massachusetts-s1"><span class="sn">1</span><div><a href="https://www.wbur.org/news/2026/12/30/beacon-hill-lawmakers-end-of-year-legislation-public-records" target="_blank" rel="noopener">In a flurry of activity, Beacon Hill lawmakers send Healey a public records rewrite and more (WBUR)</a><span class="src-meta"><span class="outlet">WBUR</span><span class="chip t-high" title="WBUR — lean: Center-Left. Media Bias/Fact Check: Left-Center / High factual. Ad Fontes Media: Not rated.">Rated highly reliable</span><span class="lean">Center-Left</span></span></div></li><li id="massachusetts-s2"><span class="sn">2</span><div><a href="https://www.wbur.org/news/2026/12/30/snapchat-massachusetts-settlement-safety-features" target="_blank" rel="noopener">Snapchat and Massachusetts reach settlement for new safety features on app (WBUR)</a><span class="src-meta"><span class="outlet">WBUR</span><span class="chip t-high" title="WBUR — lean: Center-Left. Media Bias/Fact Check: Left-Center / High factual. Ad Fontes Media: Not rated.">Rated highly reliable</span><span class="lean">Center-Left</span></span></div></li><li id="massachusetts-s3"><span class="sn">3</span><div><a href="https://www.bostonglobe.com/2026/12/31/metro/massachusetts-new-laws-2027/" target="_blank" rel="noopener">New laws and rules in 2027 will reshape schools, roads, and more (Boston Globe)</a><span class="src-meta"><span class="outlet">The Boston Globe</span><span class="chip t-high" title="The Boston Globe — lean: Center-Left. Media Bias/Fact Check: Left-Center / High factual. Ad Fontes Media: Skews Left / Reliable.">Rated highly reliable</span><span class="lean">Center-Left</span></span></div></li></ol></div>
+</article></section><section class="sec" id="new_hampshire"><h2>New Hampshire</h2>
+<article class="block art" id="new_hampshire">
+  <div class="art-body">
+    <h3>Passing a stopped school bus becomes a crime in New Hampshire in 2027</h3>
+    
+    
+    <p>Starting in 2027, passing a stopped school bus with its lights flashing will be a crime in New Hampshire rather than a civil violation with a $150 fine. A second offense brings a $750 fine and a 30-day license suspension, and repeat violators lose their licenses for at least a year. Bus drivers and others told lawmakers they had seen drivers pass buses while children were getting on or off. <a class="cite" href="#new_hampshire-s1" title="NHPR (New Hampshire Public Radio)" aria-label="Source 1">1</a></p><p>Looking ahead, NHPR notes that November&#x27;s election brought major Democratic gains at the State House and a slate of new leaders, including Speaker Alexis Simpson and Senate President Rebecca Perkins Kwoka, and that what Democrats do with their new majorities will be a key story of 2027. <a class="cite" href="#new_hampshire-s2" title="NHPR (New Hampshire Public Radio)" aria-label="Source 2">2</a></p>
+    
+  </div>
+  <div class="art-src"><p class="src-h">Sources</p><ol class="sources num"><li id="new_hampshire-s1"><span class="sn">1</span><div><a href="https://www.nhpr.org/education/2026-12-30/passing-stopped-school-bus-crime-fine-new-law-2027-newhampshire" target="_blank" rel="noopener">In 2027, passing a stopped school bus with flashing lights will be a crime in NH (NHPR)</a><span class="src-meta"><span class="outlet">NHPR (New Hampshire Public Radio)</span><span class="chip t-high" title="NHPR (New Hampshire Public Radio) — lean: Center-Left. Media Bias/Fact Check: Left-Center / High factual. Ad Fontes Media: Not rated.">Rated highly reliable</span><span class="lean">Center-Left</span></span></div></li><li id="new_hampshire-s2"><span class="sn">2</span><div><a href="https://www.nhpr.org/nh-news/2026-12-30/new-hampshire-politics-democrats-republicans-bluewave-midterms-who-what-why" target="_blank" rel="noopener">2026 ushered in a new era of NH politics (NHPR)</a><span class="src-meta"><span class="outlet">NHPR (New Hampshire Public Radio)</span><span class="chip t-high" title="NHPR (New Hampshire Public Radio) — lean: Center-Left. Media Bias/Fact Check: Left-Center / High factual. Ad Fontes Media: Not rated.">Rated highly reliable</span><span class="lean">Center-Left</span></span></div></li></ol></div>
+</article></section><section class="sec" id="ai"><h2>Artificial Intelligence</h2>
+<article class="block art" id="ai">
+  <div class="art-body">
+    <h3>AI chip export ban becomes law Friday; NSA warns AI is weakening encryption</h3>
+    
+    
+    <p>The Export Controls Modernization Act, which bars sales of advanced AI chips to China and other U.S. rivals, becomes law Friday without President Trump&#x27;s signature. CBS News calls it one of the biggest changes to export control law since 2018; Congress passed it unanimously after revelations that Nvidia&#x27;s advanced chips had reached China. <a class="cite" href="#ai-s1" title="CBS News" aria-label="Source 1">1</a></p><p>On Wednesday, the National Security Agency and other federal agencies urged companies running sensitive national security systems to move off four cryptographic algorithms &quot;on an accelerated timeline,&quot; warning that powerful AI could help attackers find weaknesses. Officials said AI labs have found new mathematical methods that make it easier to break encrypted communications. <a class="cite" href="#ai-s2" title="CBS News" aria-label="Source 2">2</a> In France, Prime Minister Sébastien Lecornu said the country faces an &quot;unprecedented wave&quot; of AI-enabled cyberattacks, most recently on the National Assembly&#x27;s websites. <a class="cite" href="#ai-s3" title="DW (Deutsche Welle)" aria-label="Source 3">3</a></p>
+    
+  </div>
+  <div class="art-src"><p class="src-h">Sources</p><ol class="sources num"><li id="ai-s1"><span class="sn">1</span><div><a href="https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/" target="_blank" rel="noopener">A new law will bar advanced AI chip sales to China starting Jan. 1 (CBS News)</a><span class="src-meta"><span class="outlet">CBS News</span><span class="chip t-high" title="CBS News — lean: Center-Left. Media Bias/Fact Check: Left-Center / High factual. Ad Fontes Media: Middle / Reliable.">Rated highly reliable</span><span class="lean">Center-Left</span></span></div></li><li id="ai-s2"><span class="sn">2</span><div><a href="https://www.cbsnews.com/news/nsa-upgraded-encryption-ai-attacks/" target="_blank" rel="noopener">NSA urges companies to shift to upgraded encryption, warning of AI attacks (CBS News)</a><span class="src-meta"><span class="outlet">CBS News</span><span class="chip t-high" title="CBS News — lean: Center-Left. Media Bias/Fact Check: Left-Center / High factual. Ad Fontes Media: Middle / Reliable.">Rated highly reliable</span><span class="lean">Center-Left</span></span></div></li><li id="ai-s3"><span class="sn">3</span><div><a href="https://www.dw.com/en/france-under-unprecedented-wave-of-ai-powered-cyberattacks-pm/a-80323519" target="_blank" rel="noopener">France under &#x27;unprecedented&#x27; wave of AI-powered cyberattacks (DW)</a><span class="src-meta"><span class="outlet">DW (Deutsche Welle)</span><span class="chip t-high" title="DW (Deutsche Welle) — lean: Center-Left. Media Bias/Fact Check: Left-Center / High factual. Ad Fontes Media: Skews Left (per Ground News summary; score not confirmed).">Rated highly reliable</span><span class="lean">Center-Left</span></span></div></li></ol></div>
+</article></section>
+<section class="spectrum" aria-label="Political lean of outlets cited"><p class="sp-h">Outlets cited today, by lean</p><div class="sp-row"><div class="sp-cell"><span class="sp-n">0</span><span class="sp-l">Left</span></div><div class="sp-cell"><span class="sp-n">5</span><span class="sp-l">Center-Left</span></div><div class="sp-cell"><span class="sp-n">1</span><span class="sp-l">Center</span></div><div class="sp-cell"><span class="sp-n">0</span><span class="sp-l">Center-Right</span></div><div class="sp-cell"><span class="sp-n">0</span><span class="sp-l">Right</span></div></div><p class="sp-f">Official records and agency documents are not counted.</p></section>
+<footer>
+  <p>Reliability and lean labels summarize ratings from Media Bias/Fact Check and Ad Fontes Media.
+  The weaker a source's rating, the more prominently this page flags it.</p>
+  <p>Compiled 2026-12-31 3:14 a.m. ET.</p>
+  <p><a href="../archive/index.html">Past briefings</a></p>
+</footer>
+<script>
+(function(){try{var d="2026-12-31";var now=new Date();
+var et=new Intl.DateTimeFormat('en-CA',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit'}).format(now);
+if(et>d){var el=document.getElementById('stale');el.textContent="Heads up: this is the "+d+" briefing. Today's hasn't been published yet.";el.style.display='block';}}catch(e){}})();
+</script></div></body>
+</html>
