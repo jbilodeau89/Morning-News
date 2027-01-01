@@ -1,0 +1,109 @@
+{
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01 3:15 a.m. ET",
+ "note": "A shorter New Year's Day edition. Several state laws take effect today, so the Massachusetts and New Hampshire sections lean on those.",
+ "sections": {
+  "federal": {
+   "headline": "Trump raises tariffs on Canadian cars to 35%; Roberts urges 'mutual respect' as Democrats take over Congress",
+   "paragraphs": [
+    "President Trump signed a proclamation Thursday raising tariffs on cars and auto parts imported from Canada to 35 percent, up from 25 percent, citing Canada's retaliatory tariffs on the U.S. auto industry. For vehicles that qualify under the U.S.-Mexico-Canada Agreement, the higher rate applies only to the non-U.S. content. [1]",
+    "In his year-end report on the federal judiciary, Chief Justice John Roberts urged \"mutual respect\" and \"close collaboration\" between Congress and the courts, warning that \"intimidation clothed in verbal threats\" would be \"dangerous,\" as incoming Democratic majorities vow changes to the Supreme Court. [2]",
+    "Trump also named EPA Administrator Lee Zeldin acting U.S. ambassador to the United Nations, replacing Mike Waltz, who becomes White House press secretary. [3]"
+   ],
+   "sources": [
+    {
+     "url": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/",
+     "title": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35% (CBS News)"
+    },
+    {
+     "url": "https://abcnews.com/Politics/chief-justice-urges-mutual-respect-close-collaboration-democrats/story?id=139289414",
+     "title": "Chief justice urges 'mutual respect' as Democrats prepare to take control of Congress (ABC News)"
+    },
+    {
+     "url": "https://www.cbsnews.com/news/lee-zeldin-acting-us-ambassador-un-replacing-mike-waltz/",
+     "title": "EPA chief Lee Zeldin named acting U.S. ambassador to U.N. (CBS News)"
+    }
+   ]
+  },
+  "world": {
+   "headline": "Iran says it is 'locked and loaded' as Trump reportedly weighs new strikes; oil prices jump",
+   "paragraphs": [
+    "Iran's foreign minister, Abbas Araghchi, said the country's forces are \"locked and loaded\" after the New York Times and Axios reported that Trump met advisers Wednesday about resuming major combat operations against Iran, amid stalled talks and Iranian attacks on shipping near the Strait of Hormuz. Brent crude rose to about $89 a barrel Thursday. [1]",
+    "In Indian-administered Kashmir, an avalanche buried homes in a village in the Gurez valley, killing more than 30 people, with dozens missing; bad weather has slowed rescuers. [2]"
+   ],
+   "sources": [
+    {
+     "url": "https://www.bbc.com/news/articles/c6zjjnpp0nmko",
+     "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes (BBC)"
+    },
+    {
+     "url": "https://www.bbc.com/news/articles/cw0778394981o",
+     "title": "More than 30 dead and dozens missing in Kashmir avalanche (BBC)"
+    }
+   ]
+  },
+  "massachusetts": {
+   "headline": "New laws take effect: PFAS banned from firefighter gear, public defenders can unionize",
+   "paragraphs": [
+    "A state law banning the manufacture, sale and distribution of firefighter protective gear containing PFAS \"forever chemicals,\" which research has linked to some cancers, takes effect today. [1] Public defenders at the Committee for Public Counsel Services can now unionize under Question 2, which voters approved in November and which became law Dec. 31. [2] And candidates' street addresses no longer appear on ballots, though their city or town still will. [3]",
+    "Meanwhile, the Boston Globe reports that about three dozen lawmakers, including Senate President Karen Spilka and House budget chief Aaron Michlewitz, traveled to places such as Chile, Israel and Puerto Rico during the months when major bills stalled, with some trips paid for by foreign governments and outside groups. [4]"
+   ],
+   "sources": [
+    {
+     "url": "https://www.wbur.org/news/2026/12/31/pfas-forever-chemical-firefighter-gear-ban-massachusetts",
+     "title": "Mass. ban on toxic chemicals in firefighting gear goes into effect Jan. 1 (WBUR)"
+    },
+    {
+     "url": "https://www.wbur.org/news/2026/12/31/ballot-question-2-public-defenders-union-law-enacted",
+     "title": "Unionization efforts for Mass. public defenders underway as ballot measure becomes law (WBUR)"
+    },
+    {
+     "url": "https://www.wbur.org/news/2026/12/31/massachusetts-candidate-street-addresses-ballots-law-change",
+     "title": "Starting in 2027, your voter ballot will be missing this line (WBUR)"
+    },
+    {
+     "url": "https://www.bostonglobe.com/2027/01/01/metro/lawmaker-travel-beacon-hill/",
+     "title": "As bills stalled on Beacon Hill, Massachusetts lawmakers traveled the world (Boston Globe)"
+    }
+   ]
+  },
+  "new_hampshire": {
+   "headline": "Hassan set to lead Senate investigations of ICE; new state laws take effect",
+   "paragraphs": [
+    "Sen. Maggie Hassan, the incoming chair of the Senate Homeland Security and Governmental Affairs Committee, will oversee much of the federal immigration system as well as questions such as the legal basis for the Cuba strikes. She told the Boston Globe her main goal is \"keeping the country safe, secure, and free,\" and pointed to reporting that the Department of Homeland Security appears to be targeting people of color. [1]",
+    "Several state laws take effect today, including a ban on school attorneys and non-school staff questioning students without a parent present, a new path for convicted people to seek a new trial when new evidence emerges, and business enterprise tax changes. [2] In the Lakes Region, the New Hampshire Electric Cooperative said some customers could be without power into the weekend after what it called some of the worst damage it has seen. [3]"
+   ],
+   "sources": [
+    {
+     "url": "https://www.bostonglobe.com/2027/01/01/nation/ice-investigations-maggie-hassan/",
+     "title": "This N.H. Democrat is poised to lead investigations into ICE (Boston Globe)"
+    },
+    {
+     "url": "https://www.wmur.com/article/new-laws-2027-new-hampshire/74761811",
+     "title": "Notable laws taking effect in New Hampshire in 2027 (WMUR)"
+    },
+    {
+     "url": "https://www.nhpr.org/nh-news/2026-12-31/outages-lakes-region-persist-days-after-storm-nh-newhampshire-power-outage",
+     "title": "Outages in Lakes Region persist days after storm (NHPR)"
+    }
+   ]
+  },
+  "ai": {
+   "headline": "AI chip export ban takes effect; Virginia is the fifth state to declare an AI cyberattack emergency",
+   "paragraphs": [
+    "The Export Controls Modernization Act, which bars sales of advanced AI chips to China and other U.S. rivals, becomes law today without President Trump's signature. [1]",
+    "Virginia Gov. Abigail Spanberger declared a state of emergency Thursday over cyberattacks on state agencies, saying artificial intelligence has increased their speed and scale. Virginia joins Maryland, Kansas, Wyoming and Missouri in making such declarations this month. [2]"
+   ],
+   "sources": [
+    {
+     "url": "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/",
+     "title": "A new law will bar advanced AI chip sales to China starting Jan. 1 (CBS News)"
+    },
+    {
+     "url": "https://www.cbsnews.com/news/virginia-cyberattack-emergency-ai-unemployment-systems/",
+     "title": "Virginia becomes 5th state this month to declare emergency due to cyberattacks (CBS News)"
+    }
+   ]
+  }
+ }
+}
