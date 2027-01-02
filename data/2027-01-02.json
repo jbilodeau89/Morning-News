@@ -1,0 +1,79 @@
+{
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02 3:15 a.m. ET",
+ "note": "A holiday-weekend edition. Massachusetts and New Hampshire had no new state policy news on New Year's Day.",
+ "sections": {
+  "federal": {
+   "headline": "U.S. and Israel resume major strikes on Iran; Democrats vow to rein in Trump when they take over Congress",
+   "dek": "U.S. officials say Iran's supreme leader was targeted; his status is unknown.",
+   "paragraphs": [
+    "The U.S. and Israel launched new large-scale strikes on Iran late Friday, the biggest escalation in months of a war that began last February. U.S. Central Command said it had \"initiated major combat operations\" against Iran's Revolutionary Guard and dropped its largest non-nuclear bomb, the GBU-43 or \"Mother of All Bombs,\" on an Iranian island. A senior U.S. official told CBS News that Supreme Leader Mojtaba Khamenei was targeted; his status is unknown, and the damage could not be independently verified. [1]",
+    "The White House released a declassified National Counterterrorism Center analysis alleging Iran has \"increased the scale and scope of its plotting\" against U.S. officials and interests, and Trump said more documents would show he \"had an absolute duty to act.\" [2]",
+    "Incoming Senate Majority Leader Chuck Schumer said Democrats \"will use every constitutional tool at our disposal to rein him in\" when the new Congress convenes Sunday. House Democrats plan early votes on measures to halt U.S. military action in Iran and Cuba, including one requiring congressional authorization to continue the Iran conflict. [3]",
+    {
+     "subhead": "Cuba intelligence"
+    },
+    "In a letter to congressional intelligence committees, U.S. intelligence agencies said Cuba has been developing drones since at least 2019 and sought them more urgently in 2026, but the letter does not say Cuba posed an imminent threat to the U.S. [4]"
+   ],
+   "sources": [
+    {
+     "url": "https://www.bbc.com/news/articles/ck9ddqxx042do",
+     "title": "What we know about US and Israel's latest strikes on Iran (BBC)"
+    },
+    {
+     "url": "https://www.cbsnews.com/news/trump-new-iran-strikes-white-house-declassifies-report/",
+     "title": "Amid new Iran strikes, White House releases report alleging Iran expanding efforts to target US officials (CBS News)"
+    },
+    {
+     "url": "https://www.bostonglobe.com/2027/01/01/nation/congressional-democrats-vow-curb-trump-use-military-force/",
+     "title": "Congressional Democrats vow to curb Trump's use of military force (Boston Globe)"
+    },
+    {
+     "url": "https://www.bostonglobe.com/2027/01/01/nation/intelligence-briefing-cuba-drones-congress/",
+     "title": "US intel agencies brief Congress but provide no evidence Cuba was planning an imminent drone attack (Boston Globe)"
+    }
+   ]
+  },
+  "world": {
+   "headline": "Iran vows a 'crushing' response; UN peacekeepers begin leaving southern Lebanon",
+   "paragraphs": [
+    "Iranian leaders vowed a \"crushing\" response to the new strikes. Air raid sirens sounded across Israel, and explosions and missile threats were reported in Jordan and Dubai. Iranian state media reported that Saeed Jalili, a senior adviser to the supreme leader and former nuclear negotiator, was killed with his family. [1]",
+    "The UN Interim Force in Lebanon began a phased withdrawal from southern Lebanon on Friday after its mandate ended, a process expected to finish by the end of 2027. The force had monitored the Israel-Lebanon border since 1978. [2]",
+    "Cuba's military said the site hit by last week's U.S. strikes housed drones for \"defensive\" use, and President Miguel Díaz-Canel called U.S. claims \"utterly slanderous and false.\" [3]"
+   ],
+   "sources": [
+    {
+     "url": "https://www.bbc.com/news/articles/ck9ddqxx042do",
+     "title": "What we know about US and Israel's latest strikes on Iran (BBC)"
+    },
+    {
+     "url": "https://www.dw.com/en/un-peacekeepers-begin-withdrawal-from-lebanon-amid-security-tensions/a-80332302",
+     "title": "UN peacekeepers begin withdrawal from Lebanon (DW)"
+    },
+    {
+     "url": "https://www.bbc.com/news/articles/c94ggked2rzjo",
+     "title": "Cuba says drones targeted in US strikes were for 'defensive' use (BBC)"
+    }
+   ]
+  },
+  "massachusetts": {},
+  "new_hampshire": {},
+  "ai": {
+   "headline": "Anthropic admits it shared chat titles and location data with a fraud-detection firm",
+   "paragraphs": [
+    "Anthropic said it \"unintentionally\" sent chat, project and artifact titles from Claude's web and desktop apps to Sift, a company it uses to detect fake accounts and fraud, affecting users on all plans from June 2024 to December 2026. Titles are often short summaries but can quote prompts word for word. The mobile app may also have shared location data with Sift from September 2025 to July 2026. Anthropic says it is working with Sift to delete the data and that Sift assured it the data is not used for training. The disclosure follows this week's removal of a device-scanning test from the desktop app. (Disclosure: this briefing is written by Claude, which is made by Anthropic.) [1]",
+    "Security experts told CBS News the world has entered a \"cyber winter,\" as AI lowers the cost and skill needed for large-scale hacking; several U.S. states declared emergencies over AI-driven attacks in December. [2]"
+   ],
+   "sources": [
+    {
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+     "title": "Anthropic says it 'unintentionally' sent chat and location data to a third party (The Verge)"
+    },
+    {
+     "url": "https://www.cbsnews.com/news/ai-cyberattacks-cyber-winter-security-experts-warn/",
+     "title": "'Cyber winter' is here, experts warn, as AI-driven attacks surge worldwide (CBS News)"
+    }
+   ]
+  }
+ }
+}
